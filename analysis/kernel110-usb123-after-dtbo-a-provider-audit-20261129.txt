@@ -1,0 +1,22 @@
+active provider references: *-supply=14, avdd-gpios=2, bias-gpios=4, bootmode=3, clkreq-gpios=1, clocks=46, constraints=3, cpu=8, cpu-idle-states=32, dev-conn=1, dmas=2, enable-gpio=1, gpio=3, interrupt-parent=12, interrupts=115, interrupts-extended=1, io-channels=6, irq-gpios=1, mediatek,emi-reg=2, memory-region=2, mt6360pd,intr_gpio=1, nvmem=2, nvmem-cells=5, operating-points-v2=8, phys=1, pinctrl-0=9, pinctrl-1=8, pinctrl-10=1, pinctrl-11=1, pinctrl-12=1, pinctrl-13=1, pinctrl-14=1, pinctrl-15=1, pinctrl-16=1, pinctrl-17=1, pinctrl-18=1, pinctrl-19=1, pinctrl-2=6, pinctrl-20=1, pinctrl-21=1, pinctrl-22=1, pinctrl-23=1, pinctrl-24=1, pinctrl-25=1, pinctrl-26=1, pinctrl-27=1, pinctrl-28=1, pinctrl-29=1, pinctrl-3=5, pinctrl-30=1, pinctrl-31=1, pinctrl-32=1, pinctrl-33=1, pinctrl-34=1, pinctrl-35=1, pinctrl-36=1, pinctrl-37=1, pinctrl-38=1, pinctrl-39=1, pinctrl-4=4, pinctrl-40=1, pinctrl-41=1, pinctrl-42=1, pinctrl-43=1, pinctrl-44=1, pinctrl-45=1, pinctrl-46=1, pinctrl-47=1, pinctrl-48=1, pinctrl-49=1, pinctrl-5=4, pinctrl-50=1, pinctrl-51=1, pinctrl-52=1, pinctrl-53=1, pinctrl-54=1, pinctrl-55=1, pinctrl-56=1, pinctrl-57=1, pinctrl-58=1, pinctrl-59=1, pinctrl-6=3, pinctrl-60=1, pinctrl-61=1, pinctrl-62=1, pinctrl-63=1, pinctrl-64=1, pinctrl-65=1, pinctrl-7=2, pinctrl-8=2, pinctrl-9=1, pm-enable-gpios=3, ppi-interrupt-parent=1, reg_base_eint=1, reg_bases=9, reset-gpios=4, resource-ctrl=5, scp_clk_ctrl=1, target=0, ulposc_clksys=1
+provider reference errors: 20
+/kd_camera_hw1@1a004000 [cam3_vcamio-supply]: provider disabled: /i2c3@11cb0000/wl2864c@29/regulators/ldo7
+/kd_camera_hw1@1a004000 [cam3_vcama-supply]: provider disabled: /i2c3@11cb0000/wl2864c@29/regulators/ldo4
+/kd_camera_hw1@1a004000 [cam2_vcamio-supply]: provider disabled: /i2c3@11cb0000/wl2864c@29/regulators/ldo7
+/kd_camera_hw1@1a004000 [cam2_vcamd-supply]: provider disabled: /i2c3@11cb0000/wl2864c@29/regulators/camldo2
+/kd_camera_hw1@1a004000 [cam1_vcamio-supply]: provider disabled: /i2c3@11cb0000/wl2864c@29/regulators/ldo7
+/kd_camera_hw1@1a004000 [cam1_vcamd-supply]: provider disabled: /i2c3@11cb0000/wl2864c@29/regulators/camldo1
+/kd_camera_hw1@1a004000 [cam1_vcama-supply]: provider disabled: /i2c3@11cb0000/wl2864c@29/regulators/ldo3
+/kd_camera_hw1@1a004000 [cam0_vcamaf-supply]: provider disabled: /i2c3@11cb0000/wl2864c@29/regulators/ldo5
+/kd_camera_hw1@1a004000 [cam0_vcamio-supply]: provider disabled: /i2c3@11cb0000/wl2864c@29/regulators/ldo7
+/md1_sim1_hot_plug_eint [interrupts]: bad specifier length for /interrupt-controller
+/dispsys_config@14000000 [iommus]: provider disabled: /m4u@14016000
+/dispsys_config@14000000 [clocks]: provider disabled: /syscon@14000000
+/dispsys_config@14000000 [mboxes]: provider disabled: /gce_mbox@10228000
+/dsi@14013000 [clocks]: provider disabled: /syscon@14000000
+/dsi@14013000 [phys]: provider disabled: /mipi_tx_config@11e50000
+/camera_af_hw_node [camaf_m3_pmic-supply]: provider disabled: /i2c3@11cb0000/wl2864c@29/regulators/ldo5
+/camera_af_hw_node [camaf_m2_pmic-supply]: provider disabled: /i2c3@11cb0000/wl2864c@29/regulators/ldo5
+/camera_af_hw_node [camaf_m1_pmic-supply]: provider disabled: /i2c3@11cb0000/wl2864c@29/regulators/ldo5
+/spi4@11018000/gt9896s@0 [vtouch-supply]: provider disabled: /i2c5@11d00000/mt6360_ldo_dts/ldo2
+/touch [vtouch-supply]: provider disabled: /i2c5@11d00000/mt6360_ldo_dts/ldo2

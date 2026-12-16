@@ -1,0 +1,2 @@
+active provider references: *-supply=10, bootmode=3, clocks=41, constraints=3, cpu=8, cpu-idle-states=32, dev-conn=1, dmas=2, enable-gpio=1, gpio=3, interrupt-parent=7, interrupts=100, interrupts-extended=1, io-channels=6, mediatek,emi-reg=2, memory-region=1, mt6360pd,intr_gpio=1, nvmem=2, nvmem-cells=5, operating-points-v2=8, phys=1, pinctrl-0=1, pinctrl-1=1, pinctrl-2=1, pinctrl-3=1, ppi-interrupt-parent=1, reg_base_eint=1, reg_bases=9, resource-ctrl=5, scp_clk_ctrl=1, target=0, ulposc_clksys=1
+provider reference errors: 0

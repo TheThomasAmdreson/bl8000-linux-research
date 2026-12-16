@@ -1,0 +1,67 @@
+# Kernel #110 boot-loop capture — 2026-11-27
+
+## Rebuilt platform-base test package attempt — 2026-11-29
+
+- The 2026-11-29 test package (`build/independent-kernel110-platform-base/boot/bl8000-independent-usb110-platform-base.img`, SHA-256 `807c034cb7d1e0aa3fe3d36e56a78ad229862bf5958fb1c390482ca3b77c8c51`) was flashed to active `boot_a` while fastboot reported slot `a`; both transfer and write returned `OKAY`. After `fastboot reboot`, the user saw the Blackview logo, no Orange State screen, then a reboot. Host USB briefly enumerated MediaTek Preloader (`0e8d:2000`); no Linux ACM gadget appeared during the candidate attempt.
+- After the phone returned to fastboot, captured PLLK to `fastboot-pllk-after-platform-base-test-20261129.txt` (234,815 bytes, SHA-256 `b72f7e351ac7023735ec57b3f7254c6ca0deafbfa000d128fdc361fdd2fe90cd`). It reports `lk log size 0x0`, retained RAM-console WDT/FIQ/exp-type fields are all zero, and contains no `kernel real kernel_sz`, `booting linux`, or `jump to K64` marker. `kernel fdt is NULL` occurs in LK's DFD-size lookup, as in the prior capture; it is not proof of a kernel failure. As before, this cannot establish whether the candidate image was handed off to Linux.
+- Restored the known recovery image to `boot_a` (SHA-256 `7f77a4f6a2a194fab842f53ef8ca7b24e25e5a86121783f20c776a6b80329216`) and rebooted. The host then enumerated USB gadget `1d6b:0105`; read-only CDC-ACM capture is in `diagnostics/platform-base-recovery-20261129/`. `identity.txt` identifies stock `4.19.191+ #1` / Alpine 3.24.3. `pstore.txt` contains only the stale #108 normal-shutdown `console-ramoops-0` and #85 deliberate-init-panic `dmesg-ramoops-0`; there is no fresh #110 record. The capture also includes the current recovery dmesg and `/proc/pl_lk` for provenance. ADB was not used.
+- Current state after recovery: `boot_a` contains the known Alpine recovery and the recovery USB ACM gadget reached userspace. The test package remains only in the local build directory. No reset cause is claimed; candidate Linux entry remains unproven.
+
+## Latest grouped #110 image attempt and recovery pstore read — 2026-11-27
+
+- After the grouped static/build closure, flashed `build/independent-kernel110-platform-base/boot/bl8000-independent-usb110-platform-base.img` to `boot_a`; fastboot reported both `Sending` and `Writing` `OKAY`. `fastboot reboot` started the test. User observed the Blackview logo for longer than the previous attempt, then reboot; handset was returned to fastboot.
+- Captured LK data: `fastboot-pllk-after-kernel110-platform-base-reboot2-20261127.txt` (239,575 bytes, SHA-256 `4af706064b4b3ce5f52ff5caa01abd1b85d4551c53dee8061ffbe7c4bb69d6df`). Retained RAM-console metadata reports `wdt_status=0x6`, `fiq_step=0x44`, `exp_type=0x6`. This dump has no `kernel real kernel_sz`, `booting linux`, or `jump to K64` marker. Its `kernel fdt is NULL` text is inside LK's later modem-memory DFD-size lookup; do not attribute that line to Linux or assume it identifies the reset cause.
+- As the device LK does not support `fastboot boot`, recovery was installed through `fastboot flash boot_a` using the known image `alpine-stock-screenoff.img` (SHA-256 `7f77a4f6a2a194fab842f53ef8ca7b24e25e5a86121783f20c776a6b80329216`) and started by ordinary `fastboot reboot`. The saved recovery pstore was read through the USB CDC-ACM serial shell; ADB was not used.
+- `pstore-after-kernel110-platform-base-recovery-serial-20261127.txt` contains `console-ramoops-0` from #108 (`4.19.191-bl8000-usb108-backlight-reboot-fix`, ending normally with `reboot: Power down` at 124.227 s), not the latest #110 boot. `dmesg-ramoops-after-kernel110-recovery-serial-20261127.txt` is an older #85 test (`BL8000 ACM High-Speed test`, followed by its deliberate init panic), also not #110. The recovery listed only these two pstore files; neither contains a fresh #110 trace.
+- Recovery is now in `boot_a`; no candidate is currently flashed there. Candidate image remains in the build path above. The obtained evidence does not show whether #110 reached Linux; the expected handoff markers are absent from this LK dump, while pstore is stale. No reset diagnosis is claimed.
+
+## Recovery and host connection
+
+- After the host was rebooted into Arch kernel `7.3.6-arch1-1`, `cdc_acm` and `rndis_host` bound to the phone's USB gadget. The console was accessed with pyserial on `/dev/ttyACM0`; ADB was not used for the captures below.
+- The known Alpine stock-kernel recovery image was flashed to `boot_a` (SHA-256 `7f77a4f6a2a194fab842f53ef8ca7b24e25e5a861783f20c776a6b80329216`) and booted. `boot_a` currently contains that recovery image, not #110.
+- The earlier `fastboot oem dump_pllk_log` attempt returned `< waiting for any device >` because the phone was already booted into recovery, not fastboot. `fastboot getvar` had worked while it was in fastboot. The wait is not evidence by itself of the #110 failure mode.
+
+## Retained memory and expdb
+
+- Recovery `/sys/fs/pstore/console-ramoops-0` is 67,581 bytes and identifies itself as `4.19.191-bl8000-usb108-backlight-reboot-fix` (#108). It ends normally at 124.227 s with `reboot: Power down`; it contains no #110 banner or #110 failure. Clean capture: `pstore-retained-after-kernel110-bootloop-20261127.txt`, SHA-256 `57d39ff98bbbad2b9b8a6b5073e65c5eac4b3e925d3a428113f20089e714740f`.
+- The recovery root sees the 64 MiB `/dev/sdc3` expdb partition. Read-only `strings` captures are saved as `expdb-after-kernel110-bootloop-20261127.txt`, `expdb-tail-after-kernel110-bootloop-20261127.txt`, and `expdb-kernel-handoff-after-kernel110-20261127.txt`.
+- Expdb is persistent mixed history. The latest extracted LK strings contain normal-boot entry, `Warning! compare memory_layout.h with bootimg about ramdisk`, and display initialization; the extracted tail has no attributable `kernel real kernel_sz`, `booting linux`, or `jump to K64` for #110. Other filtered strings include repeated old watchdog / `exp_type` records and `kernel fdt is NULL`; without a unique boot marker they cannot be assigned to #110.
+- Recovery `/proc/cmdline` reports `androidboot.bootreason=lk_crash`, which describes the recovery launch reason, not a fresh Linux panic from #110.
+
+## Assessment
+
+There is no retained Linux pstore record attributable to #110. The available expdb does not prove that LK handed control to #110's kernel; failure before handoff or before ramoops initialization is the current lead, not a confirmed diagnosis. Therefore the missing pstore cannot be used to claim that Linux reached a low-level driver failure.
+
+Completing the vendor low-level driver foundation remains necessary for a usable Linux port, but every vendor peripheral driver is not a prerequisite to kernel entry or the bootloader's Orange State screen. The next diagnosis should first obtain a fresh, uniquely attributable LK/PLLK record for #110 and verify image parsing/handoff, then use kernel diagnostics if Linux is shown to start. No #110 rebuild or reflashing occurred during this capture.
+
+## Static boot-config reconciliation (2026-11-27; no build)
+
+- Compared additional stock runtime `.config` values against the #110 candidate and traced their Kconfig/source behavior.
+- `ARCH_MTK_PROJECT="k6877v1_64_k419"` is used in the stock tree only by camera lens drivers found by the exact-symbol search; it does not gate the ARM64/MT6877 low-level startup path. It remains unset in the candidate.
+- Stock sets `ARCH_NR_GPIO=256`; the candidate ARM64 Kconfig lacked that symbol, so its generic GPIO header fell back to 512. Restored the ARM64 Kconfig option with stock default 256, and the build script sets/asserts it explicitly.
+- Candidate `CONFIG_CMDLINE=""` with `CMDLINE_FORCE` unset already reads `/chosen/bootargs` from the incoming DT in `drivers/of/fdt.c`; this 4.19 branch has no `CMDLINE_FROM_BOOTLOADER`/`CMDLINE_EXTEND` Kconfig symbol. However, it loses the stock fallback if the bootloader supplies no bootargs. The build script now sets the vendor default string (`console=tty0 console=ttyMT3,921600n1 root=/dev/ram vmalloc=496M slub_max_order=0 slub_debug=O `) while leaving FORCE unset, preserving both fallback and LK arguments.
+- 8250 UART capacity differs (candidate 4 versus stock 2); it changes the number of generic 8250 ports, not the MediaTek boot console driver, and is not presently a kernel-entry blocker.
+- Stock sets `NR_CPUS=8`, matching the six A55 plus two big cores in the live DT; the candidate inherited generic `64`. The #110 build script now sets and asserts `NR_CPUS=8`, so per-CPU structures follow the actual board topology. This is a stock-fidelity adjustment, not a diagnosis of the old reset.
+- The restored `ARCH_NR_GPIO=256` removes the candidate's previous generic 512 GPIO-number fallback and matches the stock pinctrl/IRQ namespace.
+- The local Xiaomi Ruby tree has an identical `k6877v1_64_k419_defconfig` and identical base `arch/arm64/boot/dts/mediatek/mt6877.dts` to the BL8000 vendor tree. It is therefore a useful common MT6877 implementation reference, but adds no basis for overriding BL8000 project/runtime settings.
+- Cross-checked the current active-DT gap inventory (`analysis/kernel110-live-active-dt-gaps-20261127.tsv`). The absent/disabled entries are display panel, touch/fingerprint, cameras, modem/radio, codecs/multimedia, Android debug/firmware glue and optional peripheral clients. It showed no unserviced CPU/PSCI, memory, interrupt-controller, clock/reset, PMIC, thermal or MMC foundation node. This is an inventory-to-driver check, not hardware probe evidence.
+- Resolved the stock `MTK_DEVINFO` config delta: candidate uses `NVMEM_MTK_LK_DEVINFO=y`, built into `System.map` as `lk_devinfo_*`, for the same active `mediatek,devinfo` node and `/chosen/atag,devinfo` payload. Historical candidate pstore records `lk_devinfo_driver_init` returning 0. This is the equivalent provider path; do not add the stock driver as a duplicate match.
+- No build or flash was run.
+
+## Candidate build policy and minimal-profile draft (2026-11-27; no build)
+
+- User directed that no candidate release be built until the complete low-level Linux boot stack is ready. The existing #110 image therefore remains historical and must not be treated as release-ready.
+- Added `tools/kernel110-boot-minimal.config`, `tools/alpine-acm-rndis-init-usb110-boot-minimal`, and a `boot-minimal` branch in `tools/build-independent-usb110-platform-base.sh`. It retains the SoC clocks/power domains, ARM/MTK GIC, architectural/MTK timers, UART/APDMA, watchdog/pstore, regulators, and USB gadget console; it disables the unfinished peripheral groups and selects MTU3 gadget-only. Its DT branch sets USB peripheral mode and disables the xHCI child, Type-C client, UFS host/PHY, and thermal controller.
+- The script now defaults to a distinct output directory and `BOOT_STACK_READY=0`; it prepares config/initramfs/DT static assertions, then stops before Image compilation/package unless explicitly overridden after the boot-stack audit. No override was set and no image was built.
+- Resolved the draft against the prior #110 `.config` in `/tmp/kernel110-minimal-config-review` using Kconfig `olddefconfig` only (no compile). The 38 required symbols remained enabled and the selected peripheral stacks stayed disabled; all 194 disable symbols are declared in Kconfig. A first pass exposed `MALI_MIDGARD` selecting `DEVFREQ_THERMAL` while thermal core was disabled; Mali and its dependent graphics/thermal selection are now disabled, and the warning disappeared on resolution. Only the two pre-existing duplicate Kconfig type-redefinition warnings remain.
+- The profile DT delta was applied to a temporary copy of the prior candidate DT and passed the clock phandle audit: 114 active consumers, 321 refs, 36 providers, no unresolved/disabled/malformed/out-of-range references. Shell syntax checks passed. This validates config resolution and clock references, not all DT probe/runtime behavior. Remaining work is static Kconfig/DT dependency closure before any release build.
+
+## Boot-minimal flash-test build (2026-11-27; not flashed)
+
+- At the user's request, built the isolated boot-minimal image with `BOOT_PROFILE=boot-minimal BOOT_TEST_BUILD=1 JOBS=4`; this is a flash-test image, not a release candidate. Release gate `BOOT_STACK_READY` remains unset.
+- Image: `build/independent-kernel110-boot-minimal/boot/bl8000-independent-usb110-boot-minimal.img`, 6,238,208 bytes, SHA-256 `473b71ba6205d2b2fd89c561ad27bb311b4f69819dcf80754d32e5234a860561`. Unpacked kernel, ramdisk and DTB match their build components; minimal config and linked GIC/clock/USB assertions passed. The image has not been flashed and no device operation was performed.
+- Build exposed two useful dependency facts: MTK GIC extension needs `PM_SLEEP`/`SUSPEND` for `gic_sched_pm_init()`, so suspend stays enabled in the boot foundation; MP2762 and MMDVFS were unconditionally included by Kbuild despite their config symbols being off, so their entries are omitted only for boot-minimal and restored by the EXIT trap. Existing Kconfig/vendor warnings remain non-fatal.
+# Correction — boot-minimal test artifact
+
+The boot-minimal image was built before the full static boot-stack audit was complete. That was a process error: the image is not a release candidate and must not be flashed. The `BOOT_TEST_BUILD` bypass has been removed; candidate image generation stays gated by `BOOT_STACK_READY=1`. Do not set that gate until the source/config/active-DT audit is closed.
+

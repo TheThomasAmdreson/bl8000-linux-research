@@ -1,0 +1,221 @@
+stock_section	stock_y	candidate_y	stock_only_y	candidate_only_y	value_or_presence_differences
+Networking options	74	0	74	0	113
+MII PHY device drivers	42	0	42	0	121
+Scheduler features	61	23	39	1	51
+Core Netfilter Configuration	37	0	37	0	48
+Debug, log, trace	40	3	37	0	68
+File systems	38	1	37	0	50
+Xtables matches	35	0	35	0	49
+Frame buffer hardware drivers	33	0	33	0	78
+SCSI Transports	30	1	29	0	80
+Special HID drivers	27	0	27	0	95
+IPv6: Netfilter Configuration	26	0	26	0	53
+IP: Netfilter Configuration	25	0	25	0	33
+Library routines	60	35	25	0	26
+Modem & Connectivity	23	0	23	0	68
+ARM errata workarounds via the alternatives framework	53	31	22	0	23
+General architecture-dependent options	65	45	21	1	26
+MultiMedia, Display, Camera	21	0	21	0	111
+USB Peripheral Controller	26	6	20	0	25
+Sensors	18	0	18	0	76
+RCU Debugging	27	10	17	0	74
+Classification	22	6	16	0	50
+Xtables targets	16	0	16	0	26
+Power, PMIC, Battery & Low Power	33	18	15	0	37
+Bluetooth device drivers	16	3	13	0	28
+Frame buffer Devices	13	0	13	0	15
+Other Peripherals	18	5	13	0	24
+Pseudo filesystems	25	13	12	0	16
+Security options	14	3	12	1	32
+also be needed; see USB_STORAGE Help for more info	12	0	12	0	16
+Clock driver for MediaTek SoC	15	4	11	0	23
+Input Device Drivers	10	0	10	0	88
+Memory Management options	28	18	10	0	13
+Android	11	3	9	1	27
+Firmware loader	16	7	9	0	14
+General setup	10	2	8	0	10
+Performance, Power, and Thermal	8	0	8	0	12
+Ciphers	8	1	7	0	7
+Common SoC Audio options for Freescale CPUs:	7	0	7	0	47
+Crypto core or helper	29	22	7	0	9
+Digest	8	1	7	0	8
+MTK scheduler extension	7	0	7	0	7
+Multimedia core support	7	0	7	0	14
+CPU Frequency scaling	11	5	6	0	6
+Crypto library routines	6	1	6	1	15
+Generic IOMMU Pagetable Support	6	0	6	0	14
+Graphics support	6	0	6	0	12
+Kernel Performance Events And Counters	29	23	6	0	7
+MMC/SD/SDIO Host Controller Drivers	6	0	6	0	16
+Power management options	18	12	6	0	9
+USB Type-C Alternate Mode drivers	7	1	6	0	12
+CPU/Task time and stats accounting	6	1	5	0	7
+Clock Source drivers	14	9	5	0	5
+Compile-time checks and compiler options	8	4	5	1	12
+GCOV-based kernel profiling	12	7	5	0	16
+Media drivers	5	0	5	0	18
+USB GPIO expanders	14	10	5	1	42
+Authenticated Encryption with Associated Data	5	1	4	0	4
+Bus devices	14	10	4	0	9
+Display Interface Bridges	4	0	4	0	29
+Display Panels	4	0	4	0	83
+Distributed Switch Architecture drivers	4	0	4	0	13
+HD-Audio	4	0	4	0	17
+HID support	4	0	4	0	5
+Misc	6	2	4	0	30
+Network testing	4	0	4	0	11
+SCSI device support	5	1	4	0	4
+Supported MMC/SDIO adapters	4	0	4	0	5
+(preamble)	7	5	3	1	6
+Block modes	5	2	3	0	4
+Boot options	3	0	3	0	5
+CD-ROM/DVD Filesystems	3	0	3	0	3
+Compression	3	0	3	0	3
+DOS/FAT/NT Filesystems	3	0	3	0	6
+Debug Lockups and Hangs	4	2	3	1	5
+Memory Debugging	8	5	3	0	5
+Memory initialization	4	1	3	0	7
+RCU Subsystem	10	8	3	1	6
+TEE drivers	4	1	3	0	8
+Temperature sensors	3	0	3	0	7
+CODEC drivers	2	0	2	0	136
+Certificates for signature checking	2	0	2	0	5
+Character devices	4	2	2	0	3
+DMA Devices	6	4	2	0	2
+DMABUF options	3	1	2	0	6
+Executable file formats	5	3	2	0	3
+Extcon Device Drivers	9	7	2	0	3
+Fingerprint support	2	0	2	0	31
+Generic Driver Options	2	1	2	1	4
+Hardware I/O ports	2	0	2	0	11
+Hash modes	3	1	2	0	2
+IO Schedulers	19	17	2	0	17
+Input device support	2	0	2	0	6
+LED Triggers	2	0	2	0	9
+Lock Debugging (spinlocks, mutexes, etc...)	4	2	2	0	2
+Multifunction device drivers	12	10	2	0	17
+NT36xxx support	2	0	2	0	26
+Other I2C/SMBus bus drivers	2	0	2	0	6
+Performance monitor support	2	0	2	0	2
+Queueing/Scheduling	2	0	2	0	29
+SCSI support type (disk, tape, CD-ROM)	2	0	2	0	9
+Security	11	9	2	0	2
+Storage Block Tag	2	0	2	0	2
+USB Host Controller Drivers	2	0	2	0	5
+USB Physical Layer drivers	3	1	2	0	4
+VOP Driver	2	1	2	1	17
+Xtables combined modules	2	0	2	0	2
+printk and dmesg options	3	1	2	0	2
+AMD Library routines	1	0	1	0	8
+ARMv8.2 architectural features	7	6	1	0	1
+Common Clock Framework	1	0	1	0	4
+DEVFREQ Governors	1	0	1	0	5
+GZ Trusty	4	3	1	0	5
+HW tracing support	1	0	1	0	1
+I2C support	4	3	1	0	1
+Media ancillary drivers (tuners, sensors, i2c, spi, frontends)	1	0	1	0	1
+MediaTek SoC drivers	7	7	1	1	4
+Memory	1	0	1	0	5
+Misc devices	1	0	1	0	3
+Miscellaneous USB options	2	1	1	0	3
+Multiplexer I2C Chip support	2	1	1	0	11
+NT36672C support	1	0	1	0	69
+PCMCIA character devices	1	0	1	0	3
+PHY Subsystem	3	2	1	0	2
+Partition Types	4	3	1	0	1
+Random Number Generation	5	4	1	0	6
+Remoteproc drivers	1	0	1	0	1
+SPI Master Controller Drivers	1	0	1	0	16
+STMicroelectronics STM32 SOC audio support	1	0	1	0	3
+Serial drivers	7	6	1	0	3
+USB HID support	1	0	1	0	3
+USB Imaging devices	2	2	1	1	3
+Userland interfaces	1	0	1	0	4
+Xilinx SoC drivers	1	0	1	0	1
+ACPI INT340X thermal drivers	4	4	0	0	0
+ARM CPU Idle Drivers	1	1	0	0	1
+ARMv8.1 architectural features	4	4	0	0	0
+Accelerometers	0	0	0	0	8
+Active energy metering IC	0	0	0	0	0
+Amplifiers	0	0	0	0	1
+Analog Front Ends	0	0	0	0	0
+Analog digital bi-direction converters	0	0	0	0	0
+Analog to digital converters	2	2	0	0	27
+Broadcom SoC drivers	0	0	0	0	0
+Bus support	0	0	0	0	0
+CPU Idle	5	5	0	0	2
+CPU frequency scaling drivers	0	0	0	0	2
+Caches	0	0	0	0	0
+Capacitance to digital converters	0	0	0	0	0
+Chemical Sensors	0	0	0	0	0
+Clock Generator/Distribution	0	0	0	0	1
+DEVFREQ Drivers	1	1	0	0	5
+DMA Clients	0	0	0	0	0
+Default contiguous memory area size:	2	2	0	0	0
+Device Drivers	1	1	0	0	0
+Digital gyroscope sensors	0	0	0	0	5
+Digital potentiometers	0	0	0	0	3
+Digital potentiostats	0	0	0	0	0
+Digital to analog converters	0	0	0	0	17
+Direct Digital Synthesis	0	0	0	0	2
+EEPROM support	0	0	0	0	2
+Enable PHYLIB and NETWORK_PHY_TIMESTAMPING to see the additional clocks.	4	4	0	0	0
+Enable WiMAX (Networking options) to see the WiMAX drivers	0	0	0	0	3
+External I2C/SMBus adapter drivers	0	0	0	0	0
+Firmware Drivers	2	2	0	0	0
+GZ Kree	8	8	0	0	0
+Gasket devices	3	3	0	0	0
+HID Sensor RTC drivers	1	1	0	0	1
+Heart Rate Monitors	0	0	0	0	1
+Humidity sensors	0	0	0	0	0
+I2C GPIO expanders	0	0	0	0	0
+I2C HID support	5	5	0	0	1
+I2C RTC drivers	0	0	0	0	0
+I2C encoder or helper chips	0	0	0	0	6
+I2C system bus drivers (mostly embedded / system-on-chip)	1	1	0	0	0
+IRQ chip support	8	8	0	0	0
+IRQ subsystem	19	19	0	0	1
+Inertial measurement units	0	0	0	0	5
+LED driver for blink(1) USB RGB LED is under Special HID drivers (HID_THINGM)	0	0	0	0	5
+LED drivers	0	0	0	0	31
+Light sensors	0	0	0	0	0
+Lightning sensors	0	0	0	0	1
+Magnetometer sensors	0	0	0	0	2
+MediaTek pinctrl drivers	6	6	0	0	5
+Memory mapped GPIO drivers	0	0	0	0	0
+Microsoft Hyper-V guest support	1	1	0	0	5
+Multiplexers	0	0	0	0	0
+NVME Support	0	0	0	0	0
+Network Analyzer, Impedance Converters	0	0	0	0	0
+Non-8250 serial port support	5	5	0	0	5
+PCI Endpoint	0	0	0	0	0
+PTP clock support	0	0	0	0	0
+Phase-Locked Loop (PLL) frequency synthesizers	0	0	0	0	1
+Platform RTC drivers	0	0	0	0	0
+Platform selection	2	2	0	0	15
+Pressure sensors	0	0	0	0	1
+Proximity and distance sensors	0	0	0	0	0
+Qualcomm SoC drivers	0	0	0	0	0
+RTC interfaces	3	3	0	0	0
+Resolver to digital converters	0	0	0	0	3
+Rpmsg drivers	2	2	0	0	0
+SPI GPIO expanders	0	0	0	0	6
+SPI Protocol Masters	2	2	0	0	4
+SPI RTC drivers	1	1	0	0	15
+SPI and I2C RTC drivers	0	0	0	0	0
+SSP Sensor Common	0	0	0	0	1
+Speakup console speech	0	0	0	0	0
+TMS devices support	0	0	0	0	2
+Tegra firmware driver	6	6	0	0	1
+Texas Instruments shared transport line discipline	0	0	0	0	2
+Timers subsystem	7	7	0	0	0
+TinySys	5	5	0	0	0
+USB Device Class drivers	0	0	0	0	0
+USB Miscellaneous drivers	0	0	0	0	0
+USB Type-C Multiplexer/DeMultiplexer Switch support	0	0	0	0	0
+USB port drivers	0	0	0	0	0
+USB-based Watchdog Cards	0	0	0	0	0
+Watchdog Device Drivers	1	1	0	0	2
+Watchdog Pretimeout Governors	2	2	0	0	0
+iptables trigger is under Netfilter config (LED target)	5	6	0	1	7
+on-CPU RTC drivers	1	1	0	0	0

@@ -1,0 +1,431 @@
+openjdk version "27" 2026-09-15
+OpenJDK Runtime Environment (build 27+36)
+OpenJDK 64-Bit Server VM (build 27+36, mixed mode)
+INFO  Using log config file: jar:file:/home/Twin/tools/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: /home/Twin/.config/ghidra/ghidra_12.1.4_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: /home/Twin/.config/ghidra/ghidra_12.1.4_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (870 ms) (ClassSearcher)  
+WARNING: Final field name in class ghidra.util.charset.CharsetInfo has been mutated reflectively by class com.google.gson.internal.bind.ReflectiveTypeAdapterFactory$2 in unnamed module @56cdfb3b (file:/home/Twin/tools/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/gson-2.13.2.jar)
+WARNING: Use --enable-final-field-mutation=ALL-UNNAMED to avoid a warning
+WARNING: Mutating final fields will be blocked in a future release unless final field mutation is enabled
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (2480 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 59 extension points (20 false positives) (ClassSearcher)  
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::staticFieldOffset has been called by org.apache.felix.framework.util.SecureAction (file:/home/Twin/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/lib/org.apache.felix.framework-7.0.5.jar)
+WARNING: Please consider reporting this to the maintainers of class org.apache.felix.framework.util.SecureAction
+WARNING: sun.misc.Unsafe::staticFieldOffset will be removed in a future release
+INFO  HEADLESS Script Paths:
+    /home/Twin/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
+    /home/Twin/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts
+    /home/Twin/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
+    /home/Twin/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
+    /home/Twin/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
+    /home/Twin/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SwiftDemangler/ghidra_scripts
+    /home/Twin/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
+    /home/Twin/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
+    /home/Twin/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts
+    /home/Twin/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
+    /home/Twin/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
+    /home/Twin/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /home/Twin/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
+    /home/Twin/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
+    /home/Twin/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /home/Twin/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /home/Twin/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /home/Twin/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/ghidra_scripts
+    /home/Twin/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
+    /tmp
+    /home/Twin/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /home/Twin/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /home/Twin/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: /tmp/stock-ghidra-project/StockBL8000 (HeadlessAnalyzer)  
+INFO  Opening project: /tmp/stock-ghidra-project/StockBL8000 (HeadlessProject)  
+INFO  REPORT: Processing project file: /stock-bl8000-Image (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: RecoverProbe.java  (HeadlessAnalyzer)  
+INFO  SCRIPT: /tmp/RecoverProbe.java (HeadlessAnalyzer)  
+INFO  RecoverProbe.java> FUNCTION=maybe_sc8541_probe (GhidraScript)  
+INFO  RecoverProbe.java> 
+ulong maybe_sc8541_probe(long param_1)
+
+{
+  long lVar1;
+  char *pcVar2;
+  uint uVar3;
+  int iVar4;
+  long *plVar5;
+  ulong uVar6;
+  ulong uVar7;
+  long lVar8;
+  char *pcVar9;
+  long lVar10;
+  ulong *puVar11;
+  ulong uVar12;
+  undefined8 uVar13;
+  undefined8 *puVar14;
+  char *pcStack_2c0;
+  long *plStack_2b8;
+  undefined8 uStack_2b0;
+  long lStack_2a8;
+  char *pcStack_2a0;
+  long *plStack_298;
+  undefined8 uStack_290;
+  long lStack_288;
+  char *pcStack_280;
+  long *plStack_278;
+  undefined8 uStack_270;
+  long lStack_268;
+  char *pcStack_260;
+  long *plStack_258;
+  char *pcStack_250;
+  long lStack_248;
+  char *pcStack_240;
+  long *plStack_238;
+  char *pcStack_230;
+  long lStack_228;
+  undefined8 uStack_220;
+  long *plStack_218;
+  undefined8 uStack_210;
+  long lStack_208;
+  char *pcStack_200;
+  long *plStack_1f8;
+  undefined8 uStack_1f0;
+  long lStack_1e8;
+  char *pcStack_1e0;
+  long *plStack_1d8;
+  undefined8 uStack_1d0;
+  long lStack_1c8;
+  char *pcStack_1c0;
+  long *plStack_1b8;
+  char *pcStack_1b0;
+  long lStack_1a8;
+  char *pcStack_1a0;
+  long *plStack_198;
+  undefined8 uStack_190;
+  long lStack_188;
+  undefined8 uStack_180;
+  long *plStack_178;
+  char *pcStack_170;
+  long lStack_168;
+  undefined8 uStack_160;
+  long *plStack_158;
+  undefined8 uStack_150;
+  long lStack_148;
+  undefined8 uStack_140;
+  long *plStack_138;
+  undefined8 uStack_130;
+  long lStack_128;
+  undefined8 uStack_120;
+  long *plStack_118;
+  char *pcStack_110;
+  long lStack_108;
+  char *pcStack_100;
+  long *plStack_f8;
+  char *pcStack_f0;
+  long lStack_e8;
+  char *pcStack_e0;
+  long *plStack_d8;
+  char *pcStack_d0;
+  long lStack_c8;
+  char *pcStack_c0;
+  long *plStack_b8;
+  undefined8 uStack_b0;
+  long lStack_a8;
+  undefined8 uStack_a0;
+  long *plStack_98;
+  undefined8 uStack_90;
+  long lStack_88;
+  undefined8 uStack_80;
+  long *plStack_78;
+  long lStack_70;
+  
+  lVar1 = param_1 + 0x20;
+  lStack_70 = DAT_41d73168;
+  uVar13 = *(undefined8 *)(param_1 + 0x318);
+  FUN_40882708(lVar1,s__s___s__4185608a,s_sc8541_charger_probe_4182d8f5,0x417807ea);
+  plVar5 = (long *)FUN_4088beb0(lVar1,0x328,0x6080c0);
+  if (plVar5 != (long *)0x0) {
+    *plVar5 = lVar1;
+    plVar5[1] = param_1;
+    uVar6 = FUN_408af198(param_1,0x41b24898,0,0);
+    plVar5[2] = uVar6;
+    if (uVar6 < 0xfffffffffffff001) {
+      pcStack_2c0 = pcRam0000000041b24990;
+      plStack_2b8 = plRam0000000041b24998;
+      uStack_2b0 = CONCAT44(uStack_2b0._4_4_,uRam0000000041b249a0);
+      uVar6 = FUN_408a82dc(*plVar5,uVar6,&pcStack_2c0);
+      puVar11 = (ulong *)(plVar5 + 3);
+      *puVar11 = uVar6;
+      if (uVar6 < 0xfffffffffffff001) {
+        puVar14 = (undefined8 *)0x41b249a4;
+        lVar8 = 0;
+        do {
+          lVar10 = lVar8;
+          if (lVar10 == 0x1a8) {
+            uVar7 = FUN_408ab324(plVar5[0x2f],&pcStack_2c0);
+            uVar12 = uVar7 & 0xffffffff;
+            uVar6 = uVar12;
+            if ((int)uVar7 < 0) {
+              FUN_40882708(*plVar5,s_sc8541_read_field__d_fail___d_41840624,0x2c,uVar12);
+              pcVar9 = s__s_fail__d__418164a2;
+            }
+            else {
+              if ((int)pcStack_2c0 == 0x41) {
+                *(long **)(param_1 + 0xd8) = plVar5;
+                FUN_4087f830(lVar1,0x41f15ee0);
+                lVar8 = FUN_40e706b4(0x41f15c88,uVar13);
+                if (lVar8 == 0) {
+                  FUN_40882708(*plVar5,s_device_tree_match_not_found__419264f6);
+                  goto LAB_40df2428;
+                }
+                iVar4 = **(int **)(lVar8 + 0xc0);
+                pcVar9 = s_master_4189035a;
+                if (iVar4 != 1) {
+                  pcVar9 = s_slave_4193d5b4;
+                }
+                pcVar2 = s_standalone_4188c304;
+                if (iVar4 != 0) {
+                  pcVar2 = pcVar9;
+                }
+                *(int *)((long)plVar5 + 0x264) = iVar4;
+                FUN_40882708(*plVar5,s_work_mode_is__s_4189f9c4,pcVar2);
+                if ((int)uVar7 != 0) {
+                  FUN_40882708(*plVar5,s_Fail_to_set_work_mode__41913481);
+                  goto LAB_40df2428;
+                }
+                uVar13 = *(undefined8 *)(param_1 + 0x318);
+                pcStack_2c0 = s_sc_sc8541_vbat_ovp_dis_4194d12e;
+                plStack_2b8 = plVar5 + 0x39;
+                uStack_290 = 0x41939960;
+                lStack_288 = (long)plVar5 + 0x1d4;
+                uStack_2b0 = 0x41985b3f;
+                lStack_2a8 = (long)plVar5 + 0x1cc;
+                pcStack_280 = s_sc_sc8541_ibat_ocp_dis_41865ff1;
+                plStack_278 = plVar5 + 0x3b;
+                uStack_1f0 = 0x418c7000;
+                lStack_1e8 = (long)plVar5 + 0x1fc;
+                pcStack_1e0 = s_sc_sc8541_ibus_ocp_dis_4182d91d;
+                plStack_1d8 = plVar5 + 0x40;
+                pcStack_1b0 = s_sc_sc8541_tsbus_flt_dis_4187865f;
+                lStack_1a8 = (long)plVar5 + 0x20c;
+                pcStack_1a0 = s_sc_sc8541_tsbat_flt_dis_41780c95;
+                plStack_198 = plVar5 + 0x42;
+                uStack_150 = 0x417cd2b9;
+                lStack_148 = (long)plVar5 + 0x224;
+                uStack_130 = 0x4189f9e8;
+                lStack_128 = (long)plVar5 + 0x22c;
+                pcStack_100 = s_sc_sc8541_wd_timeout_dis_4190047e;
+                plStack_f8 = plVar5 + 0x47;
+                pcStack_e0 = s_sc_sc8541_ss_timeout_41926514;
+                plStack_d8 = plVar5 + 0x48;
+                pcStack_d0 = s_sc_sc8541_ibus_ucp_fall_dg_41998b15;
+                lStack_c8 = (long)plVar5 + 0x244;
+                pcStack_c0 = s_sc_sc8541_vout_ovp_dis_417a78bd;
+                plStack_b8 = plVar5 + 0x49;
+                uStack_b0 = 0x41998b30;
+                lStack_a8 = (long)plVar5 + 0x24c;
+                uStack_a0 = 0x41972849;
+                uStack_270 = 0x41780c6b;
+                lStack_268 = (long)plVar5 + 0x1dc;
+                plStack_98 = plVar5 + 0x4a;
+                pcStack_2a0 = s_sc_sc8541_vbat_ovp_alm_dis_41865fd6;
+                plStack_298 = plVar5 + 0x3a;
+                pcStack_260 = s_sc_sc8541_ibat_ocp_alm_dis_418ec337;
+                plStack_258 = plVar5 + 0x3c;
+                uStack_90 = 0x41780cc1;
+                uStack_1d0 = 0x4189f9d5;
+                lStack_1c8 = (long)plVar5 + 0x204;
+                lStack_88 = (long)plVar5 + 0x254;
+                pcStack_250 = s_sc_sc8541_ibat_ocp_alm_41780c7e;
+                lStack_248 = (long)plVar5 + 0x1e4;
+                pcStack_240 = s_sc_sc8541_ibus_ucp_dis_4176d63f;
+                plStack_238 = plVar5 + 0x3d;
+                pcStack_230 = s_sc_sc8541_vbus_in_range_dis_4188c30f;
+                lStack_228 = (long)plVar5 + 0x1ec;
+                pcStack_1c0 = s_sc_sc8541_tshut_dis_417f34ea;
+                plStack_1b8 = plVar5 + 0x41;
+                uStack_140 = 0x417a78a8;
+                plStack_138 = plVar5 + 0x45;
+                uStack_80 = 0x41972856;
+                lVar8 = 0;
+                uStack_220 = 0x41866008;
+                plStack_218 = plVar5 + 0x3e;
+                uStack_210 = 0x41806c1f;
+                lStack_208 = (long)plVar5 + 500;
+                pcStack_200 = s_sc_sc8541_vbus_ovp_alm_dis_4175b287;
+                plStack_1f8 = plVar5 + 0x3f;
+                uStack_190 = 0x417a7895;
+                lStack_188 = (long)plVar5 + 0x214;
+                uStack_180 = 0x4195fd4f;
+                plStack_178 = plVar5 + 0x43;
+                pcStack_170 = s_sc_sc8541_tsbat_flt_41780cad;
+                lStack_168 = (long)plVar5 + 0x21c;
+                uStack_160 = 0x41819f0f;
+                plStack_158 = plVar5 + 0x44;
+                uStack_120 = 0x417f34fe;
+                plStack_118 = plVar5 + 0x46;
+                pcStack_110 = s_sc_sc8541_wd_timeout_4194d145;
+                lStack_108 = (long)plVar5 + 0x234;
+                pcStack_f0 = s_sc_sc8541_ibat_sns_r_419ac205;
+                lStack_e8 = (long)plVar5 + 0x23c;
+                plStack_78 = plVar5 + 0x4b;
+                goto LAB_40df280c;
+              }
+              pcVar9 = s__s_not_find_SC8541__ID___0x_02x_418b353d;
+              uVar6 = 0xffffffea;
+            }
+            FUN_40882708(*plVar5,pcVar9,s_sc8541_detect_device_41972834,uVar12);
+            FUN_40882708(*plVar5,s__s_detect_device_fail_4189f9ad,s_sc8541_charger_probe_4182d8f5);
+            goto LAB_40df2428;
+          }
+          pcStack_2c0 = (char *)*puVar14;
+          plStack_2b8 = (long *)puVar14[1];
+          uStack_2b0 = CONCAT44(uStack_2b0._4_4_,*(undefined4 *)(puVar14 + 2));
+          uVar6 = FUN_408a82dc(*plVar5,plVar5[2],&pcStack_2c0);
+          puVar14 = (undefined8 *)((long)puVar14 + 0x14);
+          *(ulong *)((long)plVar5 + lVar10 + 0x20) = uVar6;
+          lVar8 = lVar10 + 8;
+        } while (uVar6 < 0xfffffffffffff001);
+        puVar11 = (ulong *)((long)plVar5 + lVar10 + 0x20);
+      }
+      FUN_40882708(*plVar5,s_cannot_allocate_regmap_field_41939942);
+      uVar6 = (ulong)(uint)*puVar11;
+    }
+    else {
+      FUN_40882708(*plVar5,s_Failed_to_initialize_regmap_4188c2cc);
+      uVar6 = (ulong)*(uint *)(plVar5 + 2);
+    }
+    goto LAB_40df2428;
+  }
+  uVar6 = 0xfffffff4;
+  goto LAB_40df2434;
+  while (lVar8 = lVar8 + 0x10, lVar8 != 0x250) {
+LAB_40df280c:
+    uVar3 = FUN_40e73970(uVar13,*(undefined8 *)((long)&pcStack_2c0 + lVar8),
+                         *(undefined8 *)((long)&plStack_2b8 + lVar8),1,0);
+    if ((int)uVar3 < 0) {
+      uVar6 = (ulong)uVar3;
+      FUN_40882708(*plVar5,s_can_not_read__s_417a78d4,*(undefined8 *)((long)&pcStack_2c0 + lVar8));
+      goto LAB_40df2984;
+    }
+  }
+  uVar3 = FUN_4069a910(uVar13,s_sc8541_intr_gpio_417f3510,0,0);
+  *(uint *)((long)plVar5 + 0x25c) = uVar3;
+  if (uVar3 < 0x100) {
+    iVar4 = FUN_40e73b4c(uVar13,s_charger_name_4188c32b,plVar5 + 0x52);
+    if (iVar4 < 0) {
+      plVar5[0x52] = (long)s_charger_418e2ceb;
+      FUN_40882708(*plVar5,s_no_charger_name_41998b43);
+    }
+    uVar3 = FUN_40df2b80(plVar5);
+    if ((int)uVar3 < 0) {
+      uVar6 = (ulong)uVar3;
+      lVar8 = *plVar5;
+      pcVar9 = s__s_init_device_failed__d__41913499;
+LAB_40df2a1c:
+      FUN_40882708(lVar8,pcVar9,s_sc8541_charger_probe_4182d8f5,uVar6);
+    }
+    else {
+      plVar5[0x61] = (long)plVar5;
+      lVar8 = *(long *)((long)*(int *)((long)plVar5 + 0x264) * 8 + 0x41b25040);
+      lVar10 = *(long *)(*plVar5 + 0x2f8);
+      *(undefined4 *)(plVar5 + 0x54) = 3;
+      plVar5[0x57] = 0x41f15f00;
+      plVar5[0x58] = 7;
+      plVar5[0x59] = 0x4125b8c4;
+      plVar5[0x53] = lVar8;
+      plVar5[0x5a] = 0x4125de2c;
+      plVar5[0x5f] = lVar10;
+      plVar5[0x5b] = 0x41252764;
+      uVar6 = FUN_40df6000(*plVar5,plVar5 + 0x53,plVar5 + 0x5f);
+      plVar5[100] = uVar6;
+      if (uVar6 < 0xfffffffffffff001) {
+        FUN_4087e1d8(*plVar5,s__s_power_supply_register_success_41819f22,plVar5[0x53]);
+      }
+      else {
+        FUN_40882708(*plVar5,s__s_failed_to_register_psy_41840680,s_sc8541_psy_register_417dfccd);
+        uVar6 = (ulong)*(uint *)(plVar5 + 100);
+        if ((int)*(uint *)(plVar5 + 100) < 0) {
+          lVar8 = *plVar5;
+          pcVar9 = s__s_psy_register_failed__d__419ac1e9;
+          goto LAB_40df2a1c;
+        }
+      }
+      if (0xff < *(uint *)((long)plVar5 + 0x25c)) {
+        lVar8 = *plVar5;
+        pcVar9 = s_irq_gpio_not_provided_41794a5a;
+LAB_40df2a08:
+        FUN_40882708(lVar8,pcVar9);
+        uVar6 = 0xffffffea;
+LAB_40df2a10:
+        lVar8 = *plVar5;
+        pcVar9 = s__s_register_irq_fail__d__417f34c6;
+        goto LAB_40df2a1c;
+      }
+      iVar4 = FUN_4069a2e4(*(uint *)((long)plVar5 + 0x25c),1,0x417a78e6);
+      if (iVar4 != 0) {
+        lVar8 = *plVar5;
+        pcVar9 = s_failed_to_request_sc8541_irq_4188c338;
+        goto LAB_40df2a08;
+      }
+      FUN_406938ec(*(undefined4 *)((long)plVar5 + 0x25c));
+      iVar4 = FUN_40697614();
+      *(int *)(plVar5 + 0x4c) = iVar4;
+      if (iVar4 < 0) {
+        lVar8 = *plVar5;
+        pcVar9 = s_failed_to_gpio_to_irq_4195fd63;
+        goto LAB_40df2a08;
+      }
+      if (iVar4 != 0) {
+        uVar3 = FUN_402b4760(plVar5[1] + 0x20,iVar4,0,0x4126ee20,0x2002,
+                             *(undefined8 *)((long)*(int *)((long)plVar5 + 0x264) * 8 + 0x41b250a8),
+                             plVar5);
+        if (-1 < (int)uVar3) {
+          FUN_402ae9ac((int)plVar5[0x4c],1);
+          goto LAB_40df2a94;
+        }
+        uVar6 = (ulong)uVar3;
+        FUN_40882708(*plVar5,s_request_irq_for_irq__d_failed__r_4176d656,(int)plVar5[0x4c],uVar6);
+        goto LAB_40df2a10;
+      }
+LAB_40df2a94:
+      uVar6 = FUN_40dd9534(plVar5[0x52],lVar1,plVar5,0x41b24dc8,0x41b25038);
+      plVar5[0x51] = uVar6;
+      if ((uVar6 != 0) && (uVar6 < 0xfffffffffffff001)) {
+        pcVar9 = s_master_4189035a;
+        if (*(int *)((long)plVar5 + 0x264) != 1) {
+          pcVar9 = s_slave_4193d5b4;
+        }
+        FUN_40882708(*plVar5,s_sc8541__s__probe_successfully__417cd299,pcVar9);
+        uVar6 = 0;
+        goto LAB_40df2444;
+      }
+      FUN_40882708(*plVar5,s_Fail_to_register_charger__4188c2e9);
+    }
+    FUN_40df6148(plVar5[100]);
+  }
+  else {
+    FUN_40882708(*plVar5,s_fail_to_valid_gpio____d_417b9f02);
+    uVar6 = 0xffffffea;
+LAB_40df2984:
+    FUN_40882708(*plVar5,s__s_parse_dt_failed__d__418d9996,s_sc8541_charger_probe_4182d8f5,uVar6);
+  }
+LAB_40df2428:
+  FUN_4088c1d0(lVar1,plVar5);
+LAB_40df2434:
+  FUN_40882708(lVar1,s_sc8541_probe_fail_4182d90a);
+LAB_40df2444:
+  if (DAT_41d73168 == lStack_70) {
+    return uVar6 & 0xffffffff;
+  }
+                    /* WARNING: Subroutine does not return */
+  FUN_4022cdd8();
+}
+
+ (GhidraScript)  
+INFO  REPORT: Save succeeded for processed file: /stock-bl8000-Image (HeadlessAnalyzer)  

@@ -1,0 +1,554 @@
+openjdk version "27" 2026-09-15
+OpenJDK Runtime Environment (build 27+36)
+OpenJDK 64-Bit Server VM (build 27+36, mixed mode)
+INFO  Using log config file: jar:file:/home/Twin/tools/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: /home/Twin/.config/ghidra/ghidra_12.1.4_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: /home/Twin/.config/ghidra/ghidra_12.1.4_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (855 ms) (ClassSearcher)  
+WARNING: Final field name in class ghidra.util.charset.CharsetInfo has been mutated reflectively by class com.google.gson.internal.bind.ReflectiveTypeAdapterFactory$2 in unnamed module @56cdfb3b (file:/home/Twin/tools/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/gson-2.13.2.jar)
+WARNING: Use --enable-final-field-mutation=ALL-UNNAMED to avoid a warning
+WARNING: Mutating final fields will be blocked in a future release unless final field mutation is enabled
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (2416 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 59 extension points (20 false positives) (ClassSearcher)  
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::staticFieldOffset has been called by org.apache.felix.framework.util.SecureAction (file:/home/Twin/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/lib/org.apache.felix.framework-7.0.5.jar)
+WARNING: Please consider reporting this to the maintainers of class org.apache.felix.framework.util.SecureAction
+WARNING: sun.misc.Unsafe::staticFieldOffset will be removed in a future release
+INFO  HEADLESS Script Paths:
+    /home/Twin/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
+    /home/Twin/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts
+    /home/Twin/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
+    /home/Twin/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
+    /home/Twin/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
+    /home/Twin/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SwiftDemangler/ghidra_scripts
+    /home/Twin/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
+    /home/Twin/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
+    /home/Twin/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts
+    /home/Twin/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
+    /home/Twin/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
+    /home/Twin/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /home/Twin/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
+    /home/Twin/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
+    /home/Twin/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /home/Twin/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /home/Twin/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /home/Twin/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/ghidra_scripts
+    /home/Twin/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
+    /tmp
+    /home/Twin/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /home/Twin/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /home/Twin/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: /tmp/stock-ghidra-project/StockBL8000 (HeadlessAnalyzer)  
+INFO  Opening project: /tmp/stock-ghidra-project/StockBL8000 (HeadlessProject)  
+INFO  REPORT: Processing project file: /stock-bl8000-Image (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: ScanSc8541Functions.java  (HeadlessAnalyzer)  
+INFO  SCRIPT: /tmp/ScanSc8541Functions.java (HeadlessAnalyzer)  
+INFO  ScanSc8541Functions.java> 
+FUNCTION 40de2c70 FUN_40de2c70 (GhidraScript)  
+INFO  ScanSc8541Functions.java> 
+undefined8 FUN_40de2c70(long param_1,undefined8 param_2,undefined8 param_3)
+
+{
+  int iVar1;
+  undefined8 uVar2;
+  uint *puVar3;
+  
+  puVar3 = *(uint **)(param_1 + -0xb0);
+  if ((0 < DAT_41f14f60) &&
+     (iVar1 = FUN_412315ac(&DAT_41f15778,s_dvchg1_dev_event_419859fe), iVar1 != 0)) {
+    FUN_402a7870(&DAT_418404ce,s_dvchg1_dev_event_419859fe,param_2);
+  }
+  if ((*puVar3 & 0xfffffffe) == 0xe) {
+    uVar2 = FUN_40def7b0(param_1 + -200,1,param_2,param_3);
+  }
+  else {
+    uVar2 = 0;
+  }
+  return uVar2;
+}
+
+ (GhidraScript)  
+INFO  ScanSc8541Functions.java> 
+FUNCTION 40de2d10 FUN_40de2d10 (GhidraScript)  
+INFO  ScanSc8541Functions.java> 
+undefined8 FUN_40de2d10(long param_1,undefined8 param_2,undefined8 param_3)
+
+{
+  int iVar1;
+  undefined8 uVar2;
+  uint *puVar3;
+  
+  puVar3 = *(uint **)(param_1 + -0xf8);
+  if ((0 < DAT_41f14f60) &&
+     (iVar1 = FUN_412315ac(&DAT_41f157c8,s_dvchg2_dev_event_418b3486), iVar1 != 0)) {
+    FUN_402a7870(&DAT_418404ce,s_dvchg2_dev_event_418b3486,param_2);
+  }
+  if ((*puVar3 & 0xfffffffe) == 0xe) {
+    uVar2 = FUN_40def7b0(param_1 + -0x110,1,param_2,param_3);
+  }
+  else {
+    uVar2 = 0;
+  }
+  return uVar2;
+}
+
+ (GhidraScript)  
+INFO  ScanSc8541Functions.java> 
+FUNCTION 40df2b80 FUN_40df2b80 (GhidraScript)  
+INFO  ScanSc8541Functions.java> 
+int FUN_40df2b80(undefined8 *param_1)
+
+{
+  uint uVar1;
+  int iVar2;
+  int iVar3;
+  long lVar4;
+  undefined4 local_184;
+  uint local_180 [74];
+  long local_58;
+  
+  local_58 = DAT_41d73168;
+  local_180[1] = *(uint *)(param_1 + 0x39);
+  local_180[2] = 1;
+  local_180[0] = 0;
+  local_180[3] = *(undefined4 *)((long)param_1 + 0x1cc);
+  local_180[4] = 2;
+  local_180[5] = *(uint *)(param_1 + 0x3a);
+  local_180[6] = 3;
+  local_180[7] = *(undefined4 *)((long)param_1 + 0x1d4);
+  local_180[8] = 4;
+  local_180[9] = *(uint *)(param_1 + 0x3b);
+  local_180[10] = 5;
+  local_180[0xb] = *(undefined4 *)((long)param_1 + 0x1dc);
+  local_180[0xc] = 6;
+  local_180[0xd] = *(uint *)(param_1 + 0x3c);
+  local_180[0xe] = 7;
+  local_180[0xf] = *(undefined4 *)((long)param_1 + 0x1e4);
+  local_180[0x10] = 8;
+  local_180[0x11] = *(uint *)(param_1 + 0x3d);
+  local_180[0x12] = 9;
+  local_180[0x13] = *(undefined4 *)((long)param_1 + 0x1ec);
+  local_180[0x14] = 10;
+  local_180[0x15] = *(uint *)(param_1 + 0x3e);
+  local_180[0x16] = 0xb;
+  local_180[0x17] = *(undefined4 *)((long)param_1 + 500);
+  local_180[0x18] = 0xc;
+  local_180[0x19] = *(uint *)(param_1 + 0x3f);
+  local_180[0x1a] = 0xd;
+  local_180[0x1b] = *(undefined4 *)((long)param_1 + 0x1fc);
+  local_180[0x1c] = 0xe;
+  local_180[0x1d] = *(uint *)(param_1 + 0x40);
+  local_180[0x1e] = 0xf;
+  local_180[0x1f] = *(undefined4 *)((long)param_1 + 0x204);
+  local_180[0x20] = 0x10;
+  local_180[0x21] = *(uint *)(param_1 + 0x41);
+  local_180[0x22] = 0x11;
+  local_180[0x23] = *(undefined4 *)((long)param_1 + 0x20c);
+  local_180[0x24] = 0x12;
+  local_180[0x25] = *(uint *)(param_1 + 0x42);
+  local_180[0x26] = 0x13;
+  local_180[0x27] = *(undefined4 *)((long)param_1 + 0x214);
+  local_180[0x28] = 0x14;
+  local_180[0x29] = *(uint *)(param_1 + 0x43);
+  local_180[0x2a] = 0x15;
+  local_180[0x2b] = *(undefined4 *)((long)param_1 + 0x21c);
+  local_180[0x2c] = 0x16;
+  local_180[0x2d] = *(uint *)(param_1 + 0x44);
+  local_180[0x2e] = 0x17;
+  local_180[0x2f] = *(undefined4 *)((long)param_1 + 0x224);
+  local_180[0x30] = 0x18;
+  local_180[0x31] = *(uint *)(param_1 + 0x45);
+  local_180[0x32] = 0x19;
+  local_180[0x33] = *(undefined4 *)((long)param_1 + 0x22c);
+  local_180[0x34] = 0x20;
+  local_180[0x35] = *(uint *)(param_1 + 0x46);
+  local_180[0x36] = 0x21;
+  local_180[0x37] = *(undefined4 *)((long)param_1 + 0x234);
+  local_180[0x38] = 0x22;
+  local_180[0x39] = *(uint *)(param_1 + 0x47);
+  local_180[0x3a] = 0x23;
+  local_180[0x3b] = *(undefined4 *)((long)param_1 + 0x23c);
+  local_180[0x3c] = 0x24;
+  local_180[0x3d] = *(uint *)(param_1 + 0x48);
+  local_180[0x3e] = 0x25;
+  local_180[0x3f] = *(undefined4 *)((long)param_1 + 0x244);
+  local_180[0x40] = 0x26;
+  local_180[0x41] = *(uint *)(param_1 + 0x49);
+  local_180[0x42] = 0x27;
+  local_180[0x43] = *(undefined4 *)((long)param_1 + 0x24c);
+  local_180[0x44] = 0x28;
+  local_180[0x45] = *(uint *)(param_1 + 0x4a);
+  local_180[0x46] = 0x32;
+  local_180[0x47] = *(undefined4 *)((long)param_1 + 0x254);
+  local_180[0x48] = 0x33;
+  local_180[0x49] = *(uint *)(param_1 + 0x4b);
+  iVar2 = FUN_408a9978(param_1[0x1d],0xffffffff,1,0,0,0);
+  if (iVar2 < 0) {
+    FUN_40882708(*param_1,s_sc8541_read_field__d_fail___d_41840624,0x1a,iVar2);
+    FUN_40882708(*param_1,s__s_Failed_to_reset_registers__d__417f3521,s_sc8541_init_device_41926529,
+                 iVar2);
+  }
+  FUN_402cddf8(10);
+  lVar4 = 0;
+  do {
+    uVar1 = *(uint *)((long)local_180 + lVar4);
+    iVar2 = FUN_408a9978(param_1[(ulong)uVar1 + 3],0xffffffff,
+                         *(undefined4 *)((long)local_180 + lVar4 + 4),0,0,0);
+    if (iVar2 < 0) {
+      FUN_40882708(*param_1,s_sc8541_read_field__d_fail___d_41840624,(ulong)uVar1,iVar2);
+    }
+    lVar4 = lVar4 + 8;
+  } while (lVar4 != 0x128);
+  if (*(int *)((long)param_1 + 0x264) == 2) {
+    iVar2 = FUN_408a9978(param_1[0xc],0xffffffff,1,0,0,0);
+    if (iVar2 < 0) {
+      FUN_40882708(*param_1,s_sc8541_read_field__d_fail___d_41840624,9,iVar2);
+      FUN_40882708(*param_1,s__s_Failed_to_set_vbus_in_range___41840643,
+                   s_sc8541_init_device_41926529,iVar2);
+    }
+  }
+  iVar3 = 0;
+  do {
+    FUN_408aa698(param_1[2],iVar3,&local_184);
+    FUN_40882708(*param_1,s__s_reg_0x_02x____0x_02x_41840667,s_sc8541_dump_reg_4192653c,iVar3,
+                 local_184);
+    iVar3 = iVar3 + 1;
+  } while (iVar3 != 0x43);
+  if (DAT_41d73168 == local_58) {
+    return iVar2;
+  }
+                    /* WARNING: Subroutine does not return */
+  FUN_4022cdd8();
+}
+
+ (GhidraScript)  
+INFO  ScanSc8541Functions.java> 
+FUNCTION 40df332c FUN_40df332c (GhidraScript)  
+INFO  ScanSc8541Functions.java> 
+int FUN_40df332c(undefined8 *param_1,uint param_2,int *param_3)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  undefined8 uVar4;
+  char *pcVar5;
+  ulong uVar6;
+  ushort local_4c [2];
+  long local_48;
+  
+  local_48 = DAT_41d73168;
+  local_4c[0] = 0;
+  if ((int)param_2 < 10) {
+    FUN_4087e1d8(*param_1,s__s__d_417c0062,s_sc8541_enable_adc_419ac21a,1);
+    iVar1 = FUN_408a9978(param_1[0x30],0xffffffff,1,0,0,0);
+    if (iVar1 < 0) {
+      FUN_40882708(*param_1,s_sc8541_read_field__d_fail___d_41840624,0x2d,iVar1);
+    }
+    FUN_402cddf8(0x32);
+    iVar1 = param_2 * 2 + 0x25;
+    iVar2 = FUN_408ab5a8(param_1[2],iVar1,local_4c,2);
+    if (iVar2 < 0) {
+      uVar4 = *param_1;
+      pcVar5 = s_sc8541_read__02x_block_failed__d_418c7017;
+      iVar3 = iVar2;
+    }
+    else {
+      uVar6 = -(ulong)(param_2 >> 0x1f) & 0xfffffffc00000000 | (ulong)param_2 << 2;
+      iVar1 = 0;
+      if (*(int *)(&DAT_41b25080 + uVar6) != 0) {
+        iVar1 = (int)((((local_4c[0] & 0xff00) << 8 | (uint)local_4c[0] << 0x18) >> 0x10) *
+                     *(int *)(&DAT_41b25058 + uVar6)) / *(int *)(&DAT_41b25080 + uVar6);
+      }
+      *param_3 = iVar1;
+      FUN_4087e1d8(*param_1,s__s__d__d_41998b54,s_sc8541_get_adc_data_41794a31,param_2);
+      FUN_4087e1d8(*param_1,s__s__d_417c0062,s_sc8541_enable_adc_419ac21a,0);
+      iVar3 = FUN_408a9978(param_1[0x30],0xffffffff,0,0,0,0);
+      if (-1 < iVar3) goto LAB_40df34ac;
+      uVar4 = *param_1;
+      pcVar5 = s_sc8541_read_field__d_fail___d_41840624;
+      iVar1 = 0x2d;
+    }
+    FUN_40882708(uVar4,pcVar5,iVar1,iVar3);
+  }
+  else {
+    iVar2 = -0x16;
+  }
+LAB_40df34ac:
+  if (DAT_41d73168 == local_48) {
+    return iVar2;
+  }
+                    /* WARNING: Subroutine does not return */
+  FUN_4022cdd8();
+}
+
+ (GhidraScript)  
+INFO  ScanSc8541Functions.java> 
+FUNCTION 40df36c8 FUN_40df36c8 (GhidraScript)  
+INFO  ScanSc8541Functions.java> 
+int FUN_40df36c8(long param_1,undefined8 param_2)
+
+{
+  int iVar1;
+  undefined8 *puVar2;
+  int local_3c;
+  long local_38;
+  
+  local_38 = DAT_41d73168;
+  puVar2 = *(undefined8 **)(param_1 + 0xf0);
+  iVar1 = FUN_408ab324(puVar2[0x2c],&local_3c);
+  if (iVar1 < 0) {
+    FUN_40882708(*puVar2,s_sc8541_read_field__d_fail___d_41840624,0x29,iVar1);
+  }
+  *(bool *)param_2 = local_3c != 0;
+  FUN_4087e1d8(*puVar2,s__s__d_417c0062,s_sc8541_check_charge_enabled_4175b2a2);
+  if (DAT_41d73168 == local_38) {
+    return iVar1;
+  }
+                    /* WARNING: Subroutine does not return */
+  FUN_4022cdd8();
+}
+
+ (GhidraScript)  
+INFO  ScanSc8541Functions.java> 
+FUNCTION 40df3774 FUN_40df3774 (GhidraScript)  
+INFO  ScanSc8541Functions.java> 
+int FUN_40df3774(long param_1,uint param_2)
+
+{
+  int iVar1;
+  ulong uVar2;
+  undefined8 *puVar3;
+  
+  puVar3 = *(undefined8 **)(param_1 + 0xf0);
+  if (param_2 < 0xf4628) {
+    uVar2 = 0;
+  }
+  else if (param_2 < 8000000) {
+    uVar2 = (ulong)(param_2 / 1000 - 1000 & 0xffff) / 0xfa;
+  }
+  else {
+    uVar2 = 0x1c;
+  }
+  FUN_4087e1d8(*puVar3,s__s__d__d_4175b2d0,s_sc8541_set_busocp_th_419ac22c,(ulong)param_2 / 1000,
+               uVar2);
+  iVar1 = FUN_408a9978(puVar3[0x12],0xffffffff,uVar2,0,0,0);
+  if (iVar1 < 0) {
+    FUN_40882708(*puVar3,s_sc8541_read_field__d_fail___d_41840624,0xf,iVar1);
+  }
+  return iVar1;
+}
+
+ (GhidraScript)  
+INFO  ScanSc8541Functions.java> 
+FUNCTION 40df3844 FUN_40df3844 (GhidraScript)  
+INFO  ScanSc8541Functions.java> 
+int FUN_40df3844(long param_1,uint param_2)
+
+{
+  int iVar1;
+  ulong uVar2;
+  undefined8 *puVar3;
+  
+  puVar3 = *(undefined8 **)(param_1 + 0xf0);
+  if (param_2 < 0x6ad3a8) {
+    uVar2 = 0;
+  }
+  else if (param_2 < 0xcbb470) {
+    uVar2 = (ulong)(param_2 / 1000 - 7000 & 0xffff) / 0x32;
+  }
+  else {
+    uVar2 = 0x7f;
+  }
+  FUN_4087e1d8(*puVar3,s__s__d__d_4175b2d0,s_sc8541_set_busovp_th_4188c371,(ulong)param_2 / 1000,
+               uVar2);
+  iVar1 = FUN_408a9978(puVar3[0xe],0xffffffff,uVar2,0,0,0);
+  if (iVar1 < 0) {
+    FUN_40882708(*puVar3,s_sc8541_read_field__d_fail___d_41840624,0xb,iVar1);
+  }
+  return iVar1;
+}
+
+ (GhidraScript)  
+INFO  ScanSc8541Functions.java> 
+FUNCTION 40df3918 FUN_40df3918 (GhidraScript)  
+INFO  ScanSc8541Functions.java> 
+int FUN_40df3918(long param_1,uint param_2)
+
+{
+  int iVar1;
+  ulong uVar2;
+  undefined8 *puVar3;
+  
+  puVar3 = *(undefined8 **)(param_1 + 0xf0);
+  if (param_2 < 1000) {
+    uVar2 = 0;
+  }
+  else if (param_2 < 12700000) {
+    uVar2 = (ulong)(param_2 / 1000 & 0xffff) / 100;
+  }
+  else {
+    uVar2 = 0x7f;
+  }
+  FUN_4087e1d8(*puVar3,s__s__d__d_4175b2d0,s_sc8541_set_batocp_th_4176d6a8,(ulong)param_2 / 1000,
+               uVar2);
+  iVar1 = FUN_408a9978(puVar3[8],0xffffffff,uVar2,0,0,0);
+  if (iVar1 < 0) {
+    FUN_40882708(*puVar3,s_sc8541_read_field__d_fail___d_41840624,5,iVar1);
+  }
+  return iVar1;
+}
+
+ (GhidraScript)  
+INFO  ScanSc8541Functions.java> 
+FUNCTION 40df39dc FUN_40df39dc (GhidraScript)  
+INFO  ScanSc8541Functions.java> 
+int FUN_40df39dc(long param_1,uint param_2)
+
+{
+  int iVar1;
+  ulong uVar2;
+  undefined8 *puVar3;
+  
+  puVar3 = *(undefined8 **)(param_1 + 0xf0);
+  if (param_2 < 0x3a9be8) {
+    uVar2 = 0;
+  }
+  else if (param_2 < 0x4df8f0) {
+    uVar2 = (ulong)(param_2 / 1000 - 0xf00 & 0xffff) / 10;
+  }
+  else {
+    uVar2 = 0x7f;
+  }
+  FUN_4087e1d8(*puVar3,s__s__d__d_4175b2d0,s_sc8541_set_batovp_th_418b356f,(ulong)param_2 / 1000,
+               uVar2);
+  iVar1 = FUN_408a9978(puVar3[4],0xffffffff,uVar2,0,0,0);
+  if (iVar1 < 0) {
+    FUN_40882708(*puVar3,s_sc8541_read_field__d_fail___d_41840624,1,iVar1);
+  }
+  return iVar1;
+}
+
+ (GhidraScript)  
+INFO  ScanSc8541Functions.java> 
+FUNCTION 40df3aac FUN_40df3aac (GhidraScript)  
+INFO  ScanSc8541Functions.java> 
+int FUN_40df3aac(long param_1,uint param_2)
+
+{
+  int iVar1;
+  ulong uVar2;
+  undefined8 *puVar3;
+  
+  puVar3 = *(undefined8 **)(param_1 + 0xf0);
+  if (param_2 < 61000) {
+    uVar2 = 0;
+  }
+  else if (param_2 >> 9 < 0x753) {
+    uVar2 = (ulong)(param_2 / 1000 - 0x3c & 0xffff) / 0x3c;
+  }
+  else {
+    uVar2 = 0xf;
+  }
+  FUN_4087e1d8(*puVar3,s__s__d__d_4175b2d0,s_sc8541_set_vbatovp_alarm_41998baa,(ulong)param_2 / 1000
+               ,uVar2);
+  iVar1 = FUN_408a9978(puVar3[6],0xffffffff,uVar2,0,0,0);
+  if (iVar1 < 0) {
+    FUN_40882708(*puVar3,s_sc8541_read_field__d_fail___d_41840624,3,iVar1);
+  }
+  return iVar1;
+}
+
+ (GhidraScript)  
+INFO  ScanSc8541Functions.java> 
+FUNCTION 40df3b74 FUN_40df3b74 (GhidraScript)  
+INFO  ScanSc8541Functions.java> 
+undefined8 FUN_40df3b74(long param_1)
+
+{
+  FUN_40882708(**(undefined8 **)(param_1 + 0xf0),&DAT_417ab348,
+               s_mtk_sc8541_reset_vbatovp_alarm_41866029);
+  return 0;
+}
+
+ (GhidraScript)  
+INFO  ScanSc8541Functions.java> 
+FUNCTION 40df3ba4 FUN_40df3ba4 (GhidraScript)  
+INFO  ScanSc8541Functions.java> 
+int FUN_40df3ba4(long param_1,uint param_2)
+
+{
+  int iVar1;
+  ulong uVar2;
+  undefined8 *puVar3;
+  
+  puVar3 = *(undefined8 **)(param_1 + 0xf0);
+  if (param_2 < 0x6ad3a8) {
+    uVar2 = 0;
+  }
+  else if (param_2 < 0xcbb470) {
+    uVar2 = (ulong)(param_2 / 1000 - 7000 & 0xffff) / 0x32;
+  }
+  else {
+    uVar2 = 0x7f;
+  }
+  FUN_4087e1d8(*puVar3,s__s__d__d_4175b2d0,s_sc8541_set_vbusovp_alarm_41819f57,(ulong)param_2 / 1000
+               ,uVar2);
+  iVar1 = FUN_408a9978(puVar3[0x10],0xffffffff,uVar2,0,0,0);
+  if (iVar1 < 0) {
+    FUN_40882708(*puVar3,s_sc8541_read_field__d_fail___d_41840624,0xd,iVar1);
+  }
+  return iVar1;
+}
+
+ (GhidraScript)  
+INFO  ScanSc8541Functions.java> 
+FUNCTION 40df3c78 FUN_40df3c78 (GhidraScript)  
+INFO  ScanSc8541Functions.java> 
+undefined8 FUN_40df3c78(long param_1)
+
+{
+  FUN_40882708(**(undefined8 **)(param_1 + 0xf0),&DAT_417ab348,
+               s_mtk_sc8541_reset_vbusovp_alarm_41878677);
+  return 0;
+}
+
+ (GhidraScript)  
+INFO  ScanSc8541Functions.java> 
+FUNCTION 40df3ca8 FUN_40df3ca8 (GhidraScript)  
+INFO  ScanSc8541Functions.java> 
+int FUN_40df3ca8(long param_1,undefined8 param_2)
+
+{
+  int iVar1;
+  undefined8 uVar2;
+  undefined8 *puVar3;
+  int local_2c;
+  long local_28;
+  
+  local_28 = DAT_41d73168;
+  puVar3 = *(undefined8 **)(param_1 + 0xf0);
+  iVar1 = FUN_408ab324(puVar3[0x2e],&local_2c);
+  uVar2 = *puVar3;
+  if (iVar1 < 0) {
+    FUN_40882708(uVar2,s_sc8541_read_field__d_fail___d_41840624,0x2b,iVar1);
+  }
+  else {
+    FUN_4087e1d8(uVar2,s__s__d_417c0062,s_sc8541_is_vbuslowerr_4195fd7a,local_2c);
+    *(bool *)param_2 = local_2c != 0;
+  }
+  if (DAT_41d73168 == local_28) {
+    return iVar1;
+  }
+                    /* WARNING: Subroutine does not return */
+  FUN_4022cdd8();
+}
+
+ (GhidraScript)  
+INFO  REPORT: Save succeeded for processed file: /stock-bl8000-Image (HeadlessAnalyzer)  

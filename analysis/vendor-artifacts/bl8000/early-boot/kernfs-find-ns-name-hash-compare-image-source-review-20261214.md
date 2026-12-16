@@ -1,0 +1,22 @@
+# Factory `kernfs_find_ns()` name hash/compare — Image/source review — 2026-12-14
+
+## Evidence identity
+
+Factory Image SHA-256: `d3e99b245c0bf891e009d77b1ff56816b5f0f5f2abb33f5432ab4df801059c35`.
+Factory KALLSYMS names `kernfs_find_ns` at `0xffffff80084aec60`. Its existing read-only/no-analysis Ghidra raw/pseudocode/xrefs are in `kernfs-unmerge-kernfs-helper-image-evidence-20261214.json` (body ends at `0xffffff80084aeda3`; six recorded entry references). No new Ghidra export was needed. The caller/helper batch target map is `kernfs-unmerge-call-targets-kallsyms-lookup-20261214.txt`. New exact call-target lookup, `kernfs-name-helper-call-targets-20261214.txt`, resolves the inline hash helper's string functions as `strlen` (`0xffffff800808c880`) and `strcmp` (`0xffffff800808c72c`). The direct helper implementations have no standalone KALLSYMS body in this Image; the kernfs hash/compare logic is inlined into `kernfs_find_ns()`.
+
+Active sources reviewed: `fs/kernfs/dir.c:298–327,828–859`, `include/linux/stringhash.h:39–55`, `include/linux/hash.h:12–18,56–78`, `include/linux/kernfs.h` (`KERNFS_NS`). Current SHA-256: `dir.c` `eb3ae871f12d548528ce735d9a16a24c553f9f928bf281a198aa5f51e12b7549`; `stringhash.h` `d5516b7211c9c44dbec9aa3aff42515eefaaa24afb7a130496c483262cc1891f`; `hash.h` `8d61d3338052ca1710b9c1f5203203a0c24a5d76fc636a4a1e8b14e3911fb561`.
+
+## Checked factory logic
+
+- The Image compares `(ns != NULL)` with parent flag `KERNFS_NS` (bit `0x20`, `parent + 0x70`). On mismatch it reports the required/invalid namespace case, sets the return value to NULL, executes `BRK #0x800` at `0xffffff80084aecbc`, and the next encoded instruction branches to the shared NULL-return epilogue. This matches the active `kernfs_find_ns()` WARN-and-return-NULL branch. The exact relative-pointer `__bug_table` entry is at Image offset `0x1f470f0`: bytes `cc7b4efe0109`, where signed displacement `-0x01b18434` added to entry offset `0x1f470f0` resolves to Image offset `0x42ecbc` (VA `0xffffff80084aecbc`), and the 16-bit flags at `+4` are `0x0901` (`BUGFLAG_WARNING` plus taint 9). This matches the known factory `usb_gadget_probe_driver()` WARN entry (`0x0901`) and active `WARN(1, ...)` flag construction. The adjacent 8-byte candidate at `0x1f470e0` has flags `0x0903` but resolves to VA `0xffffff80084aebb4`, not this function's BRK; it must not be attributed to `kernfs_find_ns()`.
+- The Image seeds the hash from the namespace pointer, obtains `strlen(name)`, and for each unsigned byte applies `(hash + (c << 4) + (c >> 4)) * 11`. This is the active `init_name_hash(ns)` plus repeated `partial_name_hash(*name++, hash)`.
+- It applies the 64-bit golden-ratio hash multiplier `0x61c8864680b583eb`, takes the high 32 bits and masks to 31 bits. This matches active `end_name_hash()` via `hash_64(hash, 32)` on the 64-bit arm64 target, followed by the kernfs `0x7fffffff` mask.
+- Reserved hash results 0 and 1 are raised by 2; values at or above `INT_MAX` are clamped to `INT_MAX - 1`. The Image's select/clamp branches match the active source's reserved-value and `INT_MAX` handling.
+- The tree walk compares stored hash first, namespace pointer second, and `strcmp(query_name, stored_name)` only on equal hash and namespace. Exact match returns the node; otherwise the signed comparison selects the matching red-black child direction. This matches active `kernfs_name_compare()` and `kernfs_find_ns()`.
+
+The previously reviewed outer null/namespace gate and tree walk therefore now have the underlying hash and comparator semantics checked against active source. No source/control-flow discrepancy or patch was found. The factory body also uses the exact names `strlen` and `strcmp`; other hash operations are compiler-inlined.
+
+## Limits
+
+This closes only `kernfs_find_ns()` hashing, node comparison, and WARN bug-table attribution at bounded Image/source scope. It does not re-audit the generic `strlen`/`strcmp` bodies, red-black implementation, kernfs refs/locking, or runtime namespace/name state. The WARN record uses the expected relative-pointer layout (`CONFIG_GENERIC_BUG_RELATIVE_POINTERS=y`, `CONFIG_DEBUG_BUGVERBOSE` unset in the archived `stock-config-olddefconfig-20261205.config`); the exact Image record was checked against the known USB WARN entry. The 16-bit flags are read at record `+4`, as required by the non-verbose `struct bug_entry`; they are not read from `+6`. No #103 runtime evidence was used. No build, test, config generation, device action, boot, or flash was performed.

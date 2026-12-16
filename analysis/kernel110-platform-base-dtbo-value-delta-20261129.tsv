@@ -1,0 +1,163 @@
+path	compatible	property	change	reference	candidate
+/ramoops@4811f000	ramoops	compatible	added	<absent>	"[""ramoops""]"
+/ramoops@4811f000	ramoops	console-size	added	<absent>	<0x40000>
+/ramoops@4811f000	ramoops	reg	added	<absent>	<0x0 0x4811f000 0x0 0x40000>
+/chosen		bootargs	changed	<0x636f6e73 0x6f6c653d 0x74747930 0x20636f6e 0x736f6c65 0x3d747479 0x53302c39 0x32313630 0x306e3120 0x726f6f74 0x3d2f6465 0x762f7261 0x6d200909 0x9766d61 0x6c6c6f63 0x3d343030 0x4d20736c 0x75625f64 0x65627567 0x3d4f465a 0x50552073 0x77696f74 0x6c623d6e 0x6f666f72 0x63652009 0x909696e 0x69746361 0x6c6c5f64 0x65627567 0x3d312009 0x9096669 0x726d7761 0x72655f63 0x6c617373 0x2e706174 0x683d2f76 0x656e646f 0x722f6669 0x726d7761 0x72652009 0x9097061 0x67655f6f 0x776e6572 0x3d6f6e20 0x6c6f6f70 0x2e6d6178 0x5f706172 0x743d3700>	"[""console=ttyS0,921600n1 root=/dev/ram vmalloc=400M initcall_debug=1 earlycon=blramoops""]"
+/chosen		log_store	added	<absent>	<0xdf1100 0x10000>
+/mtk_lpm	mediatek,mtk-lpm	irq-remain	removed	<0x13 0x14 0x15 0x16 0x17 0x18 0x19 0x1a 0x1b 0x1c 0x1d 0x1e 0x1f 0x20 0x21 0x22 0x23>	<absent>
+/memory		reg	changed	<0x0 0x40000000 0x0 0x3e605000>	<0x0 0x40000000 0x3 0x0>
+/reserved-memory/reserve-memory-dram_r1_dummy_read	reserve-memory-dram_r1_dummy_read	alignment	added	<absent>	<0x0 0x1000>
+/reserved-memory/reserve-memory-dram_r1_dummy_read	reserve-memory-dram_r1_dummy_read	alloc-ranges	added	<absent>	<0x1 0xc0000000 0x1 0x7fffe000>
+/reserved-memory/reserve-memory-dram_r1_dummy_read	reserve-memory-dram_r1_dummy_read	compatible	added	<absent>	"[""reserve-memory-dram_r1_dummy_read""]"
+/reserved-memory/reserve-memory-dram_r1_dummy_read	reserve-memory-dram_r1_dummy_read	size	added	<absent>	<0x0 0x1000>
+/reserved-memory/reserve-memory-dram_r0_dummy_read	reserve-memory-dram_r0_dummy_read	alignment	added	<absent>	<0x0 0x1000>
+/reserved-memory/reserve-memory-dram_r0_dummy_read	reserve-memory-dram_r0_dummy_read	alloc-ranges	added	<absent>	<0x0 0x55100000 0x0 0x22ef0000>
+/reserved-memory/reserve-memory-dram_r0_dummy_read	reserve-memory-dram_r0_dummy_read	compatible	added	<absent>	"[""reserve-memory-dram_r0_dummy_read""]"
+/reserved-memory/reserve-memory-dram_r0_dummy_read	reserve-memory-dram_r0_dummy_read	size	added	<absent>	<0x0 0x1000>
+/reserved-memory/mblock-32-DPM-reserved	mediatek,DPM-reserved	compatible	added	<absent>	"[""mediatek,DPM-reserved""]"
+/reserved-memory/mblock-32-DPM-reserved	mediatek,DPM-reserved	no-map	added	<absent>	<empty>
+/reserved-memory/mblock-32-DPM-reserved	mediatek,DPM-reserved	reg	added	<absent>	<0x0 0xfbe70000 0x0 0x190000>
+/reserved-memory/mblock-31-mediatek,reserve-memory-adsp	mediatek,mediatek,reserve-memory-adsp	compatible	added	<absent>	"[""mediatek,mediatek,reserve-memory-adsp""]"
+/reserved-memory/mblock-31-mediatek,reserve-memory-adsp	mediatek,mediatek,reserve-memory-adsp	no-map	added	<absent>	<empty>
+/reserved-memory/mblock-31-mediatek,reserve-memory-adsp	mediatek,mediatek,reserve-memory-adsp	reg	added	<absent>	<0x0 0x7a000000 0x0 0xa20000>
+/reserved-memory/mblock-30-ap_md_c_smem	mediatek,ap_md_c_smem	compatible	added	<absent>	"[""mediatek,ap_md_c_smem""]"
+/reserved-memory/mblock-30-ap_md_c_smem	mediatek,ap_md_c_smem	no-map	added	<absent>	<empty>
+/reserved-memory/mblock-30-ap_md_c_smem	mediatek,ap_md_c_smem	reg	added	<absent>	<0x0 0x8a000000 0x0 0x2960000>
+/reserved-memory/mblock-29-ap_md_nc_smem	mediatek,ap_md_nc_smem	compatible	added	<absent>	"[""mediatek,ap_md_nc_smem""]"
+/reserved-memory/mblock-29-ap_md_nc_smem	mediatek,ap_md_nc_smem	no-map	added	<absent>	<empty>
+/reserved-memory/mblock-29-ap_md_nc_smem	mediatek,ap_md_nc_smem	reg	added	<absent>	<0x0 0x8e000000 0x0 0x1d0000>
+/reserved-memory/mblock-28-drdi_memory	mediatek,drdi_memory	compatible	added	<absent>	"[""mediatek,drdi_memory""]"
+/reserved-memory/mblock-28-drdi_memory	mediatek,drdi_memory	reg	added	<absent>	<0x0 0xde010000 0x0 0xe0000>
+/reserved-memory/mblock-27-md_mem_usage	mediatek,md_mem_usage	compatible	added	<absent>	"[""mediatek,md_mem_usage""]"
+/reserved-memory/mblock-27-md_mem_usage	mediatek,md_mem_usage	no-map	added	<absent>	<empty>
+/reserved-memory/mblock-27-md_mem_usage	mediatek,md_mem_usage	reg	added	<absent>	<0x0 0xf7180000 0x0 0x2180000>
+/reserved-memory/mblock-26-md_mem_usage	mediatek,md_mem_usage	compatible	added	<absent>	"[""mediatek,md_mem_usage""]"
+/reserved-memory/mblock-26-md_mem_usage	mediatek,md_mem_usage	no-map	added	<absent>	<empty>
+/reserved-memory/mblock-26-md_mem_usage	mediatek,md_mem_usage	reg	added	<absent>	<0x0 0xe0000000 0x0 0x79b0000>
+/reserved-memory/mblock-25-md_mem_usage	mediatek,md_mem_usage	compatible	added	<absent>	"[""mediatek,md_mem_usage""]"
+/reserved-memory/mblock-25-md_mem_usage	mediatek,md_mem_usage	no-map	added	<absent>	<empty>
+/reserved-memory/mblock-25-md_mem_usage	mediatek,md_mem_usage	reg	added	<absent>	<0x0 0xdf000000 0x0 0xf0000>
+/reserved-memory/mblock-24-md_mem_usage	mediatek,md_mem_usage	compatible	added	<absent>	"[""mediatek,md_mem_usage""]"
+/reserved-memory/mblock-24-md_mem_usage	mediatek,md_mem_usage	no-map	added	<absent>	<empty>
+/reserved-memory/mblock-24-md_mem_usage	mediatek,md_mem_usage	reg	added	<absent>	<0x0 0xde0f0000 0x0 0x10000>
+/reserved-memory/mblock-23-md_mem_usage	mediatek,md_mem_usage	compatible	added	<absent>	"[""mediatek,md_mem_usage""]"
+/reserved-memory/mblock-23-md_mem_usage	mediatek,md_mem_usage	no-map	added	<absent>	<empty>
+/reserved-memory/mblock-23-md_mem_usage	mediatek,md_mem_usage	reg	added	<absent>	<0x0 0xdc000000 0x0 0x2010000>
+/reserved-memory/mblock-22-ccci_tag_mem	mediatek,ccci_tag_mem	compatible	added	<absent>	"[""mediatek,ccci_tag_mem""]"
+/reserved-memory/mblock-22-ccci_tag_mem	mediatek,ccci_tag_mem	no-map	added	<absent>	<empty>
+/reserved-memory/mblock-22-ccci_tag_mem	mediatek,ccci_tag_mem	reg	added	<absent>	<0x0 0xbff70000 0x0 0x10000>
+/reserved-memory/mblock-21-SCP-reserved	mediatek,SCP-reserved	compatible	added	<absent>	"[""mediatek,SCP-reserved""]"
+/reserved-memory/mblock-21-SCP-reserved	mediatek,SCP-reserved	no-map	added	<absent>	<empty>
+/reserved-memory/mblock-21-SCP-reserved	mediatek,SCP-reserved	reg	added	<absent>	<0x0 0xb8400000 0x0 0x400000>
+/reserved-memory/mblock-20-SPM-reserved	mediatek,SPM-reserved	compatible	added	<absent>	"[""mediatek,SPM-reserved""]"
+/reserved-memory/mblock-20-SPM-reserved	mediatek,SPM-reserved	no-map	added	<absent>	<empty>
+/reserved-memory/mblock-20-SPM-reserved	mediatek,SPM-reserved	reg	added	<absent>	<0x0 0x77ff0000 0x0 0x10000>
+/reserved-memory/mblock-19-vpu_binary	mediatek,vpu_binary	compatible	added	<absent>	"[""mediatek,vpu_binary""]"
+/reserved-memory/mblock-19-vpu_binary	mediatek,vpu_binary	no-map	added	<absent>	<empty>
+/reserved-memory/mblock-19-vpu_binary	mediatek,vpu_binary	reg	added	<absent>	<0x0 0xb88d0000 0x0 0x1030000>
+/reserved-memory/mblock-18-framebuffer	mediatek,framebuffer	compatible	added	<absent>	"[""mediatek,framebuffer""]"
+/reserved-memory/mblock-18-framebuffer	mediatek,framebuffer	reg	added	<absent>	<0x0 0x7d150000 0x0 0x1eb0000>
+/reserved-memory/mblock-17-minirdump	mediatek,minirdump	compatible	added	<absent>	"[""mediatek,minirdump""]"
+/reserved-memory/mblock-17-minirdump	mediatek,minirdump	no-map	added	<absent>	<empty>
+/reserved-memory/mblock-17-minirdump	mediatek,minirdump	reg	added	<absent>	<0x0 0x48170000 0x0 0x10000>
+/reserved-memory/mblock-16-pstore	mediatek,pstore	compatible	added	<absent>	"[""mediatek,pstore""]"
+/reserved-memory/mblock-16-pstore	mediatek,pstore	no-map	added	<absent>	<empty>
+/reserved-memory/mblock-16-pstore	mediatek,pstore	reg	added	<absent>	<0x0 0x48090000 0x0 0xe0000>
+/reserved-memory/mblock-15-aee_debug_kinfo	mediatek,aee_debug_kinfo	compatible	added	<absent>	"[""mediatek,aee_debug_kinfo""]"
+/reserved-memory/mblock-15-aee_debug_kinfo	mediatek,aee_debug_kinfo	no-map	added	<absent>	<empty>
+/reserved-memory/mblock-15-aee_debug_kinfo	mediatek,aee_debug_kinfo	reg	added	<absent>	<0x0 0x48080000 0x0 0x10000>
+/reserved-memory/mblock-14-PICACHU	mediatek,PICACHU	compatible	added	<absent>	"[""mediatek,PICACHU""]"
+/reserved-memory/mblock-14-PICACHU	mediatek,PICACHU	no-map	added	<absent>	<empty>
+/reserved-memory/mblock-14-PICACHU	mediatek,PICACHU	reg	added	<absent>	<0x0 0xbfd00000 0x0 0x80000>
+/reserved-memory/mblock-13-MCUPM-reserved	mediatek,MCUPM-reserved	compatible	added	<absent>	"[""mediatek,MCUPM-reserved""]"
+/reserved-memory/mblock-13-MCUPM-reserved	mediatek,MCUPM-reserved	no-map	added	<absent>	<empty>
+/reserved-memory/mblock-13-MCUPM-reserved	mediatek,MCUPM-reserved	reg	added	<absent>	<0x0 0x7f500000 0x0 0x100000>
+/reserved-memory/mblock-12-tee-reserved	mediatek,tee-reserved	compatible	added	<absent>	"[""mediatek,tee-reserved""]"
+/reserved-memory/mblock-12-tee-reserved	mediatek,tee-reserved	no-map	added	<absent>	<empty>
+/reserved-memory/mblock-12-tee-reserved	mediatek,tee-reserved	reg	added	<absent>	<0x0 0xfc000000 0x0 0x4000000>
+/reserved-memory/mblock-11-SSPM-reserved	mediatek,SSPM-reserved	compatible	added	<absent>	"[""mediatek,SSPM-reserved""]"
+/reserved-memory/mblock-11-SSPM-reserved	mediatek,SSPM-reserved	no-map	added	<absent>	<empty>
+/reserved-memory/mblock-11-SSPM-reserved	mediatek,SSPM-reserved	reg	added	<absent>	<0x0 0x7feb0000 0x0 0x100000>
+/reserved-memory/mblock-10-tee-secmem	mediatek,tee-secmem	compatible	added	<absent>	"[""mediatek,tee-secmem""]"
+/reserved-memory/mblock-10-tee-secmem	mediatek,tee-secmem	no-map	added	<absent>	<empty>
+/reserved-memory/mblock-10-tee-secmem	mediatek,tee-secmem	reg	added	<absent>	<0x0 0x7f000000 0x0 0x400000>
+/reserved-memory/mblock-9-atf-log-reserved	mediatek,atf-log-reserved	compatible	added	<absent>	"[""mediatek,atf-log-reserved""]"
+/reserved-memory/mblock-9-atf-log-reserved	mediatek,atf-log-reserved	no-map	added	<absent>	<empty>
+/reserved-memory/mblock-9-atf-log-reserved	mediatek,atf-log-reserved	reg	added	<absent>	<0x0 0xbfe00000 0x0 0x40000>
+/reserved-memory/mblock-8-atf-ramdump-reserved	mediatek,atf-ramdump-reserved	compatible	added	<absent>	"[""mediatek,atf-ramdump-reserved""]"
+/reserved-memory/mblock-8-atf-ramdump-reserved	mediatek,atf-ramdump-reserved	no-map	added	<absent>	<empty>
+/reserved-memory/mblock-8-atf-ramdump-reserved	mediatek,atf-ramdump-reserved	reg	added	<absent>	<0x0 0xbff80000 0x0 0x80000>
+/reserved-memory/mblock-7-atf-reserved	mediatek,atf-reserved	compatible	added	<absent>	"[""mediatek,atf-reserved""]"
+/reserved-memory/mblock-7-atf-reserved	mediatek,atf-reserved	no-map	added	<absent>	<empty>
+/reserved-memory/mblock-7-atf-reserved	mediatek,atf-reserved	reg	added	<absent>	<0x0 0x48c00000 0x0 0x200000>
+/reserved-memory/mblock-5-gz-log	mediatek,gz-log	compatible	added	<absent>	"[""mediatek,gz-log""]"
+/reserved-memory/mblock-5-gz-log	mediatek,gz-log	reg	added	<absent>	<0x0 0x7f400000 0x0 0x41000>
+/reserved-memory/mblock-4-gz	mediatek,gz	compatible	added	<absent>	"[""mediatek,gz""]"
+/reserved-memory/mblock-4-gz	mediatek,gz	no-map	added	<absent>	<empty>
+/reserved-memory/mblock-4-gz	mediatek,gz	reg	added	<absent>	<0x0 0x7f600000 0x0 0x800000>
+/reserved-memory/mblock-3-emi_mbist_buf	mediatek,emi_mbist_buf	compatible	added	<absent>	"[""mediatek,emi_mbist_buf""]"
+/reserved-memory/mblock-3-emi_mbist_buf	mediatek,emi_mbist_buf	no-map	added	<absent>	<empty>
+/reserved-memory/mblock-3-emi_mbist_buf	mediatek,emi_mbist_buf	reg	added	<absent>	<0x0 0x7ffff000 0x0 0x1000>
+/reserved-memory/mblock-2-dramc-rk1	mediatek,dramc-rk1	compatible	added	<absent>	"[""mediatek,dramc-rk1""]"
+/reserved-memory/mblock-2-dramc-rk1	mediatek,dramc-rk1	no-map	added	<absent>	<empty>
+/reserved-memory/mblock-2-dramc-rk1	mediatek,dramc-rk1	reg	added	<absent>	<0x3 0x3fffe000 0x0 0x2000>
+/reserved-memory/mblock-1-dramc-rk0	mediatek,dramc-rk0	compatible	added	<absent>	"[""mediatek,dramc-rk0""]"
+/reserved-memory/mblock-1-dramc-rk0	mediatek,dramc-rk0	no-map	added	<absent>	<empty>
+/reserved-memory/mblock-1-dramc-rk0	mediatek,dramc-rk0	reg	added	<absent>	<0x1 0xbfffe000 0x0 0x2000>
+/reserved-memory/mblock-6-log_store	mediatek,log_store	compatible	added	<absent>	"[""mediatek,log_store""]"
+/reserved-memory/mblock-6-log_store	mediatek,log_store	no-map	added	<absent>	<empty>
+/reserved-memory/mblock-6-log_store	mediatek,log_store	reg	added	<absent>	<0x0 0x7ffbf000 0x0 0x40000>
+/reserved-memory/ssmr-reserved-cma_memory	shared-dma-pool	alloc-range	removed	<0x0 0xc0000000 0x0 0x10000000>	<absent>
+/reserved-memory/ssmr-reserved-cma_memory	shared-dma-pool	alloc-ranges	added	<absent>	<0x0 0xc0000000 0x0 0x10000000>
+/reserved-memory/ssmr-reserved-cma_memory	shared-dma-pool	size	changed	<0x0 0x10000000>	<0x0 0xc000000>
+/reserved-memory/reserve-memory-adsp_share	mediatek,reserve-memory-adsp_share	size	changed	<0x0 0x1000000>	<0x0 0x880000>
+/infracfg_ao@10001000	mediatek,infracfg_ao syscon	compatible	changed	"[""mediatek,infracfg_ao""]"	"[""mediatek,infracfg_ao"", ""syscon""]"
+/pinctrl/sel_down		phandle	added	<absent>	<0x1fd>
+/pinctrl/sel_down/pins_cmd_dat		output-low	added	<absent>	<empty>
+/pinctrl/sel_down/pins_cmd_dat		pinmux	added	<absent>	<0x600>
+/pinctrl/sel_up		phandle	added	<absent>	<0x1fc>
+/pinctrl/sel_up/pins_cmd_dat		output-high	added	<absent>	<empty>
+/pinctrl/sel_up/pins_cmd_dat		pinmux	added	<absent>	<0x600>
+/toprgu@10007000	mediatek,mt6877-wdt mediatek,mt6589-wdt mediatek,toprgu syscon simple-mfd	mediatek,rg_dfd_timeout	removed	<0x1ffff>	<absent>
+/pwrap@10026000/mt6359-pmic/mtk_ts_pmic	mediatek,mtk_ts_pmic	#interconnect-cells	removed	<0x1>	<absent>
+/pwrap@10026000/mt6359-pmic/mtk_ts_pmic	mediatek,mtk_ts_pmic	interconnects	removed	<0x55 0x1>	<absent>
+/emicen@10219000	mediatek,mt6877-emicen mediatek,common-emicen	ch_cnt	added	<absent>	<0x2>
+/emicen@10219000	mediatek,mt6877-emicen mediatek,common-emicen	rk_cnt	added	<absent>	<0x2>
+/emicen@10219000	mediatek,mt6877-emicen mediatek,common-emicen	rk_size	added	<absent>	<0x1 0x80000000 0x1 0x80000000>
+/emiisu	mediatek,mt6877-emiisu mediatek,common-emiisu	buf_addr	added	<absent>	<0x0 0x0>
+/emiisu	mediatek,mt6877-emiisu mediatek,common-emiisu	buf_size	added	<absent>	<0x800000>
+/emiisu	mediatek,mt6877-emiisu mediatek,common-emiisu	con_addr	added	<absent>	<0x0 0x11d86c>
+/emiisu	mediatek,mt6877-emiisu mediatek,common-emiisu	ver_addr	added	<absent>	<0x0 0x11d880>
+/emimpu@10226000	mediatek,mt6877-emimpu mediatek,common-emimpu	dram_end	added	<absent>	<0x3 0x3fffffff>
+/emimpu@10226000	mediatek,mt6877-emimpu mediatek,common-emimpu	dram_start	added	<absent>	<0x0 0x40000000>
+/dramc@10230000	mediatek,mt6877-dramc mediatek,common-dramc	ch_cnt	added	<absent>	<0x2>
+/dramc@10230000	mediatek,mt6877-dramc mediatek,common-dramc	dram_type	added	<absent>	<0x8>
+/dramc@10230000	mediatek,mt6877-dramc mediatek,common-dramc	freq_cnt	added	<absent>	<0x8>
+/dramc@10230000	mediatek,mt6877-dramc mediatek,common-dramc	freq_step	added	<absent>	<0x157c 0x10aa 0xe95 0xa6b 0x74a 0x640 0x4b0 0x320>
+/dramc@10230000	mediatek,mt6877-dramc mediatek,common-dramc	mr	added	<absent>	<0xffff 0xffff 0xffff 0xffff 0xffff 0xffff 0xffff 0xffff>
+/dramc@10230000	mediatek,mt6877-dramc mediatek,common-dramc	mr_cnt	added	<absent>	<0x4>
+/dramc@10230000	mediatek,mt6877-dramc mediatek,common-dramc	rk_cnt	added	<absent>	<0x2>
+/dramc@10230000	mediatek,mt6877-dramc mediatek,common-dramc	rk_size	added	<absent>	<0x30 0x30>
+/dramc@10230000	mediatek,mt6877-dramc mediatek,common-dramc	support_ch_cnt	added	<absent>	<0x2>
+/i2c5@11d00000/usb_type_c@4e	mediatek,usb_type_c	compatible	added	<absent>	"[""mediatek,usb_type_c""]"
+/i2c5@11d00000/usb_type_c@4e	mediatek,usb_type_c	phandle	added	<absent>	<0x25e>
+/i2c5@11d00000/usb_type_c@4e	mediatek,usb_type_c	reg	added	<absent>	<0x4e>
+/i2c5@11d00000/usb_type_c@4e	mediatek,usb_type_c	status	added	<absent>	"[""okay""]"
+/i2c5@11d00000/subpmic_ldo@64	mediatek,subpmic_ldo	compatible	added	<absent>	"[""mediatek,subpmic_ldo""]"
+/i2c5@11d00000/subpmic_ldo@64	mediatek,subpmic_ldo	phandle	added	<absent>	<0x260>
+/i2c5@11d00000/subpmic_ldo@64	mediatek,subpmic_ldo	reg	added	<absent>	<0x64>
+/i2c5@11d00000/subpmic_ldo@64	mediatek,subpmic_ldo	status	added	<absent>	"[""okay""]"
+/i2c5@11d00000/subpmic_pmic@1a	mediatek,subpmic_pmic	compatible	added	<absent>	"[""mediatek,subpmic_pmic""]"
+/i2c5@11d00000/subpmic_pmic@1a	mediatek,subpmic_pmic	phandle	added	<absent>	<0x25f>
+/i2c5@11d00000/subpmic_pmic@1a	mediatek,subpmic_pmic	reg	added	<absent>	<0x1a>
+/i2c5@11d00000/subpmic_pmic@1a	mediatek,subpmic_pmic	status	added	<absent>	"[""okay""]"
+/i2c5@11d00000/subpmic@34	mediatek,subpmic	compatible	added	<absent>	"[""mediatek,subpmic""]"
+/i2c5@11d00000/subpmic@34	mediatek,subpmic	phandle	added	<absent>	<0x25d>
+/i2c5@11d00000/subpmic@34	mediatek,subpmic	reg	added	<absent>	<0x34>
+/i2c5@11d00000/subpmic@34	mediatek,subpmic	status	added	<absent>	"[""okay""]"
+/usb0@11201000	mediatek,mtu3	dr_mode	changed	"[""otg""]"	"[""peripheral""]"
+/extcon_usb	mediatek,extcon-usb	charger	removed	<0xca>	<absent>
+/type_c_port0		interrupt-parent	removed	<0xcd>	<absent>
+/type_c_port0		interrupts	removed	<0x40 0x0>	<absent>
+/type_c_port0		mt6360pd,intr_gpio	changed	<0x44 0x18 0x0>	<0x44 0x5 0x0>
+/type_c_port0		mt6360pd,intr_gpio_num	changed	<0x18>	<0x5>

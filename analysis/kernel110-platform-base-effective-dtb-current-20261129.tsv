@@ -1,0 +1,1099 @@
+path	status	compatible	properties
+/	okay	mediatek,MT6877	model,compatible,interrupt-parent,#address-cells,#size-cells
+/__symbols__	disabled		chosen,cluster0_opp,cluster1_opp,cpu0,cpu1,cpu2,cpu3,cpu4,cpu5,cpu6,cpu7,doe_dvfs_cl0,doe_dvfs_cl1,cpuoff_l,cpuoff_b,clusteroff_l,clusteroff_b,mcusysoff,s2idle,mtk_lpm,cpupm_sysram,lpm_sysram,edge_keypad,edge_mdwdt,level_vpu_core0,level_vpu_core1,level_mtk_mdla0,level_edma0,level_mali0,level_mali1,level_mali2,level_mali3,level_mali4,level_i2c0,level_btif_tx,level_btif_rx,level_bt,level_cam1,level_cam2,bus26m,infra,syspll,dram_s0,dram_s1,rc_bus26m,rc_syspll,rc_dram,mcusys_ctrl,reserved_memory,ssmr_cma_mem,consys_mem,wifi_mem,gps_mem,gic,hwrng,clkitg,clk32k,clk26m,clk13m,ulposc,mcupm,topckgen,topckgen_clk,infracfg_ao,infracfg_ao_clk,infracfg_rst,scp_infra,scpsys,mdpsys_config_clk,ipesys_clk,vdec_gcon_clk,venc_gcon_clk,imgsys1_clk,imgsys2_clk,camsys_main_clk,camsys_rawa_clk,camsys_rawb_clk,subpmic_pmu_eint,pericfg,iocfg_rm,iocfg_rb,iocfg_bm,iocfg_bl,iocfg_br,iocfg_lm,iocfg_rt,iocfg_tl,eint,gpio,udi,pio,aud_clk_mosi_off,aud_clk_mosi_on,aud_dat_mosi_off,aud_dat_mosi_on,aud_dat_mosi_ch34_off,aud_dat_mosi_ch34_on,aud_dat_miso0_off,aud_dat_miso0_on,aud_dat_miso1_off,aud_dat_miso1_on,aud_dat_miso2_off,aud_dat_miso2_on,vow_gpio_off,vow_gpio_on,aud_gpio_i2s0_off,aud_gpio_i2s0_on,aud_gpio_i2s3_off,aud_gpio_i2s3_on,finger_pins_default,finger_power_en0,finger_power_en1,finger_reset_en0,finger_reset_en1,finger_spi0_mi_as_spi0_mi,finger_spi0_mi_as_gpio,finger_spi0_mo_as_spi0_mo,finger_spi0_mo_as_gpio,finger_spi0_clk_as_spi0_clk,finger_spi0_clk_as_gpio,finger_spi0_cs_as_spi0_cs,finger_spi0_cs_as_gpio,finger_int_as_int,finger_eint_en0,finger_eint_en1,finger_eint_en2,finger_power_18v_en0,finger_power_18v_en1,mmc0_pins_default,mmc0_pins_uhs,mmc0_pins_pull_down,mmc1_pins_default,mmc1_pins_uhs,mmc1_pins_pull_down,state_u3_pos,state_u3_neg,state_u3_en,state_u3_dis,wlan7204h_wf0,wlan7204h_wf1,wlan7102c_wf0,wlan7102c_wf1,state_gpio_cs_low,state_spi_cs_high,state_spi_cs,state_spi_clk,state_irq_gpio,tiny_default,tiny_spi_mo_as_spi_mo,tiny_spi_mo_as_gpio,tiny_spi_mi_as_spi_mi,tiny_spi_mi_as_gpio,tiny_spi_clk_as_spi_clk,tiny_spi_clk_as_gpio,tiny_spi_cs_as_spi_cs,tiny_spi_cs_as_gpio,tiny_bl_3v3_high,tiny_bl_3v3_low,tiny_bl_pwm,tiny_bl_gpio,gpio_keys_default,apmixedsys_clk,scp_par_top_clk,auxadc,btif,audio_clk,mmc0,mmc1,kd_camera_hw1,imp_iic_wrap_c_clk,imp_iic_wrap_e_clk,imp_iic_wrap_s_clk,imp_iic_wrap_ws_clk,imp_iic_wrap_w_clk,imp_iic_wrap_n_clk,mt_charger,lk_charger,charger,pd_adapter,toprgu,pwrap,main_pmic,mt635x_ot_debug,pmic_oc_debug,pmic,pmic_efuse,pmic_auxadc,mtk_ts_pmic,mt6359regulator,mt_pmic_vs1_buck_reg,mt_pmic_vgpu11_buck_reg,mt_pmic_vmodem_buck_reg,mt_pmic_vpu_buck_reg,mt_pmic_vcore_buck_reg,mt_pmic_vs2_buck_reg,mt_pmic_vpa_buck_reg,mt_pmic_vproc2_buck_reg,mt_pmic_vproc1_buck_reg,mt_pmic_vaud18_ldo_reg,mt_pmic_vsim1_ldo_reg,mt_pmic_vibr_ldo_reg,mt_pmic_vrf12_ldo_reg,mt_pmic_vusb_ldo_reg,mt_pmic_vsram_proc2_ldo_reg,mt_pmic_vio18_ldo_reg,mt_pmic_vcamio_ldo_reg,mt_pmic_vcn18_ldo_reg,mt_pmic_vfe28_ldo_reg,mt_pmic_vcn13_ldo_reg,mt_pmic_vcn33_1_bt_ldo_reg,mt_pmic_vcn33_1_wifi_ldo_reg,mt_pmic_vaux18_ldo_reg,mt_pmic_vsram_others_ldo_reg,mt_pmic_vefuse_ldo_reg,mt_pmic_vxo22_ldo_reg,mt_pmic_vrfck_ldo_reg,mt_pmic_vbif28_ldo_reg,mt_pmic_vio28_ldo_reg,mt_pmic_vemc_ldo_reg,mt_pmic_vcn33_2_bt_ldo_reg,mt_pmic_vcn33_2_wifi_ldo_reg,mt_pmic_va12_ldo_reg,mt_pmic_va09_ldo_reg,mt_pmic_vrf18_ldo_reg,mt_pmic_vsram_md_ldo_reg,mt_pmic_vufs_ldo_reg,mt_pmic_vm18_ldo_reg,mt_pmic_vbbck_ldo_reg,mt_pmic_vsram_proc1_ldo_reg,mt_pmic_vsim2_ldo_reg,mt6359_rtc,mt6359_misc,pwraph,keypad,dvfsrc,boot_dramboost,nfc,irq_nfc,hct_finger,hct_device,gpio_keys,mtee_svp,gpio_usage_mapping,radio_md_cfg,md_auxadc,dpmaif,ccifdriver,mddriver,timer,uart_clk,apdma,apuart0,apuart1,goodix_fp,accdet,bat_gm30,pmic_clock_buffer_ctrl,emicen,dvfsp,mt_cpufreq,mcucfg1,eem_fsm,eemgpu_fsm,upower,cpumssv,gce_mbox,gce_mbox_sec,emichn,ufshci,msdc1_ins,md1_sim1_hot_plug_eint,md1_sim2_hot_plug_eint,spmi_bus,mt6315_6,mt6315_6_regulator,mt6315_6_vbuck1,mt6315_6_vbuck3,mt6315_6_vbuck4,mt6315_3,mt6315_3_regulator,mt6315_3_vbuck1,mt6315_3_vbuck3,mt6315_3_vbuck4,scp_clk_ctrl,adsp_common,adsp_core0,dfd,dfd_cache,efuse,efuse_segment,u3_phy_data,u2_phy_data,dcm,mali,gpu_pll_ctrl_clk,mfgcfg_clk,disp_pwm,mmsys_config_clk,dispsys_config,disp_mutex0,smi_larb0,smi_larb1,smi_larb2,smi_larb4,smi_larb13,smi_larb14,smi_larb16,smi_larb17,smi_larb18,smi_larb19,smi_larb20,mmdvfs,disp_ovl0,disp_ovl0_2l,disp_rdma0,disp_rsz0,disp_color0,disp_ccorr1,disp_ccorr0,disp_aal0,disp_gamma0,disp_postmask0,disp_dither0,disp_dsc_wrap,mipi_tx_config0,dsi0,dsi_te,disp_wdma0,ion,iommu0,iommu0_bank1,iommu0_bank2,iommu0_bank3,iommu0_sec,iommu1,iommu1_bank1,iommu1_bank2,iommu1_bank3,iommu1_sec,disp_ovl1_2l,smi_larb9,smi_larb11,imgsys_config,imgsys2_config,vcu,smi_larb7,consys,apu_conn2_clk,apu_conn1_clk,connfem,nofem,wlan7204h,wlan7102c,wifi,fm,tboard_thermistor1,tboard_thermistor2,tboard_thermistor3,gps,apusys_vcore_clk,apu0_clk,apu1_clk,apu_mdla0_clk,apu_pll_ctrl_clk,camsys,camsys_a,camsys_b,camsys_c,camera_af_hw_node,flashlight_core,flashlights_mt6360,cam1,cam2,pda,ipesys_config,mdpsys_config,mdp_mutex,mdp_rdma0,mdp_rdma1,mdp_aal0,mdp_aal1,mdp_hdr0,mdp_rsz0,mdp_rsz1,mdp_wrot0,mdp_wrot1,mdp_tdshp0,mdp_tdshp1,mdp_color0,mtkfb,irtx_pwm,odm,rt5133_eint,rt5133_gpio1,rt5133_gpio2,rt5133_gpio3,mtk_pe50,memory_ssmr_features,edma0,edma,vpu_core0,vpu_core1,mtk_mdla,apusys_power,apu_acc,spi0,tiny_lcm,spi1,spi2,spi3,spi4,spi5,spidev0,spi6,spi7,i2c_common,i2c0,i2c1,i2c2,i2c3,nfc_mtk,wl2864c,wl2864c_ldo1,wl2864c_ldo2,wl2864c_ldo3,wl2864c_ldo4,wl2864c_ldo5,wl2864c_ldo6,wl2864c_ldo7,rt5133,rt5133_ldo1,rt5133_ldo2,rt5133_ldo3,rt5133_ldo4,rt5133_ldo5,rt5133_ldo6,rt5133_ldo7,rt5133_ldo8,i2c4,i2c5,mt6360_pmu,adc,mt6360_chg,otg_vbus,mt6360_pmic,mt6360_ldo,mt_pmic_vfp_ldo_reg,mt_pmic_vtp_ldo_reg,mt_pmic_vmc_ldo_reg,mt_pmic_vmch_ldo_reg,i2c6,speaker_amp,gate_ic,ps5169,i2c7,i2c8,i2c9,i2c10,i2c11,ssusb,usb_host,u3phy,u2port0,u3port0,extcon_usb,mrdump_ext_rst,gyro,touch,touch_panel,alsps_mtk,ptp3,bt,afe,mt6359_snd,sound,snd_audio_dsp,snd_scp_ultra,btcvsd_snd,gpufreq,ged,typec_mux_switch,fusb340,ssusb_ip_sleep,mt6360_typec
+/accdet	disabled	mediatek,pmic-accdet	status,compatible,phandle
+/adsp_common@10800000	disabled	mediatek,adsp_common	status,compatible,reg,reg-names,interrupts,interrupt-names,#mbox-cells,clocks,clock-names,adsp-rsv-ipidma-a,adsp-rsv-logger-a,adsp-rsv-dbg-dump-a,adsp-rsv-core-dump-a,adsp-rsv-audio,phandle
+/adsp_core0@10820000	disabled	mediatek,adsp_core_0	status,compatible,reg,system,interrupts,mboxes,phandle
+/aes_top0@10016000	disabled	mediatek,aes_top0	status,compatible,reg
+/aliases	okay		ovl0,ovl3,ovl4,rdma0,dsi0,ccorr0,ccorr1
+/alsps_mtk	disabled		status,phandle
+/amms_control	disabled	mediatek,amms	status,compatible,interrupts
+/ap_ccif0@10209000	disabled	mediatek,ap_ccif0	status,compatible,reg,interrupts
+/ap_ccif1@1020b000	disabled	mediatek,ap_ccif1	status,compatible,reg,interrupts
+/ap_ccif2@1023c000	disabled	mediatek,ap_ccif2	status,compatible,reg,interrupts
+/ap_ccif3@1023e000	disabled	mediatek,ap_ccif3	status,compatible,reg,interrupts
+/ap_ccif4@1024c000	disabled	mediatek,ap_ccif4	status,compatible,reg
+/ap_ccif5@1025c000	disabled	mediatek,ap_ccif5	status,compatible,reg
+/apcldmain@1021f000	disabled	mediatek,apcldmain	status,compatible,reg
+/apcldmain_ao@10014000	disabled	mediatek,apcldmain_ao	status,compatible,reg
+/apcldmamisc@1021b800	disabled	mediatek,apcldmamisc	status,compatible,reg
+/apcldmamisc@1021bc00	disabled	mediatek,apcldmamisc	status,compatible,reg
+/apcldmamisc_ao@10014800	disabled	mediatek,apcldmamisc_ao	status,compatible,reg
+/apcldmamisc_ao@10014c00	disabled	mediatek,apcldmamisc_ao	status,compatible,reg
+/apcldmaout@1021b400	disabled	mediatek,apcldmaout	status,compatible,reg
+/apcldmaout_ao@10014400	disabled	mediatek,apcldmaout_ao	status,compatible,reg
+/apdma@10220000	disabled	mediatek,apdma	status,compatible,reg
+/apmixed@1000c000	disabled	mediatek,apmixed	status,compatible,reg
+/apusys_devapc@19064000	disabled	mediatek,mt6877-apusys_devapc	status,compatible,reg,interrupts
+/apusys_mnoc@1906e000	disabled	mediatek,apusys_mnoc	status,compatible,reg,interrupts
+/apusys_power@0x190f0000	disabled	mediatek,apusys_power	status,compatible,reg,reg-names,vvpu-supply,vsram_apu-supply,vcore-supply,clocks,clock-names,phandle
+/apusys_reviser@19021000	disabled	mediatek,apusys_reviser	status,compatible,reg,interrupts,iommus
+/apxgpt@10008000	disabled	mediatek,apxgpt	status,compatible,reg,mediatek,kick_off
+/atf_logger	disabled	mediatek,atf_logger	status,compatible
+/audio_sram@11212000	disabled	mediatek,audio_sram	status,compatible,reg,prefer_mode,mode_size,block_size
+/auxadc@11001000	okay	mediatek,mt6768-auxadc	compatible,reg,interrupts,clocks,clock-names,#io-channel-cells,mediatek,cali-en-bit,mediatek,cali-ge-bit,mediatek,cali-oe-bit,mediatek,cali-efuse-reg-offset,nvmem,nvmem-names,#interconnect-cells,phandle
+/battery	okay	mediatek,bat_gm30	compatible,DIFFERENCE_FULLOCV_ITH,SHUTDOWN_1_TIME,KEEP_100_PERCENT,R_FG_VALUE,EMBEDDED_SEL,PMIC_SHUTDOWN_CURRENT,FG_METER_RESISTANCE,CAR_TUNE_VALUE,PMIC_MIN_VOL,POWERON_SYSTEM_IBOOT,SHUTDOWN_GAUGE0_VOLTAGE,TEMPERATURE_T0,TEMPERATURE_T1,TEMPERATURE_T2,TEMPERATURE_T3,TEMPERATURE_T4,g_FG_PSEUDO100_T0,g_FG_PSEUDO100_T1,g_FG_PSEUDO100_T2,g_FG_PSEUDO100_T3,g_FG_PSEUDO100_T4,Q_MAX_SYS_VOLTAGE_BAT0,Q_MAX_SYS_VOLTAGE_BAT1,Q_MAX_SYS_VOLTAGE_BAT2,Q_MAX_SYS_VOLTAGE_BAT3,COM_FG_METER_RESISTANCE,COM_R_FG_VALUE,enable_tmp_intr_suspend,ACTIVE_TABLE,MULTI_TEMP_GAUGE0,battery0_profile_t0_num,battery0_profile_t0_col,battery0_profile_t0,battery0_profile_t1_num,battery0_profile_t1_col,battery0_profile_t1,battery0_profile_t2_num,battery0_profile_t2_col,battery0_profile_t2,battery0_profile_t3_num,battery0_profile_t3_col,battery0_profile_t3,battery0_profile_t4_num,battery0_profile_t4_col,battery0_profile_t4,g_PMIC_MIN_VOL_row,g_PMIC_MIN_VOL_col,g_PMIC_MIN_VOL,g_PON_SYS_IBOOT_row,g_PON_SYS_IBOOT_col,g_PON_SYS_IBOOT,g_QMAX_SYS_VOL_row,g_QMAX_SYS_VOL_col,g_QMAX_SYS_VOL,g_FG_PSEUDO100_row,g_FG_PSEUDO100_col,g_FG_PSEUDO100,phandle
+/boot_dramboost	disabled	mediatek,dvfsrc-boost	status,compatible,boost_opp,phandle
+/bpi_bsi_slv0@1021e000	disabled	mediatek,bpi_bsi_slv0	status,compatible,reg
+/bpi_bsi_slv1@1021f000	disabled	mediatek,bpi_bsi_slv1	status,compatible,reg
+/bpi_bsi_slv2@10225000	disabled	mediatek,bpi_bsi_slv2	status,compatible,reg
+/bt@18000000	disabled	mediatek,bt	status,compatible,reg,interrupts,phandle
+/btif@1100c000	disabled	mediatek,btif	status,compatible,reg,interrupts,clocks,clock-names,phandle
+/bus_dbg@10208000	disabled	mediatek,bus_dbg-v2	status,compatible,reg,mediatek,bus_dbg_con_offset,interrupts
+/bus_parity	disabled	mediatek,bus-parity	status,compatible,reg,interrupts,interrupt-names,mcu-names,infra-names,mcu-types,infra-types,mcu-data-len
+/bus_tracer@0d040000	disabled	mediatek,bus_tracer-v1	status,compatible,reg,mediatek,err_flag,mediatek,num_tracer,mediatek,enabled_tracer,mediatek,at_id
+/cache_parity	disabled	mediatek,mt6873-cache-parity	status,compatible,ecc-irq-support,arm_dsu_ecc_hwirq,interrupts
+/cam0_smi_3x1_sub_common@1a00c000	disabled	mediatek,cam0_smi_3x1_sub_common	status,compatible,reg,clocks,clock-names,mediatek,smi-id
+/cam0_smi_3x1_sub_common@1a00c000	disabled	mediatek,smi_common	status,compatible,reg,clocks,clock-names,mediatek,smi-id
+/cam0_smi_4x1_sub_common@1a00d000	disabled	mediatek,cam0_smi_4x1_sub_common	status,compatible,reg,clocks,clock-names,mediatek,smi-id
+/cam0_smi_4x1_sub_common@1a00d000	disabled	mediatek,smi_common	status,compatible,reg,clocks,clock-names,mediatek,smi-id
+/cam1@1a030000	disabled	mediatek,cam1	status,compatible,reg,interrupts,phandle
+/cam1_inner@1a038000	disabled	mediatek,cam1_inner	status,compatible,reg
+/cam2@1a050000	disabled	mediatek,cam2	status,compatible,reg,interrupts,phandle
+/cam2_inner@1a058000	disabled	mediatek,cam2_inner	status,compatible,reg
+/cam3@1a070000	disabled	mediatek,cam3	status,compatible,reg
+/cam3_inner@1a078000	disabled	mediatek,cam3_inner	status,compatible,reg
+/camera_af_hw_node	disabled	mediatek,camera_af_lens	status,compatible,phandle
+/camsv1@1a090000	disabled	mediatek,camsv1	status,compatible,reg,interrupts
+/camsv2@1a091000	disabled	mediatek,camsv2	status,compatible,reg,interrupts
+/camsv3@1a092000	disabled	mediatek,camsv3	status,compatible,reg,interrupts
+/camsv4@1a093000	disabled	mediatek,camsv4	status,compatible,reg,interrupts
+/camsv5@1a094000	disabled	mediatek,camsv5	status,compatible,reg,interrupts
+/camsv6@1a095000	disabled	mediatek,camsv6	status,compatible,reg,interrupts
+/camsv7@1a096000	disabled	mediatek,camsv7	status,compatible,reg,interrupts
+/camsv8@1a097000	disabled	mediatek,camsv8	status,compatible,reg,interrupts
+/camsys@1a000000	disabled	mediatek,camsys	status,compatible,reg,clocks,clock-names,phandle
+/camsys@1a000000	disabled	syscon	status,compatible,reg,clocks,clock-names,phandle
+/camsys_a@1a04f000	disabled	mediatek,camsys_a	status,compatible,reg,phandle
+/camsys_b@1a06f000	disabled	mediatek,camsys_b	status,compatible,reg,phandle
+/camsys_c@1a08f000	disabled	mediatek,camsys_c	status,compatible,reg,phandle
+/ccifdriver@10209000	disabled	mediatek,ccci_ccif	status,compatible,reg,mediatek,sram_size,interrupts,clocks,clock-names,phandle
+/ccu@1a101000	disabled	mediatek,ccu	status,compatible,reg,interrupts,clocks,clock-names
+/charger	disabled	mediatek,charger	status,compatible,algorithm_name,enable_type_c,power_path_support,enable_dynamic_mivr,bootmode,battery_cv,max_charger_voltage,min_charger_voltage,min_charger_voltage_1,min_charger_voltage_2,max_dmivr_charger_current,usb_charger_current_suspend,usb_charger_current_unconfigured,usb_charger_current_configured,usb_charger_current,ac_charger_current,ac_charger_input_current,non_std_ac_charger_current,charging_host_charger_current,apple_1_0a_charger_current,apple_2_1a_charger_current,ta_ac_charger_current,jeita_temp_above_t4_cv,jeita_temp_t3_to_t4_cv,jeita_temp_t2_to_t3_cv,jeita_temp_t1_to_t2_cv,jeita_temp_t0_to_t1_cv,jeita_temp_below_t0_cv,temp_t4_thres,temp_t4_thres_minus_x_degree,temp_t3_thres,temp_t3_thres_minus_x_degree,temp_t2_thres,temp_t2_thres_plus_x_degree,temp_t1_thres,temp_t1_thres_plus_x_degree,temp_t0_thres,temp_t0_thres_plus_x_degree,temp_neg_10_thres,enable_min_charge_temp,min_charge_temp,min_charge_temp_plus_x_degree,max_charge_temp,max_charge_temp_minus_x_degree,ta_12v_support,ta_9v_support,pe_ichg_level_threshold,ta_ac_12v_input_current,ta_ac_9v_input_current,ta_ac_7v_input_current,pe20_ichg_level_threshold,ta_start_battery_soc,ta_stop_battery_soc,high_temp_to_leave_pe40,high_temp_to_enter_pe40,low_temp_to_leave_pe40,low_temp_to_enter_pe40,pe40_single_charger_input_current,pe40_single_charger_current,pe40_dual_charger_input_current,pe40_dual_charger_chg1_current,pe40_dual_charger_chg2_current,pe40_stop_battery_soc,pe40_r_cable_1a_lower,pe40_r_cable_2a_lower,pe40_r_cable_3a_lower,chg1_ta_ac_charger_current,chg2_ta_ac_charger_current,slave_mivr_diff,dual_polling_ieoc,cable_imp_threshold,vbat_cable_imp_threshold,bif_threshold1,bif_threshold2,bif_cv_under_threshold2,pd_vbus_low_bound,pd_vbus_upper_bound,pd_ichg_level_threshold,pd_stop_battery_soc,ibus_err,vsys_watt,enable_pe_5,phandle
+/chosen	okay		log_store,bootargs,kaslr-seed,phandle
+/clkitg	okay	simple-bus	compatible,status,phandle
+/clkitg/bring-up	disabled	mediatek,clk-bring-up	status,compatible,clocks
+/clocks	okay		
+/clocks/clk13m	okay	fixed-clock	compatible,#clock-cells,clock-frequency,phandle
+/clocks/clk26m	okay	fixed-clock	compatible,#clock-cells,clock-frequency,phandle
+/clocks/clk32k	okay	fixed-clock	compatible,#clock-cells,clock-frequency,phandle
+/clocks/ulposc	okay	fixed-clock	compatible,#clock-cells,clock-frequency,phandle
+/cmdq-test	disabled	mediatek,cmdq-test	status,compatible,mediatek,gce,mmsys_config,mediatek,gce-subsys,mboxes,token_user0,token_gpr_set4
+/connfem@18000000	disabled	mediatek,mt6877-connfem	status,compatible,pinctrl-names,pinctrl-0,phandle
+/connfem@18000000/nofem	disabled		vid,pid,phandle
+/connfem@18000000/wlan7102c	disabled		vid,pid,phandle
+/connfem@18000000/wlan7204h	disabled		vid,pid,phandle
+/consys@18000000	disabled	mediatek,mt6877-consys	status,compatible,reg,clocks,clock-names,memory-region,phandle
+/cpe_controller_mcu@13fb9c00	disabled	mediatek,cpe_controller_mcu	status,compatible,reg
+/cpe_controller_sensor@13fb7000	disabled	mediatek,cpe_controller_sensor	status,compatible,reg
+/cpumssv	disabled	mediatek,cpumssv	status,compatible,state,phandle
+/cpus	okay		#address-cells,#size-cells
+/cpus/cpu-map	okay		
+/cpus/cpu-map/cluster0	okay		
+/cpus/cpu-map/cluster0/core0	okay		cpu
+/cpus/cpu-map/cluster0/core1	okay		cpu
+/cpus/cpu-map/cluster0/core2	okay		cpu
+/cpus/cpu-map/cluster0/core3	okay		cpu
+/cpus/cpu-map/cluster0/core4	okay		cpu
+/cpus/cpu-map/cluster0/core5	okay		cpu
+/cpus/cpu-map/cluster0/doe	okay		phandle
+/cpus/cpu-map/cluster1	okay		
+/cpus/cpu-map/cluster1/core0	okay		cpu
+/cpus/cpu-map/cluster1/core1	okay		cpu
+/cpus/cpu-map/cluster1/doe	okay		phandle
+/cpus/cpu@000	okay	arm,cortex-a55	device_type,compatible,reg,enable-method,clock-frequency,operating-points-v2,dynamic-power-coefficient,capacity-dmips-mhz,cpu-idle-states,phandle
+/cpus/cpu@001	okay	arm,cortex-a55	device_type,compatible,reg,enable-method,clock-frequency,operating-points-v2,dynamic-power-coefficient,capacity-dmips-mhz,cpu-idle-states,phandle
+/cpus/cpu@002	okay	arm,cortex-a55	device_type,compatible,reg,enable-method,clock-frequency,operating-points-v2,dynamic-power-coefficient,capacity-dmips-mhz,cpu-idle-states,phandle
+/cpus/cpu@003	okay	arm,cortex-a55	device_type,compatible,reg,enable-method,clock-frequency,operating-points-v2,dynamic-power-coefficient,capacity-dmips-mhz,cpu-idle-states,phandle
+/cpus/cpu@004	okay	arm,cortex-a55	device_type,compatible,reg,enable-method,clock-frequency,operating-points-v2,dynamic-power-coefficient,capacity-dmips-mhz,cpu-idle-states,phandle
+/cpus/cpu@005	okay	arm,cortex-a55	device_type,compatible,reg,enable-method,clock-frequency,operating-points-v2,dynamic-power-coefficient,capacity-dmips-mhz,cpu-idle-states,phandle
+/cpus/cpu@100	okay	arm,cortex-a76	device_type,compatible,reg,enable-method,clock-frequency,operating-points-v2,dynamic-power-coefficient,capacity-dmips-mhz,cpu-idle-states,phandle
+/cpus/cpu@101	okay	arm,cortex-a76	device_type,compatible,reg,enable-method,clock-frequency,operating-points-v2,dynamic-power-coefficient,capacity-dmips-mhz,cpu-idle-states,phandle
+/cpus/idle-states	okay		entry-method
+/cpus/idle-states/clusteroff_b	okay	mediatek,idle-state	compatible,arm,psci-suspend-param,local-timer-stop,entry-latency-us,exit-latency-us,min-residency-us,phandle
+/cpus/idle-states/clusteroff_l	okay	mediatek,idle-state	compatible,arm,psci-suspend-param,local-timer-stop,entry-latency-us,exit-latency-us,min-residency-us,phandle
+/cpus/idle-states/cpuoff_b	okay	mediatek,idle-state	compatible,arm,psci-suspend-param,local-timer-stop,entry-latency-us,exit-latency-us,min-residency-us,phandle
+/cpus/idle-states/cpuoff_l	okay	mediatek,idle-state	compatible,arm,psci-suspend-param,local-timer-stop,entry-latency-us,exit-latency-us,min-residency-us,phandle
+/cpus/idle-states/mcusysoff	okay	mediatek,idle-state	compatible,arm,psci-suspend-param,local-timer-stop,entry-latency-us,exit-latency-us,min-residency-us,phandle
+/cpus/idle-states/s2idle	okay	mediatek,idle-state	compatible,arm,psci-suspend-param,local-timer-stop,entry-latency-us,exit-latency-us,min-residency-us,phandle
+/cqdma-controller@10212000	disabled	mediatek,mt6877-cqdma	status,compatible,reg,interrupts,clocks,clock-names,dma-channel-mask,dma-channels,dma-requests,#dma-cells
+/dbg_ao@0d000000	disabled	mediatek,dbg_ao	status,compatible,reg
+/dbg_cti@0d020000	disabled	mediatek,dbg_cti	status,compatible,reg
+/dbg_dem@0d0a0000	disabled	mediatek,dbg_dem	status,compatible,reg,interrupts
+/dbg_etr@0d030000	disabled	mediatek,dbg_etr	status,compatible,reg
+/dbg_mdsys1@0d100000	disabled	mediatek,dbg_mdsys1	status,compatible,reg
+/dbg_tracker2@10218000	disabled	mediatek,dbg_tracker2	status,compatible,reg
+/dbgtop@1000d000	disabled	mediatek,dbgtop	status,compatible,reg
+/dcm@10001000	okay	mediatek,mt6877-dcm	compatible,reg,reg-names,phandle
+/devapc@10207000	okay	mediatek,mt6877-devapc	compatible,reg,interrupts,clocks,clock-names
+/devapc_ao_infra_peri@1000e000	disabled	mediatek,devapc_ao_infra_peri	status,compatible,reg
+/devapc_ao_infra_peri@10022000	disabled	mediatek,devapc_ao_infra_peri	status,compatible,reg
+/devapc_ao_infra_peri@10023000	disabled	mediatek,devapc_ao_infra_peri	status,compatible,reg
+/devapc_ao_infra_peri@10024000	disabled	mediatek,devapc_ao_infra_peri	status,compatible,reg
+/devapc_ao_infra_peri@10025000	disabled	mediatek,devapc_ao_infra_peri	status,compatible,reg
+/devapc_ao_md@10019000	disabled	mediatek,devapc_ao_md	status,compatible,reg
+/devapc_ao_mm@1001c000	disabled	mediatek,devapc_ao_mm	status,compatible,reg
+/devapc_mpu_ao@10015000	disabled	mediatek,devapc_mpu_ao	status,compatible,reg
+/device_mpu_low@1021a000	okay	mediatek,device_mpu_low	compatible,reg,prot-base,prot-size,page-size,interrupts
+/dfd@0c600000	disabled	mediatek,dfd	status,compatible,mediatek,enabled,mediatek,chain_length,mediatek,rg_dfd_timeout,mediatek,check_dfd_support,mediatek,dfd_infra_base,mediatek,dfd_ap_addr_offset,mediatek,dfd_latch_offset,phandle
+/dfd_cache	disabled	mediatek,dfd_cache	status,compatible,mediatek,enabled,mediatek,l2c_trigger,mediatek,rg_dfd_timeout,phandle
+/dip_a0@15021000	disabled	mediatek,dip1	status,compatible,reg,interrupts
+/disp_aal0@1400c000	disabled	mediatek,disp_aal0	status,compatible,reg,interrupts,clocks,phandle
+/disp_aal0@1400c000	disabled	mediatek,mt6877-disp-aal	status,compatible,reg,interrupts,clocks,phandle
+/disp_ccorr0@1400b000	disabled	mediatek,disp_ccorr0	status,compatible,reg,interrupts,clocks,phandle
+/disp_ccorr0@1400b000	disabled	mediatek,mt6877-disp-ccorr	status,compatible,reg,interrupts,clocks,phandle
+/disp_ccorr1@1400a000	disabled	mediatek,disp_ccorr1	status,compatible,reg,interrupts,clocks,phandle
+/disp_ccorr1@1400a000	disabled	mediatek,mt6877-disp-ccorr	status,compatible,reg,interrupts,clocks,phandle
+/disp_cm0@14010000	disabled	mediatek,disp_cm0	status,compatible,reg,interrupts,clocks
+/disp_color0@14009000	disabled	mediatek,disp_color0	status,compatible,reg,interrupts,clocks,phandle
+/disp_color0@14009000	disabled	mediatek,mt6877-disp-color	status,compatible,reg,interrupts,clocks,phandle
+/disp_dither0@1400f000	disabled	mediatek,disp_dither0	status,compatible,reg,interrupts,clocks,phandle
+/disp_dither0@1400f000	disabled	mediatek,mt6877-disp-dither	status,compatible,reg,interrupts,clocks,phandle
+/disp_dsc_wrap@14012000	disabled	mediatek,disp_dsc_wrap	status,compatible,reg,interrupts,clocks,phandle
+/disp_dsc_wrap@14012000	disabled	mediatek,mt6877-disp-dsc	status,compatible,reg,interrupts,clocks,phandle
+/disp_gamma0@1400d000	disabled	mediatek,disp_gamma0	status,compatible,reg,interrupts,clocks,phandle
+/disp_gamma0@1400d000	disabled	mediatek,mt6877-disp-gamma	status,compatible,reg,interrupts,clocks,phandle
+/disp_leds	disabled	mediatek,disp-leds	status,compatible
+/disp_leds/backlight	disabled		label,max-brightness,led-bits,trans-bits,default-state
+/disp_mutex@14001000	disabled	mediatek,disp_mutex0	status,compatible,reg,interrupts,clocks,phandle
+/disp_mutex@14001000	disabled	mediatek,mt6877-disp-mutex	status,compatible,reg,interrupts,clocks,phandle
+/disp_ovl0@14005000	disabled	mediatek,disp_ovl0	status,compatible,reg,interrupts,clocks,mediatek,larb,mediatek,smi-id,iommus,phandle
+/disp_ovl0@14005000	disabled	mediatek,mt6877-disp-ovl	status,compatible,reg,interrupts,clocks,mediatek,larb,mediatek,smi-id,iommus,phandle
+/disp_ovl0_2l@14006000	disabled	mediatek,disp_ovl0_2l	status,compatible,reg,interrupts,clocks,mediatek,larb,mediatek,smi-id,iommus,phandle
+/disp_ovl0_2l@14006000	disabled	mediatek,mt6877-disp-ovl	status,compatible,reg,interrupts,clocks,mediatek,larb,mediatek,smi-id,iommus,phandle
+/disp_ovl1_2l@1401f000	disabled	mediatek,disp_ovl1_2l	status,compatible,reg,interrupts,clocks,mediatek,larb,mediatek,smi-id,iommus,phandle
+/disp_ovl1_2l@1401f000	disabled	mediatek,mt6877-disp-ovl	status,compatible,reg,interrupts,clocks,mediatek,larb,mediatek,smi-id,iommus,phandle
+/disp_postmask0@1400e000	disabled	mediatek,disp_postmask0	status,compatible,reg,interrupts,clocks,mediatek,larb,mediatek,smi-id,iommus,phandle
+/disp_postmask0@1400e000	disabled	mediatek,mt6877-disp-postmask	status,compatible,reg,interrupts,clocks,mediatek,larb,mediatek,smi-id,iommus,phandle
+/disp_pwm0@1100e000	disabled	mediatek,disp_pwm0	status,compatible,reg,interrupts,#pwm-cells,clocks,clock-names,phandle
+/disp_pwm0@1100e000	disabled	mediatek,mt6877-disp-pwm	status,compatible,reg,interrupts,#pwm-cells,clocks,clock-names,phandle
+/disp_rdma0@14007000	disabled	mediatek,disp_rdma0	status,compatible,reg,interrupts,clocks,mediatek,larb,mediatek,smi-id,iommus,phandle
+/disp_rdma0@14007000	disabled	mediatek,mt6877-disp-rdma	status,compatible,reg,interrupts,clocks,mediatek,larb,mediatek,smi-id,iommus,phandle
+/disp_rsz0@14008000	disabled	mediatek,disp_rsz0	status,compatible,reg,interrupts,clocks,phandle
+/disp_rsz0@14008000	disabled	mediatek,mt6877-disp-rsz	status,compatible,reg,interrupts,clocks,phandle
+/disp_smi_2x1_sub_common_u0@1401b000	disabled	mediatek,disp_smi_2x1_sub_common_u0	status,compatible,reg,clocks,clock-names,mediatek,smi-id
+/disp_smi_2x1_sub_common_u0@1401b000	disabled	mediatek,smi_common	status,compatible,reg,clocks,clock-names,mediatek,smi-id
+/disp_smi_2x1_sub_common_u1@1401c000	disabled	mediatek,disp_smi_2x1_sub_common_u1	status,compatible,reg,clocks,clock-names,mediatek,smi-id
+/disp_smi_2x1_sub_common_u1@1401c000	disabled	mediatek,smi_common	status,compatible,reg,clocks,clock-names,mediatek,smi-id
+/disp_spr0@14011000	disabled	mediatek,disp_spr0	status,compatible,reg,interrupts,clocks
+/disp_ufbc_wdma@14020000	disabled	mediatek,disp_ufbc_wdma	status,compatible,reg,interrupts,clocks
+/disp_wdma0@14014000	disabled	mediatek,disp_wdma0	status,compatible,reg,interrupts,clocks,mediatek,larb,mediatek,smi-id,iommus,phandle
+/disp_wdma0@14014000	disabled	mediatek,mt6877-disp-wdma	status,compatible,reg,interrupts,clocks,mediatek,larb,mediatek,smi-id,iommus,phandle
+/dispsys_config@14000000	disabled	mediatek,dispsys_config	status,compatible,reg,iommus,mediatek,larb,fake-engine,clocks,clock-num,mediatek,mailbox-gce,mboxes,gce-client-names,gce-subsys,gce-event-names,gce-events,helper-name,helper-value,phandle
+/dispsys_config@14000000	disabled	mediatek,mt6877-mmsys	status,compatible,reg,iommus,mediatek,larb,fake-engine,clocks,clock-num,mediatek,mailbox-gce,mboxes,gce-client-names,gce-subsys,gce-event-names,gce-events,helper-name,helper-value,phandle
+/dispsys_config@14000000	disabled	syscon	status,compatible,reg,iommus,mediatek,larb,fake-engine,clocks,clock-num,mediatek,mailbox-gce,mboxes,gce-client-names,gce-subsys,gce-event-names,gce-events,helper-name,helper-value,phandle
+/dma-controller@10220e00	okay	mediatek,mt6577-uart-dma	compatible,reg,interrupts,clocks,clock-names,#dma-cells,dma-bits,dma-requests,phandle
+/dpmaif@10014000	disabled	mediatek,dpmaif	status,compatible,reg,interrupts,mediatek,dpmaif_capability,clocks,clock-names,phandle
+/dramc@10230000	okay	mediatek,common-dramc	freq_step,mr,rk_size,freq_cnt,mr_cnt,rk_cnt,ch_cnt,support_ch_cnt,dram_type,compatible,reg,mr4_version,mr4_rg,fmeter_version,crystal_freq,pll_id,shu_lv,shu_of,sdmpcw,prediv,posdiv,ckdiv4,pll_md,cldiv2,fbksel,dqsopen,dqopen,ckdiv4_ca
+/dramc@10230000	okay	mediatek,mt6877-dramc	freq_step,mr,rk_size,freq_cnt,mr_cnt,rk_cnt,ch_cnt,support_ch_cnt,dram_type,compatible,reg,mr4_version,mr4_rg,fmeter_version,crystal_freq,pll_id,shu_lv,shu_of,sdmpcw,prediv,posdiv,ckdiv4,pll_md,cldiv2,fbksel,dqsopen,dqopen,ckdiv4_ca
+/dramc_ch0_rsv@10236000	disabled	mediatek,dramc_ch0_rsv	status,compatible,reg
+/dramc_ch0_rsv@10238000	disabled	mediatek,dramc_ch0_rsv	status,compatible,reg
+/dramc_ch0_rsv@1023a000	disabled	mediatek,dramc_ch0_rsv	status,compatible,reg
+/dramc_ch0_top0@10230000	disabled	mediatek,dramc_ch0_top0	status,compatible,reg
+/dramc_ch0_top1@10232000	disabled	mediatek,dramc_ch0_top1	status,compatible,reg
+/dramc_ch0_top2@10234000	disabled	mediatek,dramc_ch0_top2	status,compatible,reg
+/dramc_ch0_top3@10235000	disabled	mediatek,dramc_ch0_top3	status,compatible,reg
+/dramc_ch1_rsv@10246000	disabled	mediatek,dramc_ch1_rsv	status,compatible,reg
+/dramc_ch1_rsv@10248000	disabled	mediatek,dramc_ch1_rsv	status,compatible,reg
+/dramc_ch1_rsv@1024a000	disabled	mediatek,dramc_ch1_rsv	status,compatible,reg
+/dramc_ch1_rsv@10256000	disabled	mediatek,dramc_ch1_rsv	status,compatible,reg
+/dramc_ch1_rsv@10258000	disabled	mediatek,dramc_ch1_rsv	status,compatible,reg
+/dramc_ch1_rsv@1025a000	disabled	mediatek,dramc_ch1_rsv	status,compatible,reg
+/dramc_ch1_rsv@10266000	disabled	mediatek,dramc_ch1_rsv	status,compatible,reg
+/dramc_ch1_rsv@10268000	disabled	mediatek,dramc_ch1_rsv	status,compatible,reg
+/dramc_ch1_rsv@1026a000	disabled	mediatek,dramc_ch1_rsv	status,compatible,reg
+/dramc_ch1_rsv@10900000	disabled	mediatek,dramc_ch1_rsv	status,compatible,reg
+/dramc_ch1_rsv@10940000	disabled	mediatek,dramc_ch1_rsv	status,compatible,reg
+/dramc_ch1_rsv@10a00000	disabled	mediatek,dramc_ch1_rsv	status,compatible,reg
+/dramc_ch1_rsv@10a40000	disabled	mediatek,dramc_ch1_rsv	status,compatible,reg
+/dramc_ch1_top0@10240000	disabled	mediatek,dramc_ch1_top0	status,compatible,reg
+/dramc_ch1_top0@10250000	disabled	mediatek,dramc_ch1_top0	status,compatible,reg
+/dramc_ch1_top0@10260000	disabled	mediatek,dramc_ch1_top0	status,compatible,reg
+/dramc_ch1_top1@10242000	disabled	mediatek,dramc_ch1_top1	status,compatible,reg
+/dramc_ch1_top1@10252000	disabled	mediatek,dramc_ch1_top1	status,compatible,reg
+/dramc_ch1_top1@10262000	disabled	mediatek,dramc_ch1_top1	status,compatible,reg
+/dramc_ch1_top2@10244000	disabled	mediatek,dramc_ch1_top2	status,compatible,reg
+/dramc_ch1_top2@10254000	disabled	mediatek,dramc_ch1_top2	status,compatible,reg
+/dramc_ch1_top2@10264000	disabled	mediatek,dramc_ch1_top2	status,compatible,reg
+/dramc_ch1_top3@10245000	disabled	mediatek,dramc_ch1_top3	status,compatible,reg
+/dramc_ch1_top3@10255000	disabled	mediatek,dramc_ch1_top3	status,compatible,reg
+/dramc_ch1_top3@10265000	disabled	mediatek,dramc_ch1_top3	status,compatible,reg
+/dsi@14013000	disabled	mediatek,dsi0	status,compatible,reg,interrupts,clocks,clock-names,phys,phy-names,phandle
+/dsi@14013000	disabled	mediatek,mt6877-dsi	status,compatible,reg,interrupts,clocks,clock-names,phys,phy-names,phandle
+/dsi_te	disabled	mediatek, dsi_te-eint	compatible,status,phandle
+/dsu-pmu-0	disabled	arm,dsu-pmu	status,compatible,interrupts,cpus
+/dummy26m	okay	fixed-clock	compatible,clock-frequency,phandle
+/dvfsp@0011bc00	okay	mediatek,mt6877-dvfsp	compatible,reg,state,imax_state,change_flag,little-rise-time,little-down-time,big-rise-time,big-down-time,L-table,B-table,CCI-table,phandle
+/dvfsp@10227000	disabled	mediatek,dvfsp	status,compatible,reg
+/dvfsrc@10012000	okay	mediatek,dvfsrc	compatible,reg,interrupts,phandle
+/dvp@1b100800	disabled	mediatek,dvp	status,compatible,reg,interrupts,EVENT_IPE_DVP_DONE,iommus,clocks,clock-names
+/dvs@1b100000	disabled	mediatek,dvs	status,compatible,reg,interrupts,mboxes,EVENT_IPE_DVS_DONE,iommus,clocks,clock-names
+/dxcc_sec@10210000	disabled	mediatek,dxcc_sec	status,compatible,reg
+/edma	disabled	mtk,edma	status,compatible,sub_nr,mediatek,edma-sub,phandle
+/edma0@19025000	disabled	mtk,edma-sub-v30	status,compatible,reg,interrupts,phandle
+/eem_fsm@11278000	okay	mediatek,eem_fsm	compatible,reg,interrupts,eem-status,sn-status,eem-initmon-little,eem-initmon-big,eem-initmon-cci,eem-initmon-gpu,eem-clamp-little,eem-clamp-big,eem-clamp-cci,eem-clamp-gpu,eem-offset-little,eem-offset-big,eem-offset-cci,eem-offset-gpu,nvmem,nvmem-names,nvmem-cells,nvmem-cell-names,proc1-supply,proc2-supply,phandle
+/eemgpu_fsm@1100b000	disabled	mediatek,eemgpu_fsm	status,compatible,reg,interrupts,eemg-status,eemg-initmon-gpu,eemg-clamp-gpu,eemg-offset-gpu,phandle
+/efuse@11c10000	okay	mediatek,devinfo	compatible,reg,#address-cells,#size-cells,phandle
+/efuse@11c10000/segment@78	okay		reg,phandle
+/efuse@11c10000/u2_phy_data	okay		reg,phandle
+/efuse@11c10000/u3_phy_data	okay		reg,phandle
+/eint@1000b000	okay	mediatek,eint	compatible,reg,phandle
+/emicen@10219000	okay	mediatek,common-emicen	rk_size,rk_cnt,ch_cnt,compatible,reg,mediatek,emi-reg,phandle
+/emicen@10219000	okay	mediatek,mt6877-emicen	rk_size,rk_cnt,ch_cnt,compatible,reg,mediatek,emi-reg,phandle
+/emichn@10235000	okay	mediatek,common-emichn	compatible,reg,phandle
+/emichn@10235000	okay	mediatek,mt6833-emichn	compatible,reg,phandle
+/emiisu	okay	mediatek,common-emiisu	con_addr,ver_addr,buf_size,buf_addr,compatible,ctrl_intf
+/emiisu	okay	mediatek,mt6877-emiisu	con_addr,ver_addr,buf_size,buf_addr,compatible,ctrl_intf
+/emimpu@10226000	okay	mediatek,common-emimpu	dram_end,dram_start,compatible,reg,mediatek,emi-reg,interrupts,region_cnt,domain_cnt,addr_align,ap_region,ap_apc,dump,clear,clear_md,ctrl_intf,slverr
+/emimpu@10226000	okay	mediatek,mt6877-emimpu	dram_end,dram_start,compatible,reg,mediatek,emi-reg,interrupts,region_cnt,domain_cnt,addr_align,ap_region,ap_apc,dump,clear,clear_md,ctrl_intf,slverr
+/extcon_usb	okay	mediatek,extcon-usb	compatible,dev-conn,mediatek,bypss-typec-sink,phandle
+/fdvt@1b001000	disabled	mediatek,fdvt	status,compatible,reg,interrupts,clocks,clock-names,mboxes,fdvt_frame_done
+/fhctl-new@1000ce00	okay	mediatek,mt6877-fhctl	compatible,reg
+/fhctl-new@1000ce00/map0	okay		domain,method
+/fhctl-new@1000ce00/map0/adsppll	okay		fh-id,pll-id
+/fhctl-new@1000ce00/map0/armpll_bl0	okay		fh-id,pll-id,perms
+/fhctl-new@1000ce00/map0/armpll_ll	okay		fh-id,pll-id,perms
+/fhctl-new@1000ce00/map0/ccipll	okay		fh-id,pll-id,perms
+/fhctl-new@1000ce00/map0/emipll	okay		fh-id,pll-id
+/fhctl-new@1000ce00/map0/mainpll	okay		fh-id,pll-id
+/fhctl-new@1000ce00/map0/mmpll	okay		fh-id,pll-id
+/fhctl-new@1000ce00/map0/mpll	okay		fh-id,pll-id
+/fhctl-new@1000ce00/map0/msdcpll	okay		fh-id,pll-id
+/fhctl-new@1000ce00/map0/tvdpll	okay		fh-id,pll-id
+/fhctl-new@1000ce00/map1	okay		domain,method
+/fhctl-new@1000ce00/map1/mfgpll1	okay		fh-id,pll-id,perms
+/fhctl-new@1000ce00/map1/mfgpll2	okay		fh-id,pll-id,perms
+/fhctl-new@1000ce00/map1/mfgpll3	okay		fh-id,pll-id,perms
+/fhctl-new@1000ce00/map1/mfgpll4	okay		fh-id,pll-id,perms
+/fingerprint	disabled	mediatek,goodix-fp	status,compatible,phandle
+/flashlight_core	disabled	mediatek,flashlight_core	status,compatible,phandle
+/flashlights_mt6360	disabled	mediatek,flashlights_mt6360	status,compatible,decouple,phandle
+/flashlights_mt6360/channel@1	disabled		type,ct,part
+/flashlights_mt6360/channel@2	disabled		type,ct,part
+/fm@18000000	disabled	mediatek,fm	status,compatible,family-id,host-id,conn-id,interrupts,phandle
+/fusb340	disabled	mediatek,fusb340	compatible,status,phandle
+/gce@10318000	disabled	mediatek,gce	status,compatible,reg
+/gce@10319000	disabled	mediatek,gce	status,compatible,reg
+/gce@1031a000	disabled	mediatek,gce	status,compatible,reg
+/gce@1031b000	disabled	mediatek,gce	status,compatible,reg
+/gce_mbox@10228000	disabled	mediatek,mt6877-gce	status,compatible,reg,interrupts,#mbox-cells,#gce-event-cells,#gce-subsys-cells,default_tokens,clocks,clock-names,phandle
+/gce_mbox_sec@10228000	disabled	mediatek,mailbox-gce-sec	status,compatible,reg,#mbox-cells,mboxes,clocks,clock-names,phandle
+/ged	disabled	mediatek,ged	status,compatible,gpufreq-supply,phandle
+/gpio@10005000	okay	mediatek,gpio	compatible,reg,phandle
+/gpio@10005000	okay	syscon	compatible,reg,phandle
+/gpio_keys	disabled	gpio-keys	status,compatible,pinctrl-names,pinctrl-0,input-name,phandle
+/gpio_keys/F1	disabled		gpios,label,linux,code,wakeup-source,debounce-interval
+/gpio_usage_mapping	disabled	mediatek,gpio_usage_mapping	status,compatible,phandle
+/gps@18C00000	disabled	mediatek,mt6877-gps	status,compatible,reg,reg-names,interrupts,memory-region,phandle
+/gpufreq	disabled	mediatek,gpufreq	status,compatible,clocks,clock-names,_vgpu-supply,_vsram_gpu-supply,phandle
+/gyro	disabled		status,phandle
+/hacc@1000a000	disabled	mediatek,hacc	status,compatible,reg,interrupts
+/hct_device	disabled	mediatek,hct_devices	status,compatible,gpio-tp-master,cam_pmic,cam_dvdd,cam_dvdd_main,urxdo_gpio_select,rf_gpio1_select,phandle
+/hct_finger	disabled	mediatek,hct_finger	compatible,pinctrl-names,pinctrl-0,pinctrl-1,pinctrl-2,pinctrl-3,pinctrl-4,pinctrl-5,pinctrl-6,pinctrl-7,pinctrl-8,pinctrl-9,pinctrl-10,pinctrl-11,pinctrl-12,pinctrl-13,pinctrl-14,pinctrl-15,pinctrl-16,pinctrl-17,pinctrl-18,interrupt-parent,interrupts,status,phandle
+/hwrng	okay	mediatek,mt67xx-rng	compatible,phandle
+/i2c0@11e00000	disabled	mediatek,i2c	status,compatible,id,reg,interrupts,clocks,clock-names,clock-div,scl-gpio-id,sda-gpio-id,gpio_start,mem_len,eh_cfg,pu_cfg,rsel_cfg,aed,phandle
+/i2c0@11e00000/hynitron@15	disabled	hynitron,hyn_ts	compatible,reg,status,interrupt-parent,interrupts,hynitron,reset-gpio,hynitron,irq-gpio,hynitron,max-touch-number,hynitron,display-coords,vtouch-supply,vdd_name
+/i2c10@11280000	disabled	mediatek,i2c	status,compatible,id,reg,interrupts,clocks,clock-names,clock-div,scl-gpio-id,sda-gpio-id,gpio_start,mem_len,eh_cfg,pu_cfg,rsel_cfg,aed,phandle
+/i2c11@11281000	disabled	mediatek,i2c	status,compatible,id,reg,interrupts,clocks,clock-names,clock-div,scl-gpio-id,sda-gpio-id,gpio_start,mem_len,eh_cfg,pu_cfg,rsel_cfg,aed,phandle
+/i2c1@11d20000	disabled	mediatek,i2c	status,compatible,id,reg,interrupts,clocks,clock-names,clock-div,scl-gpio-id,sda-gpio-id,gpio_start,mem_len,eh_cfg,pu_cfg,rsel_cfg,aed,phandle
+/i2c2@11d21000	disabled	mediatek,i2c	status,compatible,id,reg,interrupts,clocks,clock-names,clock-div,scl-gpio-id,sda-gpio-id,gpio_start,mem_len,eh_cfg,pu_cfg,rsel_cfg,aed,phandle
+/i2c3@11cb0000	okay	mediatek,i2c	compatible,id,reg,interrupts,clocks,clock-names,clock-div,scl-gpio-id,sda-gpio-id,gpio_start,mem_len,eh_cfg,pu_cfg,rsel_cfg,aed,clock-frequency,phandle
+/i2c3@11cb0000/nfc@08	disabled	mediatek,nfc	compatible,reg,reset-gpios,irq-gpios,clkreq-gpios,status,phandle
+/i2c3@11cb0000/rt5133@18	okay	richtek,rt5133	status,compatible,reg,wakeup-source,interrupts-extended,enable-gpio,gpio-supply,gpio-controller,#gpio-cells,regulator_nb,phandle
+/i2c3@11cb0000/rt5133@18/regulators	okay		
+/i2c3@11cb0000/rt5133@18/regulators/BASE	okay		regulator-name,oc_shutdown_all,pgb_shutdown_all
+/i2c3@11cb0000/rt5133@18/regulators/LDO1	okay		regulator-name,regulator-min-microvolt,regulator-max-microvolt,regulator-active-discharge,oc_ptsel,pgb_ptsel,soft_start_time_sel,phandle
+/i2c3@11cb0000/rt5133@18/regulators/LDO2	okay		regulator-name,regulator-min-microvolt,regulator-max-microvolt,regulator-active-discharge,oc_ptsel,pgb_ptsel,soft_start_time_sel,phandle
+/i2c3@11cb0000/rt5133@18/regulators/LDO3	okay		regulator-name,regulator-min-microvolt,regulator-max-microvolt,regulator-active-discharge,oc_ptsel,pgb_ptsel,soft_start_time_sel,phandle
+/i2c3@11cb0000/rt5133@18/regulators/LDO4	okay		regulator-name,regulator-min-microvolt,regulator-max-microvolt,regulator-active-discharge,oc_ptsel,pgb_ptsel,soft_start_time_sel,phandle
+/i2c3@11cb0000/rt5133@18/regulators/LDO5	okay		regulator-name,regulator-min-microvolt,regulator-max-microvolt,regulator-active-discharge,oc_ptsel,pgb_ptsel,soft_start_time_sel,phandle
+/i2c3@11cb0000/rt5133@18/regulators/LDO6	okay		regulator-name,regulator-min-microvolt,regulator-max-microvolt,regulator-active-discharge,oc_ptsel,pgb_ptsel,soft_start_time_sel,phandle
+/i2c3@11cb0000/rt5133@18/regulators/LDO7	okay		regulator-name,regulator-min-microvolt,regulator-max-microvolt,regulator-active-discharge,oc_ptsel,pgb_ptsel,soft_start_time_sel,phandle
+/i2c3@11cb0000/rt5133@18/regulators/LDO8	okay		regulator-name,regulator-min-microvolt,regulator-max-microvolt,regulator-active-discharge,oc_ptsel,pgb_ptsel,soft_start_time_sel,phandle
+/i2c3@11cb0000/wl2864c@29	disabled	wl2864c	status,compatible,reg,enable-gpios,vin1-gpios,id_reg,id_val,phandle
+/i2c3@11cb0000/wl2864c@29/regulators	disabled		
+/i2c3@11cb0000/wl2864c@29/regulators/camldo1	disabled		regulator-name,regulator-min-microvolt,regulator-max-microvolt,phandle
+/i2c3@11cb0000/wl2864c@29/regulators/camldo2	disabled		regulator-name,regulator-min-microvolt,regulator-max-microvolt,phandle
+/i2c3@11cb0000/wl2864c@29/regulators/ldo3	disabled		regulator-name,regulator-min-microvolt,regulator-max-microvolt,phandle
+/i2c3@11cb0000/wl2864c@29/regulators/ldo4	disabled		regulator-name,regulator-min-microvolt,regulator-max-microvolt,phandle
+/i2c3@11cb0000/wl2864c@29/regulators/ldo5	disabled		regulator-name,regulator-min-microvolt,regulator-max-microvolt,phandle
+/i2c3@11cb0000/wl2864c@29/regulators/ldo6	disabled		regulator-name,regulator-min-microvolt,regulator-max-microvolt,phandle
+/i2c3@11cb0000/wl2864c@29/regulators/ldo7	disabled		regulator-name,regulator-min-microvolt,regulator-max-microvolt,phandle
+/i2c4@11d22000	disabled	mediatek,i2c	status,compatible,id,reg,interrupts,clocks,clock-names,clock-div,scl-gpio-id,sda-gpio-id,gpio_start,mem_len,eh_cfg,pu_cfg,rsel_cfg,aed,phandle
+/i2c5@11d00000	okay	mediatek,i2c	compatible,id,reg,interrupts,clocks,clock-names,clock-div,scl-gpio-id,sda-gpio-id,gpio_start,mem_len,eh_cfg,pu_cfg,rsel_cfg,aed,phandle
+/i2c5@11d00000/mt6360_ldo_dts	disabled		status,interrupt-parent,interrupts,interrupt-names,phandle
+/i2c5@11d00000/mt6360_ldo_dts/ldo1	disabled		regulator-compatible,regulator-name,regulator-min-microvolt,regulator-max-microvolt,phandle
+/i2c5@11d00000/mt6360_ldo_dts/ldo2	disabled		regulator-compatible,regulator-name,regulator-min-microvolt,regulator-max-microvolt,phandle
+/i2c5@11d00000/mt6360_ldo_dts/ldo3	disabled		regulator-compatible,regulator-name,regulator-min-microvolt,regulator-max-microvolt,phandle
+/i2c5@11d00000/mt6360_ldo_dts/ldo5	disabled		regulator-compatible,regulator-name,regulator-min-microvolt,regulator-max-microvolt,phandle
+/i2c5@11d00000/mt6360_pmic_dts	disabled		status,interrupt-parent,interrupts,interrupt-names,pwr_off_seq,phandle
+/i2c5@11d00000/mt6360_pmic_dts/buck1	disabled		regulator-compatible,regulator-name,regulator-min-microvolt,regulator-max-microvolt,regulator-always-on
+/i2c5@11d00000/mt6360_pmic_dts/buck2	disabled		regulator-compatible,regulator-name,regulator-min-microvolt,regulator-max-microvolt,regulator-always-on
+/i2c5@11d00000/mt6360_pmic_dts/ldo6	disabled		regulator-compatible,regulator-name,regulator-min-microvolt,regulator-max-microvolt,regulator-always-on
+/i2c5@11d00000/mt6360_pmic_dts/ldo7	disabled		regulator-compatible,regulator-name,regulator-min-microvolt,regulator-max-microvolt,regulator-always-on
+/i2c5@11d00000/mt6360_pmu_dts	disabled		status,mt6360,intr_gpio_num,mt6360,intr_gpio,interrupt-controller,#interrupt-cells,phandle
+/i2c5@11d00000/mt6360_pmu_dts/adc	disabled	mediatek,mt6360_pmu_adc	compatible,interrupts,interrupt-names,#io-channel-cells,phandle
+/i2c5@11d00000/mt6360_pmu_dts/chg	disabled	mediatek,mt6360_pmu_chg	compatible,interrupts,interrupt-names,io-channels,io-channel-names,bootmode,chg_name,ichg,aicr,mivr,cv,ieoc,safety_timer,ircmp_resistor,ircmp_vclamp,en_te,en_wdt,en_otg_wdt,aicc_once,post_aicc,batoc_notify,charger,bc12_sel,phys,phy-names,usb,phandle
+/i2c5@11d00000/mt6360_pmu_dts/chg/usb-otg-vbus	disabled		regulator-compatible,regulator-name,regulator-min-microvolt,regulator-max-microvolt,regulator-min-microamp,regulator-max-microamp,phandle
+/i2c5@11d00000/mt6360_pmu_dts/core	disabled	mediatek,mt6360_pmu_core	compatible,interrupts,interrupt-names,mren,apwdtrst_en,cc_open_sel,i2c_cc_open_tsel,ldo5_otp_en
+/i2c5@11d00000/mt6360_pmu_dts/fled	disabled	mediatek,mt6360_pmu_fled	status,compatible,interrupts,interrupt-names,fled_vmid_track,fled_strb_tout,fled1_tor_cur,fled1_strb_cur,fled2_tor_cur,fled2_strb_cur
+/i2c5@11d00000/mt6360_pmu_dts/rgbled	disabled	mediatek,mt6360_pmu_rgbled	status,compatible,mt,led_name,mt,led_default_trigger
+/i2c5@11d00000/subpmic@34	okay	mediatek,subpmic	phandle,status,reg,compatible
+/i2c5@11d00000/subpmic_ldo@64	okay	mediatek,subpmic_ldo	phandle,status,reg,compatible
+/i2c5@11d00000/subpmic_pmic@1a	okay	mediatek,subpmic_pmic	phandle,status,reg,compatible
+/i2c5@11d00000/usb_type_c@4e	okay	mediatek,usb_type_c	phandle,status,reg,compatible
+/i2c6@11f00000	disabled	mediatek,i2c	status,compatible,id,reg,interrupts,clocks,clock-names,clock-div,scl-gpio-id,sda-gpio-id,gpio_start,mem_len,eh_cfg,pu_cfg,rsel_cfg,aed,phandle
+/i2c6@11f00000/aw883xx@35	disabled	mediatek,speaker_amp	compatible,#sound-dai-cells,reg,reset-gpio,irq-gpio,sound-channel,dc-flag,sync-flag,aw-re-min,aw-re-max,aw-cali-mode,status,phandle
+/i2c6@11f00000/gate_ic@11	disabled	mediatek,gate-ic-i2c	compatible,gate-power-gpios,reg,status,phandle
+/i2c6@11f00000/ps5169@28	disabled	parade,ps5169	compatible,reg,status,phandle
+/i2c6@11f00000/sc8541@6A	disabled	sc,sc8541-standalone	status,compatible,reg,interrupt-parent,interrupts,sc8541,intr_gpio,charger_name,sc,sc8541,vbat-ovp-dis,sc,sc8541,vbat-ovp,sc,sc8541,vbat-ovp-alm-dis,sc,sc8541,vbat-ovp-alm,sc,sc8541,ibat-ocp-dis,sc,sc8541,ibat-ocp,sc,sc8541,ibat-ocp-alm-dis,sc,sc8541,ibat-ocp-alm,sc,sc8541,ibus-ucp-dis,sc,sc8541,vbus-in-range-dis,sc,sc8541,vbus-pd-en,sc,sc8541,vbus-ovp,sc,sc8541,vbus-ovp-alm-dis,sc,sc8541,vbus-ovp-alm,sc,sc8541,ibus-ocp-dis,sc,sc8541,ibus-ocp,sc,sc8541,tshut-dis,sc,sc8541,tsbus-flt-dis,sc,sc8541,tsbat-flt-dis,sc,sc8541,tdie-alm,sc,sc8541,tsbus-flt,sc,sc8541,tsbat-flt,sc,sc8541,vac1-ovp,sc,sc8541,vac2-ovp,sc,sc8541,vac1-pd-en,sc,sc8541,vac2-pd-en,sc,sc8541,fsw-set,sc,sc8541,wd-timeout,sc,sc8541,wd-timeout-dis,sc,sc8541,ibat-sns-r,sc,sc8541,ss-timeout,sc,sc8541,ibus-ucp-fall-dg,sc,sc8541,vout-ovp-dis,sc,sc8541,vout-ovp,sc,sc8541,ms,sc,sc8541,pmid2out-uvp,sc,sc8541,pmid2out-ovp
+/i2c7@11d01000	disabled	mediatek,i2c	status,compatible,id,reg,interrupts,clocks,clock-names,clock-div,scl-gpio-id,sda-gpio-id,gpio_start,mem_len,eh_cfg,pu_cfg,rsel_cfg,aed,phandle
+/i2c8@11d02000	disabled	mediatek,i2c	status,compatible,id,reg,interrupts,clocks,clock-names,clock-div,scl-gpio-id,sda-gpio-id,gpio_start,mem_len,eh_cfg,pu_cfg,rsel_cfg,aed,phandle
+/i2c9@11d03000	disabled	mediatek,i2c	status,compatible,id,reg,interrupts,clocks,clock-names,clock-div,scl-gpio-id,sda-gpio-id,gpio_start,mem_len,eh_cfg,pu_cfg,rsel_cfg,aed,phandle
+/i2c_common	okay	mediatek,i2c_common	compatible,dma_support,fifo_support,i2c_dma_handshake_rst,idvfs,set_dt_div,check_max_freq,ver,set_ltiming,ext_time_config,cnt_constraint,dma_ver,phandle
+/i2c_leds	disabled	mediatek,i2c-leds	status,compatible
+/i2c_leds/backlight	disabled		label,max-brightness,led-bits,trans-bits,default-state
+/img0_smi_2x1_sub_common@1502f000	disabled	mediatek,img0_smi_2x1_sub_common	status,compatible,reg,clocks,clock-names,mediatek,smi-id
+/img0_smi_2x1_sub_common@1502f000	disabled	mediatek,smi_common	status,compatible,reg,clocks,clock-names,mediatek,smi-id
+/img1_smi_2x1_sub_common@1401e000	disabled	mediatek,img1_smi_2x1_sub_common	status,compatible,reg,clocks,clock-names,mediatek,smi-id
+/img1_smi_2x1_sub_common@1401e000	disabled	mediatek,smi_common	status,compatible,reg,clocks,clock-names,mediatek,smi-id
+/imgsys2_config@15820000	disabled	mediatek,imgsys2	status,compatible,reg,phandle
+/imgsys2_config@15820000	disabled	syscon	status,compatible,reg,phandle
+/imgsys_config@15020000	disabled	mediatek,imgsys	status,compatible,reg,clocks,clock-names,phandle
+/imgsys_config@15020000	disabled	syscon	status,compatible,reg,clocks,clock-names,phandle
+/imgsys_mfb_b@15820000	disabled	mediatek,imgsys_mfb_b	status,compatible,reg
+/infra_bcrm@10215000	disabled	mediatek,infra_bcrm	status,compatible,reg
+/infra_device_mpu@1021b000	disabled	mediatek,infra_device_mpu	status,compatible,reg
+/infra_device_mpu@1021d000	disabled	mediatek,infra_device_mpu	status,compatible,reg
+/infra_device_mpu@1021e000	disabled	mediatek,infra_device_mpu	status,compatible,reg
+/infra_device_mpu@10225000	disabled	mediatek,infra_device_mpu	status,compatible,reg
+/infra_dpmaif@1022c000	disabled	mediatek,infra_dpmaif	status,compatible,reg
+/infra_dpmaif@1022d000	disabled	mediatek,infra_dpmaif	status,compatible,reg
+/infra_dpmaif@1022e000	disabled	mediatek,infra_dpmaif	status,compatible,reg
+/infra_dpmaif@1022f000	disabled	mediatek,infra_dpmaif	status,compatible,reg
+/infra_mbist@1020d000	disabled	mediatek,infra_mbist	status,compatible,reg
+/infra_md@1021d000	disabled	mediatek,infra_md	status,compatible,reg
+/infracfg@1020e000	disabled	mediatek,infracfg	status,compatible,reg
+/infracfg_ao@10001000	okay	mediatek,infracfg_ao	compatible,reg,phandle
+/infracfg_ao@10001000	okay	syscon	compatible,reg,phandle
+/infracfg_ao_mem@10002000	disabled	mediatek,infracfg_ao_mem	status,compatible,reg
+/infracfg_mem@1021c000	disabled	mediatek,infracfg_mem	status,compatible,reg
+/interrupt-controller	okay	arm,gic-v3	compatible,#interrupt-cells,#address-cells,#size-cells,#redistributor-regions,interrupt-parent,interrupt-controller,reg,interrupts,phandle
+/iocfg_bl@11d30000	okay	mediatek,iocfg_bl	compatible,reg,phandle
+/iocfg_bm@11d10000	okay	mediatek,iocfg_bm	compatible,reg,phandle
+/iocfg_br@11d40000	okay	mediatek,iocfg_br	compatible,reg,phandle
+/iocfg_lm@11e20000	okay	mediatek,iocfg_lm	compatible,reg,phandle
+/iocfg_rb@11c30000	okay	mediatek,iocfg_rb	compatible,reg,phandle
+/iocfg_rm@11c20000	okay	mediatek,iocfg_rm	compatible,reg,phandle
+/iocfg_rt@11ea0000	okay	mediatek,iocfg_rt	compatible,reg,phandle
+/iocfg_tl@11f30000	okay	mediatek,iocfg_tl	compatible,reg,phandle
+/iommu	disabled	mediatek,ion	status,compatible,iommus,phandle
+/ipe_smi_2x1_sub_common@1b00e000	disabled	mediatek,ipe_smi_2x1_sub_common	status,compatible,reg,clocks,clock-names,mediatek,smi-id
+/ipe_smi_2x1_sub_common@1b00e000	disabled	mediatek,smi_common	status,compatible,reg,clocks,clock-names,mediatek,smi-id
+/ipesys_config@1b000000	disabled	mediatek,ipesys_config	status,compatible,reg,phandle
+/ipesys_config@1b000000	disabled	syscon	status,compatible,reg,phandle
+/irq_nfc	disabled	mediatek,irq_nfc-eint	status,compatible,interrupt-parent,interrupts,phandle
+/irtx_pwm	disabled	mediatek,irtx-pwm	status,compatible,pwm_ch,pwm_data_invert,phandle
+/jpgenc@17030000	disabled	mediatek,jpgenc	status,compatible,reg,mediatek,larb,iommus,interrupts,clocks,clock-names,cshot-spec,port-id
+/kd_camera_hw1@1a004000	disabled	mediatek,imgsensor	status,compatible,phandle
+/kp@10010000	disabled	mediatek,kp	status,compatible,reg,interrupts,clocks,clock-names,mediatek,boot_mode,phandle
+/lk_charger	disabled	mediatek,lk_charger	status,compatible,enable_anime,enable_pd20_reset,power_path_support,max_charger_voltage,fast_charge_voltage,usb_charger_current,ac_charger_current,ac_charger_input_current,non_std_ac_charger_current,charging_host_charger_current,ta_ac_charger_current,pd_charger_current,temp_t4_threshold,temp_t3_threshold,temp_t1_threshold,phandle
+/m4u@10205000	disabled	mediatek,m4u	status,compatible,reg
+/m4u@10220000	disabled	mediatek,m4u	status,compatible,reg
+/m4u@10221000	disabled	mediatek,m4u	status,compatible,reg
+/m4u@10222000	disabled	mediatek,m4u	status,compatible,reg
+/m4u@10223000	disabled	mediatek,m4u	status,compatible,reg
+/m4u@10224000	disabled	mediatek,m4u	status,compatible,reg
+/m4u@14016000	disabled	mediatek,iommu_v0	status,cell-index,compatible,reg,mediatek,larbs,interrupts,clocks,clock-names,#iommu-cells,phandle
+/m4u@14017000	disabled	mediatek,bank1_m4u0	status,cell-index,compatible,reg,interrupts,phandle
+/m4u@14018000	disabled	mediatek,bank2_m4u0	status,cell-index,compatible,reg,interrupts,phandle
+/m4u@14019000	disabled	mediatek,bank3_m4u0	status,cell-index,compatible,reg,interrupts,phandle
+/m4u@1401a000	disabled	mediatek,sec_m4u0	status,cell-index,compatible,reg,interrupts,phandle
+/m4u@19010000	disabled	mediatek,iommu_v0	status,cell-index,compatible,reg,interrupts,clocks,clock-names,#iommu-cells,phandle
+/m4u@19011000	disabled	mediatek,bank1_m4u1	status,cell-index,compatible,reg,interrupts,phandle
+/m4u@19012000	disabled	mediatek,bank2_m4u1	status,cell-index,compatible,reg,interrupts,phandle
+/m4u@19013000	disabled	mediatek,bank3_m4u1	status,cell-index,compatible,reg,interrupts,phandle
+/m4u@19014000	disabled	mediatek,sec_m4u1	status,cell-index,compatible,reg,interrupts,phandle
+/mali@13000000	disabled	arm,mali-valhall	status,compatible,reg,interrupts,interrupt-names,phandle
+/mali@13000000	disabled	mediatek,mali	status,compatible,reg,interrupts,interrupt-names,phandle
+/mbist@17040000	disabled	mediatek,mbist	status,compatible,reg
+/mbist_ao@10013000	disabled	mediatek,mbist_ao	status,compatible,reg
+/mcucfg1@0c530000	okay	mediatek,mcucfg-dvfs	compatible,reg,phandle
+/mcucfg@0c530000	disabled	mediatek,mcucfg	status,compatible,reg
+/mcupm@c540000	okay	mediatek,mcupm	compatible,reg,reg-names,interrupts,interrupt-names,phandle
+/mcusys-ctrl@0c53a000	okay	mediatek,mcusys-ctrl	compatible,reg,phandle
+/md1_sim1_hot_plug_eint	disabled		status,phandle
+/md1_sim2_hot_plug_eint	disabled		status,phandle
+/md2md_md1_ccif0@10211000	disabled	mediatek,md2md_md1_ccif0	status,compatible,reg
+/md2md_md2_ccif0@10213000	disabled	mediatek,md2md_md2_ccif0	status,compatible,reg
+/md_auxadc	disabled	mediatek,md_auxadc	status,compatible,io-channels,io-channel-names,phandle
+/md_ccif0@1020a000	disabled	mediatek,md_ccif0	status,compatible,reg
+/md_ccif1@1020c000	disabled	mediatek,md_ccif1	status,compatible,reg
+/md_ccif2@1023d000	disabled	mediatek,md_ccif2	status,compatible,reg
+/md_ccif3@1023f000	disabled	mediatek,md_ccif3	status,compatible,reg
+/md_ccif4@1024d000	disabled	mediatek,md_ccif4	status,compatible,reg
+/md_ccif4@1024e000	disabled	mediatek,md_ccif4	status,compatible,reg
+/md_ccif5@1025d000	disabled	mediatek,md_ccif5	status,compatible,reg
+/mdcldmain@1021c000	disabled	mediatek,mdcldmain	status,compatible,reg
+/mdcldmamisc@1021c800	disabled	mediatek,mdcldmamisc	status,compatible,reg
+/mdcldmamisc@1021cc00	disabled	mediatek,mdcldmamisc	status,compatible,reg
+/mdcldmamisc_ao@10015800	disabled	mediatek,mdcldmamisc_ao	status,compatible,reg
+/mdcldmaout@1021c400	disabled	mediatek,mdcldmaout	status,compatible,reg
+/mdcldmaout_ao@10015400	disabled	mediatek,mdcldmaout_ao	status,compatible,reg
+/mddriver	disabled	mediatek,mddriver	status,compatible,mediatek,mdhif_type,mediatek,md_id,mediatek,ap_plat_info,mediatek,md_generation,mediatek,offset_apon_md1,mediatek,cldma_capability,reg,interrupts,clocks,clock-names,ccci-infracfg,phandle
+/mddriver	disabled	mediatek,mddriver-mt6833	status,compatible,mediatek,mdhif_type,mediatek,md_id,mediatek,ap_plat_info,mediatek,md_generation,mediatek,offset_apon_md1,mediatek,cldma_capability,reg,interrupts,clocks,clock-names,ccci-infracfg,phandle
+/mdla@19036000	disabled	mediatek, mt6877-mdla	status,compatible,core_num,version,reg,interrupts,phandle
+/mdp_aal0@1f005000	disabled	mediatek,mdp_aal0	status,compatible,reg,clocks,clock-names,phandle
+/mdp_aal1@1f006000	disabled	mediatek,mdp_aal1	status,compatible,reg,clocks,clock-names,phandle
+/mdp_color0@1f00e000	disabled	mediatek,mdp_color0	status,compatible,reg,clocks,clock-names,phandle
+/mdp_hdr0@1f007000	disabled	mediatek,mdp_hdr0	status,compatible,reg,clocks,clock-names,phandle
+/mdp_mutex@1f001000	disabled	mediatek,mdp_mutex	status,compatible,reg,clocks,clock-names,phandle
+/mdp_rdma0@1f003000	disabled	mediatek,mdp	status,compatible,reg,clocks,clock-names,mmsys_config,mm_mutex,mboxes,mdp_rdma0,mdp_rdma1,mdp_rsz0,mdp_rsz1,mdp_wrot0,mdp_wrot1,mdp_tdshp0,mdp_tdshp1,mdp_aal0,mdp_aal1,mdp_color0,mdp_hdr0,thread_count,resetbit_change,mediatek,mailbox-gce,g3d_config_base,mmsys_config_base,disp_dither_base,mm_na_base,imgsys_base,vdec_gcon_base,venc_gcon_base,conn_peri_base,topckgen_base,kp_base,scp_sram_base,infra_na3_base,infra_na4_base,scp_base,mcucfg_base,gcpu_base,usb0_base,usb_sif_base,audio_base,vdec_base,msdc2_base,vdec1_base,msdc3_base,ap_dma_base,gce_base,vdec2_base,vdec3_base,camsys_base,camsys1_base,camsys2_base,dip_cq_thread0_frame_done,dip_cq_thread1_frame_done,dip_cq_thread2_frame_done,dip_cq_thread3_frame_done,dip_cq_thread4_frame_done,dip_cq_thread5_frame_done,dip_cq_thread6_frame_done,dip_cq_thread7_frame_done,dip_cq_thread8_frame_done,dip_cq_thread9_frame_done,dip_cq_thread10_frame_done,dip_cq_thread11_frame_done,dip_cq_thread12_frame_done,dip_cq_thread13_frame_done,dip_cq_thread14_frame_done,dip_cq_thread15_frame_done,dip_cq_thread16_frame_done,dip_cq_thread17_frame_done,dip_cq_thread18_frame_done,dip2_cq_thread21_frame_done,dip2_cq_thread23_frame_done,wpe_b_frame_done,mdp_rdma0_sof,mdp_rdma1_sof,mdp_aal_sof,mdp_aal1_sof,mdp_hdr0_sof,mdp_rsz0_sof,mdp_rsz1_sof,mdp_wrot0_sof,mdp_wrot1_sof,mdp_tdshp_sof,mdp_tdshp1_sof,img_dl_relay_sof,img_dl_relay1_sof,mdp_color_sof,mdp_wrot1_write_frame_done,mdp_wrot0_write_frame_done,mdp_tdshp1_frame_done,mdp_tdshp_frame_done,mdp_rsz1_frame_done,mdp_rsz0_frame_done,mdp_rdma1_frame_done,mdp_rdma0_frame_done,mdp_hdr0_frame_done,mdp_color_frame_done,mdp_aal1_frame_done,mdp_aal_frame_done,dre30_hist_sram_start,phandle
+/mdp_rdma0@1f003000	disabled	mediatek,mdp_rdma0	status,compatible,reg,clocks,clock-names,mmsys_config,mm_mutex,mboxes,mdp_rdma0,mdp_rdma1,mdp_rsz0,mdp_rsz1,mdp_wrot0,mdp_wrot1,mdp_tdshp0,mdp_tdshp1,mdp_aal0,mdp_aal1,mdp_color0,mdp_hdr0,thread_count,resetbit_change,mediatek,mailbox-gce,g3d_config_base,mmsys_config_base,disp_dither_base,mm_na_base,imgsys_base,vdec_gcon_base,venc_gcon_base,conn_peri_base,topckgen_base,kp_base,scp_sram_base,infra_na3_base,infra_na4_base,scp_base,mcucfg_base,gcpu_base,usb0_base,usb_sif_base,audio_base,vdec_base,msdc2_base,vdec1_base,msdc3_base,ap_dma_base,gce_base,vdec2_base,vdec3_base,camsys_base,camsys1_base,camsys2_base,dip_cq_thread0_frame_done,dip_cq_thread1_frame_done,dip_cq_thread2_frame_done,dip_cq_thread3_frame_done,dip_cq_thread4_frame_done,dip_cq_thread5_frame_done,dip_cq_thread6_frame_done,dip_cq_thread7_frame_done,dip_cq_thread8_frame_done,dip_cq_thread9_frame_done,dip_cq_thread10_frame_done,dip_cq_thread11_frame_done,dip_cq_thread12_frame_done,dip_cq_thread13_frame_done,dip_cq_thread14_frame_done,dip_cq_thread15_frame_done,dip_cq_thread16_frame_done,dip_cq_thread17_frame_done,dip_cq_thread18_frame_done,dip2_cq_thread21_frame_done,dip2_cq_thread23_frame_done,wpe_b_frame_done,mdp_rdma0_sof,mdp_rdma1_sof,mdp_aal_sof,mdp_aal1_sof,mdp_hdr0_sof,mdp_rsz0_sof,mdp_rsz1_sof,mdp_wrot0_sof,mdp_wrot1_sof,mdp_tdshp_sof,mdp_tdshp1_sof,img_dl_relay_sof,img_dl_relay1_sof,mdp_color_sof,mdp_wrot1_write_frame_done,mdp_wrot0_write_frame_done,mdp_tdshp1_frame_done,mdp_tdshp_frame_done,mdp_rsz1_frame_done,mdp_rsz0_frame_done,mdp_rdma1_frame_done,mdp_rdma0_frame_done,mdp_hdr0_frame_done,mdp_color_frame_done,mdp_aal1_frame_done,mdp_aal_frame_done,dre30_hist_sram_start,phandle
+/mdp_rdma1@1f004000	disabled	mediatek,mdp_rdma1	status,compatible,reg,clocks,clock-names,phandle
+/mdp_rsz1@1f009000	disabled	mediatek,mdp_rsz1	status,compatible,reg,clocks,clock-names,phandle
+/mdp_rsz@1f008000	disabled	mediatek,mdp_rsz0	status,compatible,reg,clocks,clock-names,phandle
+/mdp_tdshp0@1f00c000	disabled	mediatek,mdp_tdshp0	status,compatible,reg,clocks,clock-names,phandle
+/mdp_tdshp1@1f00d000	disabled	mediatek,mdp_tdshp1	status,compatible,reg,clocks,clock-names,phandle
+/mdp_wrot0@1f00a000	disabled	mediatek,mdp_wrot0	status,compatible,reg,clocks,clock-names,phandle
+/mdp_wrot1@1f00b000	disabled	mediatek,mdp_wrot1	status,compatible,reg,clocks,clock-names,phandle
+/mdpsys_config@1f000000	disabled	mediatek,mdpsys_config	status,compatible,reg,clocks,clock-names,phandle
+/mdpsys_config@1f000000	disabled	syscon	status,compatible,reg,clocks,clock-names,phandle
+/memory	okay		device_type,reg
+/memory-ssmr-features	okay	mediatek,memory-ssmr-features	compatible,iris-recognition-size,2d_fr-size,prot-region-based-size,phandle
+/mipi_tx_config@11e50000	disabled	mediatek,mipi_tx_config0	status,compatible,reg,clocks,#clock-cells,#phy-cells,clock-output-names,phandle
+/mipi_tx_config@11e50000	disabled	mediatek,mt6877-mipi-tx	status,compatible,reg,clocks,#clock-cells,#phy-cells,clock-output-names,phandle
+/mm_vpu_m0_sub_common@1025e000	disabled	mediatek,mm_vpu_m0_sub_common	status,compatible,reg
+/mm_vpu_m0_sub_common@10309000	disabled	mediatek,mm_vpu_m0_sub_common	status,compatible,reg
+/mm_vpu_m1_sub_common@1025f000	disabled	mediatek,mm_vpu_m1_sub_common	status,compatible,reg
+/mm_vpu_m1_sub_common@1030a000	disabled	mediatek,mm_vpu_m1_sub_common	status,compatible,reg
+/mm_vpu_m1_sub_common@1030b000	disabled	mediatek,mm_vpu_m1_sub_common	status,compatible,reg
+/mm_vpu_m1_sub_common@1030c000	disabled	mediatek,mm_vpu_m1_sub_common	status,compatible,reg
+/mm_vpu_m1_sub_common@1030d000	disabled	mediatek,mm_vpu_m1_sub_common	status,compatible,reg
+/mmc@11230000	disabled	mediatek,mt6877-mmc	compatible,reg,interrupts,clocks,clock-names,status,host-index,host-function,pinctrl-names,pinctrl-0,pinctrl-1,pinctrl-2,bus-width,max-frequency,cap-mmc-highspeed,mmc-ddr-1_8v,mmc-hs200-1_8v,mmc-hs400-1_8v,no-sd,no-sdio,non-removable,hs400-ds-delay,mediatek,cqhci,vmmc-supply,vcore-supply,phandle
+/mmc@11240000	disabled	mediatek,mt6877-mmc	compatible,reg,interrupts,clocks,clock-names,status,host-index,host-function,pinctrl-names,pinctrl-0,pinctrl-1,pinctrl-2,bus-width,max-frequency,cap-sd-highspeed,sd-uhs-sdr12,sd-uhs-sdr25,sd-uhs-sdr50,sd-uhs-sdr104,sd-uhs-ddr50,cd-gpios,vmmc-supply,vqmmc-supply,no-mmc,no-sdio,phandle
+/mmdvfs_pmqos	disabled	mediatek,mmdvfs_pmqos	status,compatible,larb_groups,larb0,larb1,larb2,larb4,larb7,larb9,larb11,larb13,larb14,larb16,larb17,larb19,larb20,cam_larb,max_ostd_larb,max_ostd,comm_freq,disp_step0,disp_step1,disp_step2,disp_step3,cam_step0,cam_step1,cam_step2,cam_step3,img_step0,img_step1,img_step2,img_step3,dpe_step0,dpe_step1,dpe_step2,dpe_step3,ipe_step0,ipe_step1,ipe_step2,ipe_step3,venc_step0,venc_step1,venc_step2,venc_step3,vdec_step0,vdec_step1,vdec_step2,vdec_step3,mdp_step0,mdp_step0_ext,mdp_step1,mdp_step1_ext,mdp_step2,mdp_step2_ext,mdp_step3,mdp_step3_ext,ccu_step0,ccu_step1,ccu_step2,ccu_step3,vcore-supply,vopp_steps,disp_freq,cam_freq,img_freq,img2_freq,dpe_freq,ipe_freq,venc_freq,vdec_freq,mdp_freq,ccu_freq,clocks,clock-names,phandle
+/mobicore	disabled	trustonic,mobicore	status,compatible,interrupts
+/modem_temp_share@10018000	disabled	mediatek,modem_temp_share	status,compatible,reg
+/mrdump_ext_rst	disabled	mediatek, mrdump_ext_rst-eint	compatible,mode,status,phandle
+/msdc0_top@11f50000	disabled	mediatek,msdc0_top	status,compatible,reg
+/msdc1_ins	okay		phandle
+/msdc1_top@11c70000	disabled	mediatek,msdc1_top	status,compatible,reg
+/msf_b@15810000	disabled	mediatek,msf_b	status,compatible,reg,interrupts,mboxes,msf_frame_done,msf_token,clocks,clock-names
+/msfdl@15810000	disabled	mediatek,msfdl	status,compatible,reg,interrupts
+/mss_b@15812000	disabled	mediatek,mss_b	status,compatible,reg,interrupts,mboxes,mss_frame_done,mss_token
+/mssdl@15812000	disabled	mediatek,mssdl	status,compatible,reg,interrupts
+/mt6359_gauge	okay	mediatek,mt6359_gauge	compatible,bootmode,gauge_name,alias_name
+/mt6359_snd	disabled	mediatek,mt6359-sound	status,compatible,mediatek,pwrap-regmap,nvmem,nvmem-names,io-channels,io-channel-names,phandle
+/mt6877-afe-pcm@11210000	disabled	mediatek,mt6877-sound	status,compatible,reg,interrupts,topckgen,infracfg_ao,clocks,clock-names,pinctrl-names,pinctrl-0,pinctrl-1,pinctrl-2,pinctrl-3,pinctrl-4,pinctrl-5,pinctrl-6,pinctrl-7,pinctrl-8,pinctrl-9,pinctrl-10,pinctrl-11,pinctrl-12,pinctrl-13,pinctrl-14,pinctrl-15,pinctrl-16,pinctrl-17,phandle
+/mt_charger	disabled	mediatek,mt-charger	status,compatible,bootmode,phandle
+/mt_cpufreq	okay	mediatek,mt-cpufreq	compatible,proc1-supply,proc2-supply,sram_proc1-supply,sram_proc2-supply,phandle
+/mt_soc_playback_offload	disabled	mediatek,mt_soc_offload_common	status,compatible
+/mtee_svp	disabled	medaitek,svp	status,compatible,phandle
+/mtk-btcvsd-snd@18830000	disabled	mediatek,mtk-btcvsd-snd	status,compatible,reg,interrupts,mediatek,infracfg,mediatek,offset,disable_write_silence,phandle
+/mtk_lpm	okay	mediatek,mtk-lpm	compatible,#address-cells,#size-cells,ranges,suspend-method,cpupm-method,resource-ctrl,constraints,phandle
+/mtk_lpm/constraint-list	okay		
+/mtk_lpm/constraint-list/rc_bus26m	okay		id,value,phandle
+/mtk_lpm/constraint-list/rc_dram	okay		id,value,phandle
+/mtk_lpm/constraint-list/rc_syspll	okay		id,value,phandle
+/mtk_lpm/cpupm-sysram@0011b000	okay	mediatek,cpupm-sysram	compatible,reg,phandle
+/mtk_lpm/lpm_sysram@0011b500	okay	mediatek,lpm-sysram	compatible,reg,phandle
+/mtk_lpm/resource-ctrl-list	okay		
+/mtk_lpm/resource-ctrl-list/bus26m	okay		id,value,phandle
+/mtk_lpm/resource-ctrl-list/dram_s0	okay		id,value,phandle
+/mtk_lpm/resource-ctrl-list/dram_s1	okay		id,value,phandle
+/mtk_lpm/resource-ctrl-list/infra	okay		id,value,phandle
+/mtk_lpm/resource-ctrl-list/syspll	okay		id,value,phandle
+/mtkfb	disabled	mediatek,mtkfb	status,compatible,phandle
+/nebula	disabled	android,nebula-smc-v1	status,compatible,ranges,#address-cells,#size-cells,tee-id,tee-name
+/nebula/nebula-gz-log	disabled	android,nebula-gz-log-v1	compatible
+/nebula/nebula-irq	disabled	android,nebula-irq-v1	compatible,ppi-interrupt-parent
+/nebula/nebula-virtio	disabled	android,nebula-virtio-v1	compatible
+/nfc	disabled	mediatek,nfc-gpio-v2	status,compatible,gpio-rst,gpio-rst-std,gpio-irq,gpio-irq-std,phandle
+/odm	okay	simple-bus	compatible,phandle
+/odm/mtk_pe50	disabled		status,polling_interval,ta_cv_ss_repeat_tmin,vbat_cv,start_soc_min,start_soc_max,start_vbat_max,idvchg_term,idvchg_step,ita_level,rcable_level,ita_level_dual,rcable_level_dual,idvchg_ss_init,idvchg_ss_step,idvchg_ss_step1,idvchg_ss_step2,idvchg_ss_step1_vbat,idvchg_ss_step2_vbat,ta_blanking,swchg_aicr,swchg_ichg,swchg_aicr_ss_init,swchg_aicr_ss_step,swchg_off_vbat,force_ta_cv_vbat,chg_time_max,tta_level_def,tta_curlmt,tta_recovery_area,tbat_level_def,tbat_curlmt,tbat_recovery_area,tdvchg_level_def,tdvchg_curlmt,tdvchg_recovery_area,tswchg_level_def,tswchg_curlmt,tswchg_recovery_area,ifod_threshold,rsw_min,ircmp_rbat,ircmp_vclamp,vta_cap_min,vta_cap_max,ita_cap_min,support_ta,allow_not_check_ta_status,phandle
+/odm/pca_pps_ta	disabled	richtek,pca_pps_ta	compatible,status,force_cv,ita_min
+/odm/rt5133-gpio1	okay	regulator-fixed	compatible,regulator-name,regulator-min-microvolt,regulator-max-microvolt,vin-supply,enable-active-high,gpio,phandle
+/odm/rt5133-gpio2	okay	regulator-fixed	compatible,regulator-name,regulator-min-microvolt,regulator-max-microvolt,vin-supply,enable-active-high,gpio,phandle
+/odm/rt5133-gpio3	okay	regulator-fixed	compatible,regulator-name,regulator-min-microvolt,regulator-max-microvolt,vin-supply,enable-active-high,gpio,phandle
+/odm/rt5133_eint	disabled		status,phandle
+/opp_table0	okay	operating-points-v2	compatible,opp-shared,phandle
+/opp_table0/opp0	okay		opp-hz,opp-microvolt
+/opp_table0/opp1	okay		opp-hz,opp-microvolt
+/opp_table0/opp10	okay		opp-hz,opp-microvolt
+/opp_table0/opp11	okay		opp-hz,opp-microvolt
+/opp_table0/opp12	okay		opp-hz,opp-microvolt
+/opp_table0/opp13	okay		opp-hz,opp-microvolt
+/opp_table0/opp14	okay		opp-hz,opp-microvolt
+/opp_table0/opp15	okay		opp-hz,opp-microvolt
+/opp_table0/opp2	okay		opp-hz,opp-microvolt
+/opp_table0/opp3	okay		opp-hz,opp-microvolt
+/opp_table0/opp4	okay		opp-hz,opp-microvolt
+/opp_table0/opp5	okay		opp-hz,opp-microvolt
+/opp_table0/opp6	okay		opp-hz,opp-microvolt
+/opp_table0/opp7	okay		opp-hz,opp-microvolt
+/opp_table0/opp8	okay		opp-hz,opp-microvolt
+/opp_table0/opp9	okay		opp-hz,opp-microvolt
+/opp_table1	okay	operating-points-v2	compatible,opp-shared,phandle
+/opp_table1/opp0	okay		opp-hz,opp-microvolt
+/opp_table1/opp1	okay		opp-hz,opp-microvolt
+/opp_table1/opp10	okay		opp-hz,opp-microvolt
+/opp_table1/opp11	okay		opp-hz,opp-microvolt
+/opp_table1/opp12	okay		opp-hz,opp-microvolt
+/opp_table1/opp13	okay		opp-hz,opp-microvolt
+/opp_table1/opp14	okay		opp-hz,opp-microvolt
+/opp_table1/opp15	okay		opp-hz,opp-microvolt
+/opp_table1/opp2	okay		opp-hz,opp-microvolt
+/opp_table1/opp3	okay		opp-hz,opp-microvolt
+/opp_table1/opp4	okay		opp-hz,opp-microvolt
+/opp_table1/opp5	okay		opp-hz,opp-microvolt
+/opp_table1/opp6	okay		opp-hz,opp-microvolt
+/opp_table1/opp7	okay		opp-hz,opp-microvolt
+/opp_table1/opp8	okay		opp-hz,opp-microvolt
+/opp_table1/opp9	okay		opp-hz,opp-microvolt
+/pd_adapter	disabled	mediatek,pd_adapter	status,compatible,adapter_name,phandle
+/pda@1a0b0000	disabled	mediatek,camera-pda	status,compatible,reg,interrupts,clocks,clock-names,iommus,phandle
+/pericfg@10003000	disabled	mediatek,pericfg	status,compatible,reg,phandle
+/pericfg@10003000	disabled	syscon	status,compatible,reg,phandle
+/pinctrl	okay	mediatek,mt6877-pinctrl	compatible,reg_bases,reg_base_eint,pins-are-numbered,gpio-controller,gpio-ranges,#gpio-cells,interrupt-controller,#interrupt-cells,interrupts,interrupt-parent,phandle
+/pinctrl/aud_clk_mosi_off	okay		phandle
+/pinctrl/aud_clk_mosi_off/pins_cmd0_dat	okay		pinmux,input-enable,bias-pull-down
+/pinctrl/aud_clk_mosi_off/pins_cmd1_dat	okay		pinmux,input-enable,bias-pull-down
+/pinctrl/aud_clk_mosi_on	okay		phandle
+/pinctrl/aud_clk_mosi_on/pins_cmd0_dat	okay		pinmux,input-schmitt-enable,bias-disable
+/pinctrl/aud_clk_mosi_on/pins_cmd1_dat	okay		pinmux,input-schmitt-enable,bias-disable
+/pinctrl/aud_dat_miso0_off	okay		phandle
+/pinctrl/aud_dat_miso0_off/pins_cmd_dat	okay		pinmux,input-enable,bias-pull-down
+/pinctrl/aud_dat_miso0_on	okay		phandle
+/pinctrl/aud_dat_miso0_on/pins_cmd_dat	okay		pinmux,input-schmitt-enable,bias-disable
+/pinctrl/aud_dat_miso1_off	okay		phandle
+/pinctrl/aud_dat_miso1_off/pins_cmd_dat	okay		pinmux,input-enable,bias-disable
+/pinctrl/aud_dat_miso1_on	okay		phandle
+/pinctrl/aud_dat_miso1_on/pins_cmd_dat	okay		pinmux,input-schmitt-enable,bias-disable
+/pinctrl/aud_dat_miso2_off	okay		phandle
+/pinctrl/aud_dat_miso2_off/pins_cmd_dat	okay		pinmux,input-enable,bias-pull-down
+/pinctrl/aud_dat_miso2_on	okay		phandle
+/pinctrl/aud_dat_miso2_on/pins_cmd_dat	okay		pinmux,input-schmitt-enable,bias-disable
+/pinctrl/aud_dat_mosi_ch34_off	okay		phandle
+/pinctrl/aud_dat_mosi_ch34_off/pins_cmd_dat	okay		pinmux,input-enable,bias-pull-down
+/pinctrl/aud_dat_mosi_ch34_on	okay		phandle
+/pinctrl/aud_dat_mosi_ch34_on/pins_cmd_dat	okay		pinmux,input-schmitt-enable,bias-disable
+/pinctrl/aud_dat_mosi_off	okay		phandle
+/pinctrl/aud_dat_mosi_off/pins_cmd0_dat	okay		pinmux,input-enable,bias-pull-down
+/pinctrl/aud_dat_mosi_off/pins_cmd1_dat	okay		pinmux,input-enable,bias-pull-down
+/pinctrl/aud_dat_mosi_on	okay		phandle
+/pinctrl/aud_dat_mosi_on/pins_cmd0_dat	okay		pinmux,input-schmitt-enable,bias-disable
+/pinctrl/aud_dat_mosi_on/pins_cmd1_dat	okay		pinmux,input-schmitt-enable,bias-disable
+/pinctrl/aud_gpio_i2s0_off	okay		phandle
+/pinctrl/aud_gpio_i2s0_off/pins_cmd_dat	okay		pinmux,input-enable,bias-pull-down
+/pinctrl/aud_gpio_i2s0_on	okay		phandle
+/pinctrl/aud_gpio_i2s0_on/pins_cmd_dat	okay		pinmux,input-schmitt-enable,bias-disable
+/pinctrl/aud_gpio_i2s3_off	okay		phandle
+/pinctrl/aud_gpio_i2s3_off/pins_cmd0_dat	okay		pinmux,input-enable,bias-pull-down
+/pinctrl/aud_gpio_i2s3_off/pins_cmd1_dat	okay		pinmux,input-enable,bias-pull-down
+/pinctrl/aud_gpio_i2s3_off/pins_cmd2_dat	okay		pinmux,input-enable,bias-pull-down
+/pinctrl/aud_gpio_i2s3_on	okay		phandle
+/pinctrl/aud_gpio_i2s3_on/pins_cmd0_dat	okay		pinmux,input-schmitt-enable,bias-disable
+/pinctrl/aud_gpio_i2s3_on/pins_cmd1_dat	okay		pinmux,input-schmitt-enable,bias-disable
+/pinctrl/aud_gpio_i2s3_on/pins_cmd2_dat	okay		pinmux,input-schmitt-enable,bias-disable
+/pinctrl/finger_eint_en0	okay		phandle
+/pinctrl/finger_eint_en0/pins_cmd_dat	okay		pinmux,slew-rate,bias-pull-down
+/pinctrl/finger_eint_en1	okay		phandle
+/pinctrl/finger_eint_en1/pins_cmd_dat	okay		pinmux,slew-rate,bias-pull-up
+/pinctrl/finger_eint_en2	okay		phandle
+/pinctrl/finger_eint_en2/pins_cmd_dat	okay		pinmux,slew-rate,bias-disable
+/pinctrl/finger_int_as_int@0	okay		phandle
+/pinctrl/finger_int_as_int@0/pins_cmd_dat	okay		pinmux,slew-rate,bias-pull-up
+/pinctrl/finger_pins_default	okay		phandle
+/pinctrl/finger_power_18v_en@0	okay		phandle
+/pinctrl/finger_power_18v_en@1	okay		phandle
+/pinctrl/finger_power_en@0	okay		phandle
+/pinctrl/finger_power_en@1	okay		phandle
+/pinctrl/finger_reset_en@0	okay		phandle
+/pinctrl/finger_reset_en@0/pins_cmd_dat	okay		pinmux,slew-rate,output-low
+/pinctrl/finger_reset_en@1	okay		phandle
+/pinctrl/finger_reset_en@1/pins_cmd_dat	okay		pinmux,slew-rate,output-high
+/pinctrl/finger_spi0_clk_as_gpio@0	okay		phandle
+/pinctrl/finger_spi0_clk_as_gpio@0/pins_cmd_dat	okay		pinmux,slew-rate,output-low,input-schmitt-enable
+/pinctrl/finger_spi0_clk_as_spi0_clk@0	okay		phandle
+/pinctrl/finger_spi0_clk_as_spi0_clk@0/pins_cmd_dat	okay		pinmux,slew-rate,bias-disable,output-low,input-schmitt-enable
+/pinctrl/finger_spi0_cs_as_gpio@0	okay		phandle
+/pinctrl/finger_spi0_cs_as_gpio@0/pins_cmd_dat	okay		pinmux,slew-rate,output-low,input-schmitt-enable
+/pinctrl/finger_spi0_cs_as_spi0_cs@0	okay		phandle
+/pinctrl/finger_spi0_cs_as_spi0_cs@0/pins_cmd_dat	okay		pinmux,slew-rate,bias-disable,output-low,input-schmitt-enable
+/pinctrl/finger_spi0_mi_as_gpio@0	okay		phandle
+/pinctrl/finger_spi0_mi_as_gpio@0/pins_cmd_dat	okay		pinmux,slew-rate,output-low,input-schmitt-enable
+/pinctrl/finger_spi0_mi_as_spi0_mi@0	okay		phandle
+/pinctrl/finger_spi0_mi_as_spi0_mi@0/pins_cmd_dat	okay		pinmux,slew-rate,bias-disable,output-low,input-schmitt-enable
+/pinctrl/finger_spi0_mo_as_gpio@0	okay		phandle
+/pinctrl/finger_spi0_mo_as_gpio@0/pins_cmd_dat	okay		pinmux,slew-rate,output-low,input-schmitt-enable
+/pinctrl/finger_spi0_mo_as_spi0_mo@0	okay		phandle
+/pinctrl/finger_spi0_mo_as_spi0_mo@0/pins_cmd_dat	okay		pinmux,slew-rate,bias-disable,output-low,input-schmitt-enable
+/pinctrl/gpiodefault	okay		phandle
+/pinctrl/gpiodefault/pins_cmd_dat	okay		pinmux,slew-rate,drive-strength,bias-pull-up
+/pinctrl/mmc0@0	okay		phandle
+/pinctrl/mmc0@0/pins_clk	okay		pinmux,drive-strength
+/pinctrl/mmc0@0/pins_cmd_dat	okay		pinmux,input-enable,drive-strength
+/pinctrl/mmc0@0/pins_ds	okay		pinmux,drive-strength
+/pinctrl/mmc0@0/pins_rst	okay		pinmux,drive-strength
+/pinctrl/mmc0@1	okay		phandle
+/pinctrl/mmc0@1/pins_clk	okay		pinmux,drive-strength,bias-pull-down
+/pinctrl/mmc0@1/pins_cmd_dat	okay		pinmux,input-enable,drive-strength,bias-pull-down
+/pinctrl/mmc0@1/pins_ds	okay		pinmux,drive-strength,bias-pull-down
+/pinctrl/mmc0@1/pins_rst	okay		pinmux,drive-strength,bias-pull-up
+/pinctrl/mmc0default	okay		phandle
+/pinctrl/mmc0default/pins_clk	okay		pinmux,drive-strength,bias-pull-down
+/pinctrl/mmc0default/pins_cmd_dat	okay		pinmux,input-enable,drive-strength,bias-pull-up
+/pinctrl/mmc0default/pins_ds	okay		pinmux,drive-strength,bias-pull-down
+/pinctrl/mmc0default/pins_rst	okay		pinmux,drive-strength,bias-pull-up
+/pinctrl/mmc1@0	okay		phandle
+/pinctrl/mmc1@0/pins_clk	okay		pinmux,drive-strength
+/pinctrl/mmc1@0/pins_cmd_dat	okay		pinmux,input-enable,drive-strength
+/pinctrl/mmc1@1	okay		phandle
+/pinctrl/mmc1@1/pins_clk	okay		pinmux,drive-strength,bias-pull-down
+/pinctrl/mmc1@1/pins_cmd_dat	okay		pinmux,input-enable,drive-strength,bias-pull-down
+/pinctrl/mmc1default	okay		phandle
+/pinctrl/mmc1default/pins_clk	okay		pinmux,drive-strength,bias-pull-down
+/pinctrl/mmc1default/pins_cmd_dat	okay		pinmux,input-enable,drive-strength,bias-pull-up
+/pinctrl/mmc1default/pins_insert	okay		pinmux,bias-pull-up
+/pinctrl/sel_down	okay		phandle
+/pinctrl/sel_down/pins_cmd_dat	okay		output-low,pinmux
+/pinctrl/sel_up	okay		phandle
+/pinctrl/sel_up/pins_cmd_dat	okay		output-high,pinmux
+/pinctrl/state_gpio_cs_low@0	okay		phandle
+/pinctrl/state_gpio_cs_low@0/pins_cmd_dat	okay		pinmux,slew-rate,bias-disable,output-low
+/pinctrl/state_irq_gpio@0	okay		phandle
+/pinctrl/state_irq_gpio@0/pins_cmd_dat	okay		pinmux,slew-rate,bias-disable
+/pinctrl/state_spi_clk@0	okay		phandle
+/pinctrl/state_spi_clk@0/pins_cmd_dat	okay		pinmux
+/pinctrl/state_spi_cs@0	okay		phandle
+/pinctrl/state_spi_cs@0/pins_cmd_dat	okay		pinmux
+/pinctrl/state_spi_cs_high@0	okay		phandle
+/pinctrl/state_spi_cs_high@0/pins_cmd_dat	okay		pinmux,input-enable,bias-pull-up
+/pinctrl/tiny_bl_3v3_high@0	okay		phandle
+/pinctrl/tiny_bl_3v3_high@0/pins_cmd_dat	okay		pinmux,slew-rate,output-high
+/pinctrl/tiny_bl_3v3_low@1	okay		phandle
+/pinctrl/tiny_bl_3v3_low@1/pins_cmd_dat	okay		pinmux,slew-rate,output-low
+/pinctrl/tiny_bl_gpio@1	okay		phandle
+/pinctrl/tiny_bl_gpio@1/pins_cmd_dat	okay		pinmux,slew-rate,output-low
+/pinctrl/tiny_bl_pwm@0	okay		phandle
+/pinctrl/tiny_bl_pwm@0/pins_cmd_dat	okay		pinmux,slew-rate,output-high
+/pinctrl/tiny_default	okay		phandle
+/pinctrl/tiny_spi_clk_as_gpio@0	okay		phandle
+/pinctrl/tiny_spi_clk_as_gpio@0/pins_cmd_dat	okay		pinmux,slew-rate,output-low,input-schmitt-enable
+/pinctrl/tiny_spi_clk_as_spi_clk@0	okay		phandle
+/pinctrl/tiny_spi_clk_as_spi_clk@0/pins_cmd_dat	okay		pinmux,slew-rate,bias-disable,output-low,input-schmitt-enable
+/pinctrl/tiny_spi_cs_as_gpio@0	okay		phandle
+/pinctrl/tiny_spi_cs_as_gpio@0/pins_cmd_dat	okay		pinmux,slew-rate,output-low,input-schmitt-enable
+/pinctrl/tiny_spi_cs_as_spi_cs@0	okay		phandle
+/pinctrl/tiny_spi_cs_as_spi_cs@0/pins_cmd_dat	okay		pinmux,slew-rate,bias-disable,output-low,input-schmitt-enable
+/pinctrl/tiny_spi_mi_as_gpio@0	okay		phandle
+/pinctrl/tiny_spi_mi_as_gpio@0/pins_cmd_dat	okay		pinmux,slew-rate,output-low,input-schmitt-enable
+/pinctrl/tiny_spi_mi_as_spi_mi@0	okay		phandle
+/pinctrl/tiny_spi_mi_as_spi_mi@0/pins_cmd_dat	okay		pinmux,slew-rate,bias-disable,output-low,input-schmitt-enable
+/pinctrl/tiny_spi_mo_as_gpio@1	okay		phandle
+/pinctrl/tiny_spi_mo_as_gpio@1/pins_cmd_dat	okay		pinmux,slew-rate,output-low
+/pinctrl/tiny_spi_mo_as_spi_mo@0	okay		phandle
+/pinctrl/tiny_spi_mo_as_spi_mo@0/pins_cmd_dat	okay		pinmux,slew-rate,output-low
+/pinctrl/u3_dis	okay		phandle
+/pinctrl/u3_dis/pins_cmd_dat	okay		pinmux,slew-rate,output-low
+/pinctrl/u3_en	okay		phandle
+/pinctrl/u3_en/pins_cmd_dat	okay		pinmux,slew-rate,output-high
+/pinctrl/u3_neg	okay		phandle
+/pinctrl/u3_neg/pins_cmd_dat	okay		pinmux,slew-rate,output-low
+/pinctrl/u3_pos	okay		phandle
+/pinctrl/u3_pos/pins_cmd_dat	okay		pinmux,slew-rate,output-high
+/pinctrl/vow_gpio_off	okay		phandle
+/pinctrl/vow_gpio_off/pins_cmd0_dat	okay		pinmux,input-enable,bias-pull-down
+/pinctrl/vow_gpio_off/pins_cmd1_dat	okay		pinmux,input-enable,bias-pull-down
+/pinctrl/vow_gpio_on	okay		phandle
+/pinctrl/vow_gpio_on/pins_cmd0_dat	okay		pinmux,input-schmitt-enable,bias-disable
+/pinctrl/vow_gpio_on/pins_cmd1_dat	okay		pinmux,input-schmitt-enable,bias-disable
+/pinctrl/wlan7102c_wf0	okay		phandle
+/pinctrl/wlan7102c_wf0/pins_cmd_dat	okay		pinmux,mapping
+/pinctrl/wlan7102c_wf1	okay		phandle
+/pinctrl/wlan7102c_wf1/pins_cmd_dat	okay		pinmux,mapping
+/pinctrl/wlan7204h_wf0	okay		phandle
+/pinctrl/wlan7204h_wf0/pins_cmd_dat	okay		pinmux,mapping
+/pinctrl/wlan7204h_wf1	okay		phandle
+/pinctrl/wlan7204h_wf1/pins_cmd_dat	okay		pinmux,mapping
+/pmic_clock_buffer_ctrl	okay	mediatek,pmic_clock_buffer	compatible,mediatek,clkbuf-quantity,mediatek,clkbuf-config,mediatek,clkbuf-output_impedance,mediatek,clkbuf-controls-for-desense,tcxo_support,phandle
+/pmu	disabled	arm,armv8-pmuv3	status,compatible,interrupt-parent,interrupts
+/power-controller@10006000	okay	mediatek,mt6877-scpsys	compatible,reg,#clock-cells,phandle
+/power-controller@10006000	okay	syscon	compatible,reg,#clock-cells,phandle
+/psci	okay	arm,psci-1.0	compatible,method
+/pseudo_m4u	disabled	mediatek,mt-pseudo_m4u	status,compatible,iommus
+/pseudo_m4u-ccu0	disabled	mediatek,mt-pseudo_m4u-port	status,compatible,mediatek,larbid,iommus
+/pseudo_m4u-ccu1	disabled	mediatek,mt-pseudo_m4u-port	status,compatible,mediatek,larbid,iommus
+/pseudo_m4u-larb0	disabled	mediatek,mt-pseudo_m4u-port	status,compatible,mediatek,larbid,iommus
+/pseudo_m4u-larb1	disabled	mediatek,mt-pseudo_m4u-port	status,compatible,mediatek,larbid,iommus
+/pseudo_m4u-larb11	disabled	mediatek,mt-pseudo_m4u-port	status,compatible,mediatek,larbid,iommus
+/pseudo_m4u-larb13	disabled	mediatek,mt-pseudo_m4u-port	status,compatible,mediatek,larbid,iommus
+/pseudo_m4u-larb14	disabled	mediatek,mt-pseudo_m4u-port	status,compatible,mediatek,larbid,iommus
+/pseudo_m4u-larb16	disabled	mediatek,mt-pseudo_m4u-port	status,compatible,mediatek,larbid,iommus
+/pseudo_m4u-larb17	disabled	mediatek,mt-pseudo_m4u-port	status,compatible,mediatek,larbid,iommus
+/pseudo_m4u-larb18	disabled	mediatek,mt-pseudo_m4u-port	status,compatible,mediatek,larbid,iommus
+/pseudo_m4u-larb19	disabled	mediatek,mt-pseudo_m4u-port	status,compatible,mediatek,larbid,iommus
+/pseudo_m4u-larb2	disabled	mediatek,mt-pseudo_m4u-port	status,compatible,mediatek,larbid,iommus
+/pseudo_m4u-larb20	disabled	mediatek,mt-pseudo_m4u-port	status,compatible,mediatek,larbid,iommus
+/pseudo_m4u-larb4	disabled	mediatek,mt-pseudo_m4u-port	status,compatible,mediatek,larbid,iommus
+/pseudo_m4u-larb7	disabled	mediatek,mt-pseudo_m4u-port	status,compatible,mediatek,larbid,iommus
+/pseudo_m4u-larb9	disabled	mediatek,mt-pseudo_m4u-port	status,compatible,mediatek,larbid,iommus
+/pseudo_m4u-misc	disabled	mediatek,mt-pseudo_m4u-port	status,compatible,mediatek,larbid,iommus
+/pseudo_m4u-vpu-code	disabled	mediatek,mt-pseudo_m4u-port	status,compatible,mediatek,larbid,iommus
+/pseudo_m4u-vpu-data	disabled	mediatek,mt-pseudo_m4u-port	status,compatible,mediatek,larbid,iommus
+/pseudo_m4u-vpu-vlm	disabled	mediatek,mt-pseudo_m4u-port	status,compatible,mediatek,larbid,iommus
+/ptp3	disabled	mediatek,ptp3	status,compatible,brisket2_InitPath,cttBitEn,cttImax_0,cttImax_1,cttImax_2,cttImax_3,cttImax_4,cttImax_5,cttImax_6,cttImax_7,cttTmax_0,cttTmax_1,cttTmax_2,cttTmax_3,cttTmax_4,cttTmax_5,cttTmax_6,cttTmax_7,cttImaxDelta_0,cttImaxDelta_1,cttImaxDelta_2,cttImaxDelta_3,cttImaxDelta_4,cttImaxDelta_5,cttImaxDelta_6,cttImaxDelta_7,cttTmaxDelta_0,cttTmaxDelta_1,cttTmaxDelta_2,cttTmaxDelta_3,cttTmaxDelta_4,cttTmaxDelta_5,cttTmaxDelta_6,cttTmaxDelta_7,drcc_state,drcc0_Vref,drcc1_Vref,drcc2_Vref,drcc3_Vref,drcc4_Vref,drcc5_Vref,drcc6_Vref,drcc7_Vref,drcc0_Code,drcc1_Code,drcc2_Code,drcc3_Code,drcc4_Code,drcc5_Code,drcc6_Code,drcc7_Code,drcc4_EdgeSel,drcc5_EdgeSel,drcc6_EdgeSel,drcc7_EdgeSel,pdp_state,pdp_state_pinctl,dt_state,dt_state_pinctl,cinst_doe_init,cinst_doe_ls_enable,cinst_doe_ls_period,cinst_doe_ls_credit,cinst_doe_vx_enable,cinst_doe_vx_period,cinst_doe_vx_credit,cinst_doe_ls_low_en,cinst_doe_ls_low_period,cinst_doe_vx_low_en,cinst_doe_vx_low_period,cinst_doe_ls_const_en,cinst_doe_vx_const_en,igBitEn,lreBitEn,phandle
+/pwm@10048000	disabled	mediatek,pwm	status,compatible,reg,interrupts,clocks,clock-names
+/pwmleds	disabled	mediatek,disp-pwm-leds	status,compatible
+/pwmleds/backlight	disabled		label,pwms,max-brightness,led-bits,trans-bits,pwm-names,default-state
+/pwrap@10026000	okay	mediatek,mt6877-pwrap	compatible,reg,reg-names,interrupts,clocks,clock-names,phandle
+/pwrap@10026000/mt6359-pmic	okay	mediatek,mt6359-pmic	compatible,interrupt-parent,interrupts,status,interrupt-controller,#interrupt-cells,mediatek,num-pmic-irqs,mediatek,pmic-irqs,interrupt-names,phandle
+/pwrap@10026000/mt6359-pmic/mt-pmic	okay	mediatek,mt-pmic	compatible,interrupts,interrupt-names,phandle
+/pwrap@10026000/mt6359-pmic/mt6359_misc	okay	mediatek,mt6359p-misc	compatible,base,phandle
+/pwrap@10026000/mt6359-pmic/mt6359_rtc	okay	mediatek,mt6359-rtc	compatible,bootmode,interrupts,interrupt-names,base,phandle
+/pwrap@10026000/mt6359-pmic/mt6359regulator	okay	mediatek,mt6359p-regulator	compatible,interrupts,interrupt-names,phandle
+/pwrap@10026000/mt6359-pmic/mt6359regulator/buck_vcore	okay		regulator-name,regulator-min-microvolt,regulator-max-microvolt,regulator-enable-ramp-delay,phandle
+/pwrap@10026000/mt6359-pmic/mt6359regulator/buck_vgpu11	okay		regulator-name,regulator-min-microvolt,regulator-max-microvolt,regulator-enable-ramp-delay,phandle
+/pwrap@10026000/mt6359-pmic/mt6359regulator/buck_vmodem	okay		regulator-name,regulator-min-microvolt,regulator-max-microvolt,regulator-enable-ramp-delay,phandle
+/pwrap@10026000/mt6359-pmic/mt6359regulator/buck_vpa	okay		regulator-name,regulator-min-microvolt,regulator-max-microvolt,regulator-enable-ramp-delay,phandle
+/pwrap@10026000/mt6359-pmic/mt6359regulator/buck_vproc1	okay		regulator-name,regulator-min-microvolt,regulator-max-microvolt,regulator-enable-ramp-delay,phandle
+/pwrap@10026000/mt6359-pmic/mt6359regulator/buck_vproc2	okay		regulator-name,regulator-min-microvolt,regulator-max-microvolt,regulator-enable-ramp-delay,phandle
+/pwrap@10026000/mt6359-pmic/mt6359regulator/buck_vpu	okay		regulator-name,regulator-min-microvolt,regulator-max-microvolt,regulator-enable-ramp-delay,phandle
+/pwrap@10026000/mt6359-pmic/mt6359regulator/buck_vs1	okay		regulator-name,regulator-min-microvolt,regulator-max-microvolt,regulator-enable-ramp-delay,phandle
+/pwrap@10026000/mt6359-pmic/mt6359regulator/buck_vs2	okay		regulator-name,regulator-min-microvolt,regulator-max-microvolt,regulator-enable-ramp-delay,phandle
+/pwrap@10026000/mt6359-pmic/mt6359regulator/ldo_va09	okay		regulator-name,regulator-min-microvolt,regulator-max-microvolt,regulator-enable-ramp-delay,phandle
+/pwrap@10026000/mt6359-pmic/mt6359regulator/ldo_va12	okay		regulator-name,regulator-min-microvolt,regulator-max-microvolt,regulator-enable-ramp-delay,phandle
+/pwrap@10026000/mt6359-pmic/mt6359regulator/ldo_vaud18	okay		regulator-name,regulator-min-microvolt,regulator-max-microvolt,regulator-enable-ramp-delay,phandle
+/pwrap@10026000/mt6359-pmic/mt6359regulator/ldo_vaux18	okay		regulator-name,regulator-min-microvolt,regulator-max-microvolt,regulator-enable-ramp-delay,phandle
+/pwrap@10026000/mt6359-pmic/mt6359regulator/ldo_vbbck	okay		regulator-name,regulator-min-microvolt,regulator-max-microvolt,regulator-enable-ramp-delay,phandle
+/pwrap@10026000/mt6359-pmic/mt6359regulator/ldo_vbif28	okay		regulator-name,regulator-min-microvolt,regulator-max-microvolt,regulator-enable-ramp-delay,phandle
+/pwrap@10026000/mt6359-pmic/mt6359regulator/ldo_vcamio	okay		regulator-name,regulator-min-microvolt,regulator-max-microvolt,regulator-enable-ramp-delay,phandle
+/pwrap@10026000/mt6359-pmic/mt6359regulator/ldo_vcn13	okay		regulator-name,regulator-min-microvolt,regulator-max-microvolt,regulator-enable-ramp-delay,phandle
+/pwrap@10026000/mt6359-pmic/mt6359regulator/ldo_vcn18	okay		regulator-name,regulator-min-microvolt,regulator-max-microvolt,regulator-enable-ramp-delay,phandle
+/pwrap@10026000/mt6359-pmic/mt6359regulator/ldo_vcn33_1_bt	okay		regulator-name,regulator-min-microvolt,regulator-max-microvolt,regulator-enable-ramp-delay,phandle
+/pwrap@10026000/mt6359-pmic/mt6359regulator/ldo_vcn33_1_wifi	okay		regulator-name,regulator-min-microvolt,regulator-max-microvolt,regulator-enable-ramp-delay,phandle
+/pwrap@10026000/mt6359-pmic/mt6359regulator/ldo_vcn33_2_bt	okay		regulator-name,regulator-min-microvolt,regulator-max-microvolt,regulator-enable-ramp-delay,phandle
+/pwrap@10026000/mt6359-pmic/mt6359regulator/ldo_vcn33_2_wifi	okay		regulator-name,regulator-min-microvolt,regulator-max-microvolt,regulator-enable-ramp-delay,phandle
+/pwrap@10026000/mt6359-pmic/mt6359regulator/ldo_vefuse	okay		regulator-name,regulator-min-microvolt,regulator-max-microvolt,regulator-enable-ramp-delay,phandle
+/pwrap@10026000/mt6359-pmic/mt6359regulator/ldo_vemc	okay		regulator-name,regulator-min-microvolt,regulator-max-microvolt,regulator-enable-ramp-delay,phandle
+/pwrap@10026000/mt6359-pmic/mt6359regulator/ldo_vfe28	okay		regulator-name,regulator-min-microvolt,regulator-max-microvolt,regulator-enable-ramp-delay,phandle
+/pwrap@10026000/mt6359-pmic/mt6359regulator/ldo_vibr	okay		regulator-name,regulator-min-microvolt,regulator-max-microvolt,regulator-enable-ramp-delay,phandle
+/pwrap@10026000/mt6359-pmic/mt6359regulator/ldo_vio18	okay		regulator-name,regulator-min-microvolt,regulator-max-microvolt,regulator-enable-ramp-delay,phandle
+/pwrap@10026000/mt6359-pmic/mt6359regulator/ldo_vio28	okay		regulator-name,regulator-min-microvolt,regulator-max-microvolt,regulator-enable-ramp-delay,phandle
+/pwrap@10026000/mt6359-pmic/mt6359regulator/ldo_vm18	okay		regulator-name,regulator-min-microvolt,regulator-max-microvolt,regulator-enable-ramp-delay,phandle
+/pwrap@10026000/mt6359-pmic/mt6359regulator/ldo_vrf12	okay		regulator-name,regulator-min-microvolt,regulator-max-microvolt,regulator-enable-ramp-delay,phandle
+/pwrap@10026000/mt6359-pmic/mt6359regulator/ldo_vrf18	okay		regulator-name,regulator-min-microvolt,regulator-max-microvolt,regulator-enable-ramp-delay,phandle
+/pwrap@10026000/mt6359-pmic/mt6359regulator/ldo_vrfck	okay		regulator-name,regulator-min-microvolt,regulator-max-microvolt,regulator-enable-ramp-delay,phandle
+/pwrap@10026000/mt6359-pmic/mt6359regulator/ldo_vsim1	okay		regulator-name,regulator-min-microvolt,regulator-max-microvolt,regulator-enable-ramp-delay,phandle
+/pwrap@10026000/mt6359-pmic/mt6359regulator/ldo_vsim2	okay		regulator-name,regulator-min-microvolt,regulator-max-microvolt,regulator-enable-ramp-delay,phandle
+/pwrap@10026000/mt6359-pmic/mt6359regulator/ldo_vsram_md	okay		regulator-name,regulator-min-microvolt,regulator-max-microvolt,regulator-enable-ramp-delay,phandle
+/pwrap@10026000/mt6359-pmic/mt6359regulator/ldo_vsram_others	okay		regulator-name,regulator-min-microvolt,regulator-max-microvolt,regulator-enable-ramp-delay,phandle
+/pwrap@10026000/mt6359-pmic/mt6359regulator/ldo_vsram_proc1	okay		regulator-name,regulator-min-microvolt,regulator-max-microvolt,regulator-enable-ramp-delay,phandle
+/pwrap@10026000/mt6359-pmic/mt6359regulator/ldo_vsram_proc2	okay		regulator-name,regulator-min-microvolt,regulator-max-microvolt,regulator-enable-ramp-delay,phandle
+/pwrap@10026000/mt6359-pmic/mt6359regulator/ldo_vufs	okay		regulator-name,regulator-min-microvolt,regulator-max-microvolt,regulator-enable-ramp-delay,phandle
+/pwrap@10026000/mt6359-pmic/mt6359regulator/ldo_vusb	okay		regulator-name,regulator-min-microvolt,regulator-max-microvolt,regulator-enable-ramp-delay,phandle
+/pwrap@10026000/mt6359-pmic/mt6359regulator/ldo_vxo22	okay		regulator-name,regulator-min-microvolt,regulator-max-microvolt,regulator-enable-ramp-delay,phandle
+/pwrap@10026000/mt6359-pmic/mt635x-auxadc	okay	mediatek,mt6359-auxadc	compatible,#io-channel-cells,phandle
+/pwrap@10026000/mt6359-pmic/mt635x-auxadc/accdet	okay		channel
+/pwrap@10026000/mt6359-pmic/mt635x-auxadc/bat_temp	okay		channel,resistance-ratio
+/pwrap@10026000/mt6359-pmic/mt635x-auxadc/batadc	okay		channel,resistance-ratio,avg-num
+/pwrap@10026000/mt6359-pmic/mt635x-auxadc/chip_temp	okay		channel
+/pwrap@10026000/mt6359-pmic/mt635x-auxadc/dcxo_temp	okay		channel,avg-num
+/pwrap@10026000/mt6359-pmic/mt635x-auxadc/dcxo_volt	okay		channel,resistance-ratio
+/pwrap@10026000/mt6359-pmic/mt635x-auxadc/hpofs_cal	okay		channel,avg-num
+/pwrap@10026000/mt6359-pmic/mt635x-auxadc/tsx_temp	okay		channel,avg-num
+/pwrap@10026000/mt6359-pmic/mt635x-auxadc/vbif	okay		channel,resistance-ratio
+/pwrap@10026000/mt6359-pmic/mt635x-auxadc/vcore_temp	okay		channel
+/pwrap@10026000/mt6359-pmic/mt635x-auxadc/vgpu_temp	okay		channel
+/pwrap@10026000/mt6359-pmic/mt635x-auxadc/vproc_temp	okay		channel
+/pwrap@10026000/mt6359-pmic/mt635x-ot-debug	disabled	mediatek,mt635x-ot-debug	status,compatible,interrupts-extended,phandle
+/pwrap@10026000/mt6359-pmic/mtk_ts_pmic	okay	mediatek,mtk_ts_pmic	compatible,io-channels,io-channel-names,phandle
+/pwrap@10026000/mt6359-pmic/pmic-oc-debug	disabled	mediatek,pmic-oc-debug	status,compatible,phandle
+/pwrap@10026000/mt6359-pmic/pmic_efuse	disabled	mediatek,mt6359-efuse	status,compatible,#address-cells,#size-cells,phandle
+/pwrap_mpu@10026000	disabled	mediatek,pwrap_mpu	status,compatible,reg
+/pwraphal@10026000	disabled	mediatek,pwraph	status,compatible,mediatek,pwrap-regmap,phandle
+/qos@0011bb00	okay	mediatek,qos-2.0	compatible,reg
+/radio_md_cfg	disabled	mediatek,radio_md_cfg	status,compatible,phandle
+/ramoops@4811f000	okay	ramoops	console-size,reg,compatible
+/reserved-memory	okay		#address-cells,#size-cells,ranges,phandle
+/reserved-memory/consys-reserve-memory	okay	mediatek,consys-reserve-memory	compatible,no-map,size,alignment,alloc-ranges,phandle
+/reserved-memory/gps-reserve-memory	okay	mediatek,gps-reserve-memory	compatible,no-map,size,alignment,alloc-ranges,phandle
+/reserved-memory/ion-carveout-heap	disabled	mediatek,ion-carveout-heap	status,compatible,no-map,size,alignment,alloc-ranges
+/reserved-memory/mblock-1-dramc-rk0	okay	mediatek,dramc-rk0	no-map,reg,compatible
+/reserved-memory/mblock-10-tee-secmem	okay	mediatek,tee-secmem	no-map,reg,compatible
+/reserved-memory/mblock-11-SSPM-reserved	okay	mediatek,SSPM-reserved	no-map,reg,compatible
+/reserved-memory/mblock-12-tee-reserved	okay	mediatek,tee-reserved	no-map,reg,compatible
+/reserved-memory/mblock-13-MCUPM-reserved	okay	mediatek,MCUPM-reserved	no-map,reg,compatible
+/reserved-memory/mblock-14-PICACHU	okay	mediatek,PICACHU	no-map,reg,compatible
+/reserved-memory/mblock-15-aee_debug_kinfo	okay	mediatek,aee_debug_kinfo	no-map,reg,compatible
+/reserved-memory/mblock-16-pstore	okay	mediatek,pstore	no-map,reg,compatible
+/reserved-memory/mblock-17-minirdump	okay	mediatek,minirdump	no-map,reg,compatible
+/reserved-memory/mblock-18-framebuffer	okay	mediatek,framebuffer	reg,compatible
+/reserved-memory/mblock-19-vpu_binary	okay	mediatek,vpu_binary	no-map,reg,compatible
+/reserved-memory/mblock-2-dramc-rk1	okay	mediatek,dramc-rk1	no-map,reg,compatible
+/reserved-memory/mblock-20-SPM-reserved	okay	mediatek,SPM-reserved	no-map,reg,compatible
+/reserved-memory/mblock-21-SCP-reserved	okay	mediatek,SCP-reserved	no-map,reg,compatible
+/reserved-memory/mblock-22-ccci_tag_mem	okay	mediatek,ccci_tag_mem	no-map,reg,compatible
+/reserved-memory/mblock-23-md_mem_usage	okay	mediatek,md_mem_usage	no-map,reg,compatible
+/reserved-memory/mblock-24-md_mem_usage	okay	mediatek,md_mem_usage	no-map,reg,compatible
+/reserved-memory/mblock-25-md_mem_usage	okay	mediatek,md_mem_usage	no-map,reg,compatible
+/reserved-memory/mblock-26-md_mem_usage	okay	mediatek,md_mem_usage	no-map,reg,compatible
+/reserved-memory/mblock-27-md_mem_usage	okay	mediatek,md_mem_usage	no-map,reg,compatible
+/reserved-memory/mblock-28-drdi_memory	okay	mediatek,drdi_memory	reg,compatible
+/reserved-memory/mblock-29-ap_md_nc_smem	okay	mediatek,ap_md_nc_smem	no-map,reg,compatible
+/reserved-memory/mblock-3-emi_mbist_buf	okay	mediatek,emi_mbist_buf	no-map,reg,compatible
+/reserved-memory/mblock-30-ap_md_c_smem	okay	mediatek,ap_md_c_smem	no-map,reg,compatible
+/reserved-memory/mblock-31-mediatek,reserve-memory-adsp	okay	mediatek,mediatek,reserve-memory-adsp	no-map,reg,compatible
+/reserved-memory/mblock-32-DPM-reserved	okay	mediatek,DPM-reserved	no-map,reg,compatible
+/reserved-memory/mblock-4-gz	okay	mediatek,gz	no-map,reg,compatible
+/reserved-memory/mblock-5-gz-log	okay	mediatek,gz-log	reg,compatible
+/reserved-memory/mblock-6-log_store	okay	mediatek,log_store	no-map,reg,compatible
+/reserved-memory/mblock-7-atf-reserved	okay	mediatek,atf-reserved	no-map,reg,compatible
+/reserved-memory/mblock-8-atf-ramdump-reserved	okay	mediatek,atf-ramdump-reserved	no-map,reg,compatible
+/reserved-memory/mblock-9-atf-log-reserved	okay	mediatek,atf-log-reserved	no-map,reg,compatible
+/reserved-memory/reserve-memory-adsp_share	okay	mediatek,reserve-memory-adsp_share	compatible,no-map,size,alloc-ranges,alignment
+/reserved-memory/reserve-memory-dram_r0_dummy_read	okay	reserve-memory-dram_r0_dummy_read	alloc-ranges,alignment,size,compatible
+/reserved-memory/reserve-memory-dram_r1_dummy_read	okay	reserve-memory-dram_r1_dummy_read	alloc-ranges,alignment,size,compatible
+/reserved-memory/reserve-memory-mcupm_share	okay	mediatek,reserve-memory-mcupm_share	compatible,no-map,status,size,alignment,alloc-ranges
+/reserved-memory/reserve-memory-scp_share	okay	mediatek,reserve-memory-scp_share	compatible,no-map,size,alignment,alloc-ranges
+/reserved-memory/reserve-memory-sspm_share	okay	mediatek,reserve-memory-sspm_share	compatible,no-map,status,size,alignment,alloc-ranges
+/reserved-memory/ssmr-reserved-cma_memory	okay	shared-dma-pool	alloc-ranges,compatible,reusable,size,alignment,phandle
+/reserved-memory/wifi-reserve-memory	okay	shared-dma-pool	compatible,no-map,size,alignment,alloc-ranges,phandle
+/reserved-memory/zone-movable-cma-memory	okay		
+/reserved@14015000	disabled	mediatek,reserved	status,compatible,reg
+/reserved@1401d000	disabled	mediatek,reserved	status,compatible,reg
+/reserved@14030000	disabled	mediatek,reserved	status,compatible,reg
+/rsc@1b003000	disabled	mediatek,rsc	status,compatible,mediatek,larb,reg,interrupts,mboxes,gce-event-names,gce-events,clocks,clock-names
+/rt-pd-manager	disabled	mediatek,rt-pd-manager	status,compatible
+/scp@10500000	okay	mediatek,scp	compatible,status,reg,reg-names,interrupts,interrupt-names,core_0,scp_sramSize,core_nums,twohart,mbox_count,send_table,recv_table,legacy_table,scp_feature_tbl,secure_dump,secure_dump_size,scp_mem_key,scp_mem_tbl,memorydump
+/scp_clk_ctrl@10721000	okay	mediatek,scp_clk_ctrl	compatible,reg,phandle
+/scp_clk_ctrl@10721000	okay	syscon	compatible,reg,phandle
+/scp_dvfs	okay	mediatek,scp_dvfs	compatible,scp-dvfs-feature,clocks,clock-names,dvfs-opp,scp-cores,pmic-sshub-support,vow-lp-en-gear,do-ulposc-cali,ccf-fmeter-support,fmeter-id-ulposc2,fmeter-id-26M,ulposc_clksys,scp_clk_ctrl,scp-clk-hw-ver,ulposc-cali-ver,ulposc-cali-num,ulposc-cali-target,ulposc-cali-config
+/scp_infra@10001000	okay	mediatek,scpinfra	compatible,reg,phandle
+/scp_infra@10001000	okay	syscon	compatible,reg,phandle
+/security_ao@1001a000	disabled	mediatek,security_ao	status,compatible,reg
+/seninf1@1a004000	disabled	mediatek,seninf1	status,compatible,reg
+/seninf2@1a005000	disabled	mediatek,seninf2	status,compatible,reg
+/seninf3@1a006000	disabled	mediatek,seninf3	status,compatible,reg
+/seninf4@1a007000	disabled	mediatek,seninf4	status,compatible,reg
+/seninf5@1a008000	disabled	mediatek,seninf5	status,compatible,reg
+/seninf6@1a009000	disabled	mediatek,seninf6	status,compatible,reg
+/seninf7@1a00a000	disabled	mediatek,seninf7	status,compatible,reg
+/seninf8@1a00b000	disabled	mediatek,seninf8	status,compatible,reg
+/seninf_top@1a004000	disabled	mediatek,seninf_top	status,compatible,reg,clocks,clock-names
+/sensor_network_0@13fcf000	disabled	mediatek,sensor_network_0	status,compatible,reg
+/serial@11002000	okay	mediatek,mt6577-uart	compatible,reg,interrupts,clocks,clock-names,dmas,dma-names,phandle
+/serial@11003000	disabled	mediatek,mt6577-uart	status,compatible,reg,interrupts,clocks,clock-names,dmas,dma-names,phandle
+/sleep@10006000	okay	mediatek,sleep	compatible,reg,interrupts
+/sleep_reg_md@1000f000	disabled	mediatek,sleep_reg_md	status,compatible,reg
+/sleep_sram@1001e000	disabled	mediatek,sleep_sram	status,compatible,reg
+/sleep_sram@1001f000	disabled	mediatek,sleep_sram	status,compatible,reg
+/sleep_sram@10020000	disabled	mediatek,sleep_sram	status,compatible,reg
+/sleep_sram@10021000	disabled	mediatek,sleep_sram	status,compatible,reg
+/smi_common@14002000	disabled	mediatek,smi_common	status,compatible,reg,clocks,clock-names,mediatek,smi-id,mediatek,smi-cnt,mmsys_config
+/smi_larb0@14003000	disabled	mediatek,smi_larb	status,compatible,reg,mediatek,larb-id,interrupts,mediatek,smi-id,clocks,clock-names,phandle
+/smi_larb0@14003000	disabled	mediatek,smi_larb0	status,compatible,reg,mediatek,larb-id,interrupts,mediatek,smi-id,clocks,clock-names,phandle
+/smi_larb10@15030000	disabled	mediatek,smi_larb	status,compatible,reg,mediatek,larb-id,mediatek,smi-id,clocks,clock-names
+/smi_larb10@15030000	disabled	mediatek,smi_larb10	status,compatible,reg,mediatek,larb-id,mediatek,smi-id,clocks,clock-names
+/smi_larb11@1582e000	disabled	mediatek,smi_larb	status,compatible,reg,mediatek,larb-id,interrupts,mediatek,smi-id,clocks,clock-names,phandle
+/smi_larb11@1582e000	disabled	mediatek,smi_larb11	status,compatible,reg,mediatek,larb-id,interrupts,mediatek,smi-id,clocks,clock-names,phandle
+/smi_larb12@15830000	disabled	mediatek,smi_larb	status,compatible,reg,mediatek,larb-id,interrupts,mediatek,smi-id,clocks,clock-names
+/smi_larb12@15830000	disabled	mediatek,smi_larb12	status,compatible,reg,mediatek,larb-id,interrupts,mediatek,smi-id,clocks,clock-names
+/smi_larb13@1a001000	disabled	mediatek,smi_larb	status,compatible,reg,mediatek,larb-id,mediatek,smi-id,clocks,clock-names,phandle
+/smi_larb13@1a001000	disabled	mediatek,smi_larb13	status,compatible,reg,mediatek,larb-id,mediatek,smi-id,clocks,clock-names,phandle
+/smi_larb14@1a002000	disabled	mediatek,smi_larb	status,compatible,reg,mediatek,larb-id,mediatek,smi-id,clocks,clock-names,phandle
+/smi_larb14@1a002000	disabled	mediatek,smi_larb14	status,compatible,reg,mediatek,larb-id,mediatek,smi-id,clocks,clock-names,phandle
+/smi_larb15@1a003000	disabled	mediatek,smi_larb	status,compatible,reg,mediatek,larb-id,mediatek,smi-id,clocks,clock-names
+/smi_larb15@1a003000	disabled	mediatek,smi_larb15	status,compatible,reg,mediatek,larb-id,mediatek,smi-id,clocks,clock-names
+/smi_larb16@1a00f000	disabled	mediatek,smi_larb	status,compatible,reg,mediatek,larb-id,mediatek,smi-id,clocks,clock-names,phandle
+/smi_larb16@1a00f000	disabled	mediatek,smi_larb16	status,compatible,reg,mediatek,larb-id,mediatek,smi-id,clocks,clock-names,phandle
+/smi_larb17@1a010000	disabled	mediatek,smi_larb	status,compatible,reg,mediatek,larb-id,mediatek,smi-id,clocks,clock-names,phandle
+/smi_larb17@1a010000	disabled	mediatek,smi_larb17	status,compatible,reg,mediatek,larb-id,mediatek,smi-id,clocks,clock-names,phandle
+/smi_larb18@1a011000	disabled	mediatek,smi_larb	status,compatible,reg,mediatek,larb-id,mediatek,smi-id,clocks,clock-names,phandle
+/smi_larb18@1a011000	disabled	mediatek,smi_larb18	status,compatible,reg,mediatek,larb-id,mediatek,smi-id,clocks,clock-names,phandle
+/smi_larb19@1b10f000	disabled	mediatek,smi_larb	status,compatible,reg,mediatek,larb-id,mediatek,smi-id,clocks,clock-names,phandle
+/smi_larb19@1b10f000	disabled	mediatek,smi_larb19	status,compatible,reg,mediatek,larb-id,mediatek,smi-id,clocks,clock-names,phandle
+/smi_larb1@14004000	disabled	mediatek,smi_larb	status,compatible,reg,mediatek,larb-id,interrupts,mediatek,smi-id,clocks,clock-names,phandle
+/smi_larb1@14004000	disabled	mediatek,smi_larb1	status,compatible,reg,mediatek,larb-id,interrupts,mediatek,smi-id,clocks,clock-names,phandle
+/smi_larb20@1b00f000	disabled	mediatek,smi_larb	status,compatible,reg,mediatek,larb-id,mediatek,smi-id,clocks,clock-names,phandle
+/smi_larb20@1b00f000	disabled	mediatek,smi_larb20	status,compatible,reg,mediatek,larb-id,mediatek,smi-id,clocks,clock-names,phandle
+/smi_larb2@1f002000	disabled	mediatek,smi_larb	status,compatible,reg,mediatek,larb-id,mediatek,smi-id,clocks,clock-names,phandle
+/smi_larb2@1f002000	disabled	mediatek,smi_larb2	status,compatible,reg,mediatek,larb-id,mediatek,smi-id,clocks,clock-names,phandle
+/smi_larb3@1f00f000	disabled	mediatek,smi_larb	status,compatible,reg,mediatek,larb-id,mediatek,smi-id,clocks,clock-names
+/smi_larb3@1f00f000	disabled	mediatek,smi_larb3	status,compatible,reg,mediatek,larb-id,mediatek,smi-id,clocks,clock-names
+/smi_larb4@1602e000	disabled	mediatek,smi_larb	status,compatible,reg,mediatek,larb-id,mediatek,smi-id,clocks,clock-names,phandle
+/smi_larb4@1602e000	disabled	mediatek,smi_larb4	status,compatible,reg,mediatek,larb-id,mediatek,smi-id,clocks,clock-names,phandle
+/smi_larb5@16030000	disabled	mediatek,smi_larb	status,compatible,reg,mediatek,larb-id,mediatek,smi-id,clocks,clock-names
+/smi_larb5@16030000	disabled	mediatek,smi_larb5	status,compatible,reg,mediatek,larb-id,mediatek,smi-id,clocks,clock-names
+/smi_larb6@16031000	disabled	mediatek,smi_larb	status,compatible,reg,mediatek,larb-id,mediatek,smi-id,clocks,clock-names
+/smi_larb6@16031000	disabled	mediatek,smi_larb6	status,compatible,reg,mediatek,larb-id,mediatek,smi-id,clocks,clock-names
+/smi_larb7@17010000	disabled	mediatek,smi_larb	status,compatible,reg,mediatek,larb-id,interrupts,mediatek,smi-id,clocks,clock-names,phandle
+/smi_larb7@17010000	disabled	mediatek,smi_larb7	status,compatible,reg,mediatek,larb-id,interrupts,mediatek,smi-id,clocks,clock-names,phandle
+/smi_larb8@17011000	disabled	mediatek,smi_larb	status,compatible,reg,mediatek,larb-id,mediatek,smi-id,clocks,clock-names
+/smi_larb8@17011000	disabled	mediatek,smi_larb8	status,compatible,reg,mediatek,larb-id,mediatek,smi-id,clocks,clock-names
+/smi_larb9@1502e000	disabled	mediatek,smi_larb	status,compatible,reg,mediatek,larb-id,interrupts,mediatek,smi-id,clocks,clock-names,phandle
+/smi_larb9@1502e000	disabled	mediatek,smi_larb9	status,compatible,reg,mediatek,larb-id,interrupts,mediatek,smi-id,clocks,clock-names,phandle
+/snd_audio_dsp	disabled	mediatek,snd_audio_dsp	status,compatible,mtk_dsp_voip,mtk_dsp_primary,mtk_dsp_offload,mtk_dsp_deep,mtk_dsp_playback,mtk_dsp_music,mtk_dsp_capture1,mtk_dsp_a2dp,mtk_dsp_dataprovider,mtk_dsp_call_final,mtk_dsp_fast,mtk_dsp_ktv,mtk_dsp_capture_raw,mtk_dsp_fm,mtk_dsp_ver,swdsp_smartpa_process_enable,mtk_dsp_mem_afe,phandle
+/snd_scp_ultra	disabled	mediatek,snd_scp_ultra	status,compatible,scp_ultra_dl_memif_id,scp_ultra_ul_memif_id,phandle
+/sound	disabled	mediatek,mt6877-mt6359-sound	status,compatible,mediatek,audio-codec,mediatek,platform,mediatek,snd_audio_dsp,mtk_spk_i2s_out,mtk_spk_i2s_in,phandle
+/sound/mediatek,speaker-codec	disabled		sound-dai
+/spi0@1100a000	disabled	mediatek,mt6765-spi	compatible,mediatek,pad-select,reg,interrupts,clocks,clock-names,status,#address-cells,#size-cells,phandle
+/spi0@1100a000/tiny_lcm	disabled	hct,tiny_lcm	compatible,spi-max-frequency,reset-gpio,en-3v3-gpio,dc-gpio,te-gpio,reg,status,pinctrl-names,pinctrl-0,pinctrl-1,pinctrl-2,pinctrl-3,pinctrl-4,pinctrl-5,pinctrl-6,pinctrl-7,pinctrl-8,pinctrl-9,pinctrl-10,pinctrl-11,pinctrl-12,phandle
+/spi1@11010000	disabled	mediatek,mt6765-spi	status,compatible,mediatek,pad-select,reg,interrupts,clocks,clock-names,#address-cells,#size-cells,phandle
+/spi1@11010000/ilitek@0	disabled	tchip,ilitek	compatible,reg,touch,irq-gpio,touch,reset-gpio,touch,avdd-gpio,spi-max-frequency,status,pinctrl-names,pinctrl-0,pinctrl-1,pinctrl-2,pinctrl-3,pinctrl-4
+/spi2@11012000	disabled	mediatek,mt6765-spi	status,compatible,mediatek,pad-select,reg,interrupts,clocks,clock-names,phandle
+/spi3@11013000	disabled	mediatek,mt6765-spi	status,compatible,mediatek,pad-select,reg,interrupts,clocks,clock-names,phandle
+/spi4@11018000	disabled	mediatek,mt6765-spi	status,compatible,mediatek,pad-select,reg,interrupts,clocks,clock-names,phandle
+/spi5@11019000	disabled	mediatek,mt6765-spi	status,compatible,mediatek,pad-select,reg,interrupts,clocks,clock-names,#address-cells,#size-cells,cs-gpios,phandle
+/spi5@11019000/spi@5	disabled	focaltech,fingerprint-spidev	compatible,reg,spi-max-frequency,status,phandle
+/spi6@1101d000	disabled	mediatek,mt6765-spi	status,compatible,mediatek,pad-select,reg,interrupts,clocks,clock-names,phandle
+/spi7@1101e000	disabled	mediatek,mt6765-spi	status,compatible,mediatek,pad-select,reg,interrupts,clocks,clock-names,phandle
+/spmi@10027000	okay	mediatek,mt6877-pmif-m	compatible,reg,reg-names,interrupts,interrupt-names,irq_event_en,clocks,clock-names,swinf_ch_start,ap_swinf_no,#address-cells,#size-cells,grpid,phandle
+/spmi@10027000/mt6315@3	okay	mediatek,mt6315	compatible,reg,#address-cells,#size-cells,phandle
+/spmi@10027000/mt6315@3	okay	mtk,spmi-pmic	compatible,reg,#address-cells,#size-cells,phandle
+/spmi@10027000/mt6315@3/mt6315_3_regulator	okay	mediatek,mt6315_3-regulator	compatible,interrupt-parent,interrupts,interrupt-controller,#interrupt-cells,phandle
+/spmi@10027000/mt6315@3/mt6315_3_regulator/3_vbuck1	okay		regulator-name,regulator-min-microvolt,regulator-max-microvolt,regulator-enable-ramp-delay,phandle
+/spmi@10027000/mt6315@3/mt6315_3_regulator/3_vbuck3	okay		regulator-name,regulator-min-microvolt,regulator-max-microvolt,regulator-enable-ramp-delay,phandle
+/spmi@10027000/mt6315@3/mt6315_3_regulator/3_vbuck4	okay		regulator-name,regulator-min-microvolt,regulator-max-microvolt,regulator-enable-ramp-delay,phandle
+/spmi@10027000/mt6315@6	okay	mediatek,mt6315	compatible,reg,#address-cells,#size-cells,phandle
+/spmi@10027000/mt6315@6	okay	mtk,spmi-pmic	compatible,reg,#address-cells,#size-cells,phandle
+/spmi@10027000/mt6315@6/mt6315_6_regulator	okay	mediatek,mt6315_6-regulator	compatible,interrupt-parent,interrupts,interrupt-controller,#interrupt-cells,phandle
+/spmi@10027000/mt6315@6/mt6315_6_regulator/6_vbuck1	okay		regulator-name,regulator-min-microvolt,regulator-max-microvolt,regulator-enable-ramp-delay,phandle
+/spmi@10027000/mt6315@6/mt6315_6_regulator/6_vbuck3	okay		regulator-name,regulator-min-microvolt,regulator-max-microvolt,regulator-enable-ramp-delay,phandle
+/spmi@10027000/mt6315@6/mt6315_6_regulator/6_vbuck4	okay		regulator-name,regulator-min-microvolt,regulator-max-microvolt,regulator-enable-ramp-delay,phandle
+/sramrom@10214000	disabled	mediatek,sramrom	status,compatible,reg
+/srclken@1000f800	disabled	mediatek,srclken	status,compatible,reg
+/ssmr	okay	mediatek,trusted_mem	compatible,memory-region
+/sspm@10400000	okay	mediatek,sspm	compatible,reg,reg-names,interrupts,interrupt-names
+/ssusb_ip_sleep	disabled	mediatek,usb_ipsleep	status,compatible,interrupt-parent,interrupts,phandle
+/sub_infra_bcrm@10216000	disabled	mediatek,sub_infra_bcrm	status,compatible,reg
+/subpmic_pmu_eint	okay		phandle
+/sys_cirq@10204000	disabled	mediatek,sys_cirq	status,compatible,reg,interrupts
+/sys_cirq@10313000	disabled	mediatek,sys_cirq	status,compatible,reg
+/sys_cirq@10314000	disabled	mediatek,sys_cirq	status,compatible,reg
+/sys_timer@10017000	okay	mediatek,mt6765-timer	compatible,reg,reg-names,interrupts,clocks
+/sys_timer@10017000	okay	mediatek,sys_timer	compatible,reg,reg-names,interrupts,clocks
+/syscon@10000000	okay	mediatek,mt6877-topckgen	compatible,reg,#clock-cells,phandle
+/syscon@10000000	okay	syscon	compatible,reg,#clock-cells,phandle
+/syscon@10001000	okay	mediatek,mt6877-infracfg_ao	compatible,reg,#clock-cells,phandle
+/syscon@10001000	okay	syscon	compatible,reg,#clock-cells,phandle
+/syscon@10001000/reset-controller	okay	ti,syscon-reset	compatible,#reset-cells,ti,reset-bits,phandle
+/syscon@1000C000	okay	mediatek,mt6877-apmixedsys	compatible,reg,#clock-cells,phandle
+/syscon@1000C000	okay	syscon	compatible,reg,#clock-cells,phandle
+/syscon@10720000	okay	mediatek,mt6877-scp_adsp	compatible,reg,#clock-cells,phandle
+/syscon@10720000	okay	syscon	compatible,reg,#clock-cells,phandle
+/syscon@11210000	disabled	mediatek,mt6877-audiosys	status,compatible,reg,pwr-regmap,#clock-cells,phandle
+/syscon@11210000	disabled	syscon	status,compatible,reg,pwr-regmap,#clock-cells,phandle
+/syscon@11282000	okay	mediatek,mt6877-imp_iic_wrap_c	compatible,reg,#clock-cells,phandle
+/syscon@11282000	okay	syscon	compatible,reg,#clock-cells,phandle
+/syscon@11cb1000	okay	mediatek,mt6877-imp_iic_wrap_e	compatible,reg,#clock-cells,phandle
+/syscon@11cb1000	okay	syscon	compatible,reg,#clock-cells,phandle
+/syscon@11d04000	okay	mediatek,mt6877-imp_iic_wrap_s	compatible,reg,#clock-cells,phandle
+/syscon@11d04000	okay	syscon	compatible,reg,#clock-cells,phandle
+/syscon@11d23000	okay	mediatek,mt6877-imp_iic_wrap_ws	compatible,reg,#clock-cells,phandle
+/syscon@11d23000	okay	syscon	compatible,reg,#clock-cells,phandle
+/syscon@11e01000	okay	mediatek,mt6877-imp_iic_wrap_w	compatible,reg,#clock-cells,phandle
+/syscon@11e01000	okay	syscon	compatible,reg,#clock-cells,phandle
+/syscon@11f01000	okay	mediatek,mt6877-imp_iic_wrap_n	compatible,reg,#clock-cells,phandle
+/syscon@11f01000	okay	syscon	compatible,reg,#clock-cells,phandle
+/syscon@13fa0000	disabled	mediatek,mt6877-gpu_pll_ctrl	status,compatible,reg,pwr-regmap,#clock-cells,phandle
+/syscon@13fa0000	disabled	syscon	status,compatible,reg,pwr-regmap,#clock-cells,phandle
+/syscon@13fbf000	disabled	mediatek,mfgcfg	status,compatible,reg,pwr-regmap,#clock-cells,phandle
+/syscon@13fbf000	disabled	mediatek,mt6877-mfgcfg	status,compatible,reg,pwr-regmap,#clock-cells,phandle
+/syscon@13fbf000	disabled	syscon	status,compatible,reg,pwr-regmap,#clock-cells,phandle
+/syscon@14000000	disabled	mediatek,mt6877-dispsys	status,compatible,reg,pwr-regmap,#clock-cells,phandle
+/syscon@14000000	disabled	syscon	status,compatible,reg,pwr-regmap,#clock-cells,phandle
+/syscon@15020000	disabled	mediatek,mt6877-imgsys1	status,compatible,reg,pwr-regmap,#clock-cells,phandle
+/syscon@15020000	disabled	syscon	status,compatible,reg,pwr-regmap,#clock-cells,phandle
+/syscon@15820000	disabled	mediatek,mt6877-imgsys2	status,compatible,reg,pwr-regmap,#clock-cells,phandle
+/syscon@15820000	disabled	syscon	status,compatible,reg,pwr-regmap,#clock-cells,phandle
+/syscon@1602f000	disabled	mediatek,mt6877-vdecsys	status,compatible,reg,pwr-regmap,#clock-cells,phandle
+/syscon@1602f000	disabled	syscon	status,compatible,reg,pwr-regmap,#clock-cells,phandle
+/syscon@17000000	disabled	mediatek,mt6877-vencsys	status,compatible,reg,pwr-regmap,#clock-cells,phandle
+/syscon@17000000	disabled	syscon	status,compatible,reg,pwr-regmap,#clock-cells,phandle
+/syscon@19020000	disabled	mediatek,mt6877-apu_conn2	status,compatible,reg,pwr-regmap,#clock-cells,phandle
+/syscon@19020000	disabled	syscon	status,compatible,reg,pwr-regmap,#clock-cells,phandle
+/syscon@19024000	disabled	mediatek,mt6877-apu_conn1	status,compatible,reg,pwr-regmap,#clock-cells,phandle
+/syscon@19024000	disabled	syscon	status,compatible,reg,pwr-regmap,#clock-cells,phandle
+/syscon@19029000	disabled	mediatek,mt6877-apu_vcore	status,compatible,reg,pwr-regmap,#clock-cells,phandle
+/syscon@19029000	disabled	syscon	status,compatible,reg,pwr-regmap,#clock-cells,phandle
+/syscon@19030000	disabled	mediatek,mt6877-apu0	status,compatible,reg,pwr-regmap,#clock-cells,phandle
+/syscon@19030000	disabled	syscon	status,compatible,reg,pwr-regmap,#clock-cells,phandle
+/syscon@19031000	disabled	mediatek,mt6877-apu1	status,compatible,reg,pwr-regmap,#clock-cells,phandle
+/syscon@19031000	disabled	syscon	status,compatible,reg,pwr-regmap,#clock-cells,phandle
+/syscon@19034000	disabled	mediatek,mt6877-apu_mdla0	status,compatible,reg,pwr-regmap,#clock-cells,phandle
+/syscon@19034000	disabled	syscon	status,compatible,reg,pwr-regmap,#clock-cells,phandle
+/syscon@190f3000	disabled	mediatek,mt6877-apu_pll_ctrl	status,compatible,reg,#clock-cells,phandle
+/syscon@190f3000	disabled	syscon	status,compatible,reg,#clock-cells,phandle
+/syscon@190f4000	disabled	mediatek,mt6877-apu_acc	status,compatible,reg,phandle
+/syscon@190f4000	disabled	syscon	status,compatible,reg,phandle
+/syscon@1a000000	disabled	mediatek,mt6877-camsys_main	status,compatible,reg,pwr-regmap,#clock-cells,phandle
+/syscon@1a000000	disabled	syscon	status,compatible,reg,pwr-regmap,#clock-cells,phandle
+/syscon@1a04f000	disabled	mediatek,mt6877-camsys_rawa	status,compatible,reg,pwr-regmap,#clock-cells,phandle
+/syscon@1a04f000	disabled	syscon	status,compatible,reg,pwr-regmap,#clock-cells,phandle
+/syscon@1a06f000	disabled	mediatek,mt6877-camsys_rawb	status,compatible,reg,pwr-regmap,#clock-cells,phandle
+/syscon@1a06f000	disabled	syscon	status,compatible,reg,pwr-regmap,#clock-cells,phandle
+/syscon@1b000000	disabled	mediatek,mt6877-ipesys	status,compatible,reg,pwr-regmap,#clock-cells,phandle
+/syscon@1b000000	disabled	syscon	status,compatible,reg,pwr-regmap,#clock-cells,phandle
+/syscon@1f000000	disabled	mediatek,mt6877-mdpsys	status,compatible,reg,pwr-regmap,#clock-cells,phandle
+/syscon@1f000000	disabled	syscon	status,compatible,reg,pwr-regmap,#clock-cells,phandle
+/tee_sanity	disabled	mediatek,tee_sanity	status,compatible,interrupts
+/therm_ctrl@1100b000	okay	mediatek,therm_ctrl	compatible,reg,interrupts,clocks,clock-names
+/thermal-sensor1	okay	mediatek,mtboard-thermistor1	compatible,io-channels,io-channel-names,phandle
+/thermal-sensor2	okay	mediatek,mtboard-thermistor2	compatible,io-channels,io-channel-names,phandle
+/thermal-sensor3	okay	mediatek,mtboard-thermistor3	compatible,io-channels,io-channel-names,phandle
+/timer	okay	arm,armv8-timer	compatible,interrupt-parent,interrupts,clock-frequency,phandle
+/topckgen@10000000	okay	mediatek,topckgen	compatible,reg,phandle
+/topckgen_ao@1001b000	disabled	mediatek,topckgen_ao	status,compatible,reg
+/topmisc@10011000	disabled	mediatek,topmisc	status,compatible,reg
+/toprgu@10007000	okay	mediatek,mt6589-wdt	compatible,reg,interrupts,#reset-cells,phandle
+/toprgu@10007000	okay	mediatek,mt6877-wdt	compatible,reg,interrupts,#reset-cells,phandle
+/toprgu@10007000	okay	mediatek,toprgu	compatible,reg,interrupts,#reset-cells,phandle
+/toprgu@10007000	okay	simple-mfd	compatible,reg,interrupts,#reset-cells,phandle
+/toprgu@10007000	okay	syscon	compatible,reg,interrupts,#reset-cells,phandle
+/toprgu@10007000/reboot-mode	okay	syscon-reboot-mode	compatible,offset,mask,mode-charger,mode-recovery,mode-bootloader,mode-dm-verity-dev-corrupt,mode-kpoc,mode-ddr-reserve,mode-meta,mode-rpmbpk
+/touch	disabled	goodix,touch	status,compatible,phandle
+/touch_panel	disabled		status,phandle
+/trng@1020f000	disabled	mediatek,trng	status,compatible,reg
+/trusty	okay	android,trusty-smc-v1	compatible,ranges,#address-cells,#size-cells,tee-id,tee-name
+/trusty/gz-main	okay	mediatek,trusty-gz	compatible
+/trusty/mtee	disabled	mediatek,trusty-mtee-v1	status,compatible
+/trusty/trusty-gz-log	okay	android,trusty-gz-log-v1	compatible
+/trusty/trusty-irq	okay	android,trusty-irq-v1	compatible,ppi-interrupt-parent
+/trusty/trusty-virtio	okay	android,trusty-virtio-v1	compatible
+/type_c_port0	okay		mt-tcpc,name,mt-tcpc,role_def,mt-tcpc,rp_level,mt-tcpc,vconn_supply,mt-tcpc,notifier_supply_num,mt6360pd,intr_gpio,mt6360pd,intr_gpio_num,mt6360pd,pcb_gpio_polarity,interrupt-names,bootmode,pinctrl-names,pinctrl-0,pinctrl-1,pinctrl-2,pinctrl-3,phandle
+/type_c_port0/displayport	okay		1st_connection,2nd_connection,signal,dp_v13,typec,receptacle
+/type_c_port0/displayport/dfp_d	okay		pin_assignment,mode_c,pin_assignment,mode_d,pin_assignment,mode_e
+/type_c_port0/displayport/ufp_d	okay		
+/type_c_port0/dpm_caps	okay		local_dr_power,local_dr_data,local_usb_comm,local_no_suspend,local_vconn_supply,attemp_enter_dp_mode,attemp_discover_cable,attemp_discover_id,pr_check,dr_check
+/type_c_port0/pd-data	okay		pd,vid,pd,pid,pd,source-cap-ext,pd,mfrs,pd,charging_policy,pd,source-pdo-size,pd,source-pdo-data,pd,sink-pdo-size,pd,sink-pdo-data,pd,id-vdo-size,pd,id-vdo-data,bat,nr
+/type_c_port0/pd-data/bat-info0	okay		bat,vid,bat,pid,bat,mfrs,bat,design_cap
+/typec_mux_switch	disabled	mediatek,typec_switch	compatible,switch-names,status,phandle
+/udi@10005000	disabled	mediatek,udi	status,compatible,reg,udi_offset1,udi_value1,udi_offset2,udi_value2,ecc_debug,phandle
+/ufs_mphy@11fa0000	disabled	mediatek,ufs_mphy	#phy-cells,phandle,status,compatible,reg
+/ufshci@11270000	disabled	mediatek,mt8183-ufshci	phys,status,compatible,reg,interrupts,clocks,clock-names,freq-table-hz,vcc-supply,vcc-fixed-regulator,resets,reset-names,mediatek,refclk_ctrl,mediatek,ufs-qos,phandle
+/upower	disabled	mediatek,mt6833-upower	status,compatible,phandle
+/usb-phy0@11e40000	okay	mediatek,generic-tphy-v2	compatible,clocks,clock-names,#address-cells,#size-cells,ranges,status,phandle
+/usb-phy0@11e40000/usb2-phy0@11e40000	okay		reg,#phy-cells,mediatek,eye-vrt,mediatek,eye-term,mediatek,eye-rev6,mediatek,eye-disc,mediatek,host-eye-vrt,mediatek,host-eye-term,mediatek,host-eye-rev6,mediatek,host-eye-disc,mediatek,rx-sqth,mediatek,rev4,nvmem-cells,nvmem-cell-names,nvmem-cell-masks,status,phandle
+/usb-phy0@11e40000/usb3-phy0@11e40700	okay		reg,#phy-cells,nvmem-cells,nvmem-cell-names,nvmem-cell-masks,status,phandle
+/usb0@11201000	okay	mediatek,mtu3	compatible,reg,reg-names,interrupts,interrupt-names,phy-cells,phys,clocks,clock-names,#address-cells,#size-cells,ranges,dr_mode,maximum-speed,mediatek,force-vbus,mediatek,clk-mgr,mediatek,spm-mgr,mediatek,noise-still-tr,usb-role-switch,status,phandle
+/usb0@11201000/xhci0@11200000	disabled	mediatek,mtk-xhci	compatible,reg,reg-names,interrupts,clocks,clock-names,status,phandle
+/usb_boost_manager	disabled	mediatek,usb_boost	status,compatible,boost_period
+/utos	disabled	microtrust,utos	status,compatible,interrupts
+/utos_tester	disabled	microtrust,tester-v1	status,compatible
+/vcu@16000000	disabled	mediatek-vcu	status,compatible,mediatek,vcuid,mediatek,vcuname,reg,iommus,mediatek,mailbox-gce,mediatek,dec_gce_th_num,mediatek,enc_gce_th_num,mboxes,gce-event-names,gce-events,gce-gpr,phandle
+/vdec@16000000	disabled	mediatek,mt6877-vcodec-dec	status,compatible,reg,iommus,mediatek,larb,interrupts,mediatek,vcu,clocks,clock-names
+/vdec@16020000	disabled	mediatek,vdec	status,compatible,reg
+/vdec@1602d000	disabled	mediatek,vdec	status,compatible,reg
+/vdec@1602e000	disabled	mediatek,vdec	status,compatible,reg
+/vdec@1602f000	disabled	mediatek,vdec	status,compatible,reg
+/vdec@16030000	disabled	mediatek,vdec	status,compatible,reg
+/vdec_gcon@16010000	disabled	mediatek,vdec_gcon	status,compatible,reg
+/venc@17000000	disabled	mediatek,mt6877-vcodec-enc	status,compatible,reg,iommus,mediatek,larb,interrupts,mediatek,vcu,clocks,clock-names
+/venc@17020000	disabled	mediatek,venc	status,compatible,reg
+/venc_gcon@17000000	disabled	mediatek,venc_gcon	status,compatible,reg
+/vpu_core0@19030000	disabled	mediatek,vpu_core0	status,compatible,reg,interrupts,id,reset-vector,main-prog,kernel-lib,work-buf,iommus,phandle
+/vpu_core1@19031000	disabled	mediatek,vpu_core1	status,compatible,reg,interrupts,id,reset-vector,main-prog,kernel-lib,work-buf,iommus,phandle
+/wifi@18000000	disabled	mediatek,wifi	status,compatible,reg,interrupts,memory-region,phandle
+/wpe_a@15811000	disabled	mediatek,wpe_a	status,compatible,reg,interrupts,clocks,clock-names

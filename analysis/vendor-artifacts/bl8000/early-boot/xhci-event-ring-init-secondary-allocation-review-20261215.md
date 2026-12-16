@@ -1,0 +1,7 @@
+# Factory `xhci_event_ring_init()` secondary allocation and unwind
+
+Factory Image SHA-256: `d3e99b245c0bf891e009d77b1ff56816f5f0f5f2abb33f5432ab4df801059c35`. Function VA `0xffffff8008cbb214`. Saved Ghidra pseudocode SHA-256 `9eb46e3176d8202c01593e89cbcd7afb4c683f65c84c9d22e0191567ac218003`. Active `drivers/usb/host/xhci-mem.c` SHA-256 `7e626269c064635967389760adbbb50dd8146eb67026294c700c611e0dbe2eba`.
+
+The factory body first sets `ir_set` to interrupter zero and calls `xhci_event_ring_setup()` for the primary event ring. Only after success does it allocate three zeroed arrays in order: `sec_ir_set` and `sec_event_ring`, each `max_interrupters * 8` bytes, then `sec_erst`, `max_interrupters * 32` bytes. A failed allocation returns `-ENOMEM` without local frees. Active source uses the corresponding three `kcalloc()` calls and returns `-ENOMEM` at the same points.
+
+All such errors return to `xhci_init()` and then the common `xhci_mem_init()` failure tail, which calls `xhci_mem_cleanup()`. Its `xhci_event_ring_cleanup()` path cleans any configured secondary entries and frees the three nullable arrays. This matches the ownership split in the active source. Factory addresses and field identities are recorded in the saved pseudocode; this review does not claim allocator failure or cleanup execution at runtime, compiled object layout, or successful controller startup. Static only, no source patch.

@@ -1,0 +1,409 @@
+property	active_node_count	classification	selected_tree_literal_hit	sample_paths	sample_source_files
+phandle	257	generic-convention	n/a	/auxadc@11001000,/battery,/chosen,/clkitg	
+compatible	172	generic-convention	n/a	/,/auxadc@11001000,/battery,/clkitg	
+reg	114	generic-convention	n/a	/auxadc@11001000,/cpus/cpu@000,/cpus/cpu@001,/cpus/cpu@002	
+pinmux	89	driver-literal-screen	yes	/pinctrl/aud_clk_mosi_off/pins_cmd0_dat,/pinctrl/aud_clk_mosi_off/pins_cmd1_dat,/pinctrl/aud_clk_mosi_on/pins_cmd0_dat,/pinctrl/aud_clk_mosi_on/pins_cmd1_dat	sound/pci/hda/patch_cirrus.c,sound/soc/sh/sh7760-ac97.c,sound/soc/codecs/hdac_hdmi.c,include/media/davinci/vpbe_venc.h
+regulator-name	59	generic-convention	n/a	/i2c3@11cb0000/rt5133@18/regulators/BASE,/i2c3@11cb0000/rt5133@18/regulators/LDO1,/i2c3@11cb0000/rt5133@18/regulators/LDO2,/i2c3@11cb0000/rt5133@18/regulators/LDO3	
+regulator-max-microvolt	58	generic-convention	n/a	/i2c3@11cb0000/rt5133@18/regulators/LDO1,/i2c3@11cb0000/rt5133@18/regulators/LDO2,/i2c3@11cb0000/rt5133@18/regulators/LDO3,/i2c3@11cb0000/rt5133@18/regulators/LDO4	
+regulator-min-microvolt	58	generic-convention	n/a	/i2c3@11cb0000/rt5133@18/regulators/LDO1,/i2c3@11cb0000/rt5133@18/regulators/LDO2,/i2c3@11cb0000/rt5133@18/regulators/LDO3,/i2c3@11cb0000/rt5133@18/regulators/LDO4	
+regulator-enable-ramp-delay	47	generic-convention	n/a	/pwrap@10026000/mt6359-pmic/mt6359regulator/buck_vcore,/pwrap@10026000/mt6359-pmic/mt6359regulator/buck_vgpu11,/pwrap@10026000/mt6359-pmic/mt6359regulator/buck_vmodem,/pwrap@10026000/mt6359-pmic/mt6359regulator/buck_vpa	
+no-map	36	generic-convention	n/a	/reserved-memory/consys-reserve-memory,/reserved-memory/gps-reserve-memory,/reserved-memory/mblock-1-dramc-rk0,/reserved-memory/mblock-10-tee-secmem	
+slew-rate	33	generic-convention	n/a	/pinctrl/finger_eint_en0/pins_cmd_dat,/pinctrl/finger_eint_en1/pins_cmd_dat,/pinctrl/finger_eint_en2/pins_cmd_dat,/pinctrl/finger_int_as_int@0/pins_cmd_dat	
+opp-hz	32	generic-convention	n/a	/opp_table0/opp0,/opp_table0/opp1,/opp_table0/opp10,/opp_table0/opp11	
+opp-microvolt	32	generic-convention	n/a	/opp_table0/opp0,/opp_table0/opp1,/opp_table0/opp10,/opp_table0/opp11	
+interrupts	30	generic-convention	n/a	/auxadc@11001000,/devapc@10207000,/device_mpu_low@1021a000,/dma-controller@10220e00	
+input-schmitt-enable	28	generic-convention	n/a	/pinctrl/aud_clk_mosi_on/pins_cmd0_dat,/pinctrl/aud_clk_mosi_on/pins_cmd1_dat,/pinctrl/aud_dat_miso0_on/pins_cmd_dat,/pinctrl/aud_dat_miso1_on/pins_cmd_dat	
+bias-disable	25	generic-convention	n/a	/pinctrl/aud_clk_mosi_on/pins_cmd0_dat,/pinctrl/aud_clk_mosi_on/pins_cmd1_dat,/pinctrl/aud_dat_miso0_on/pins_cmd_dat,/pinctrl/aud_dat_miso1_off/pins_cmd_dat	
+output-low	23	generic-convention	n/a	/pinctrl/finger_reset_en@0/pins_cmd_dat,/pinctrl/finger_spi0_clk_as_gpio@0/pins_cmd_dat,/pinctrl/finger_spi0_clk_as_spi0_clk@0/pins_cmd_dat,/pinctrl/finger_spi0_cs_as_gpio@0/pins_cmd_dat	
+bias-pull-down	22	generic-convention	n/a	/pinctrl/aud_clk_mosi_off/pins_cmd0_dat,/pinctrl/aud_clk_mosi_off/pins_cmd1_dat,/pinctrl/aud_dat_miso0_off/pins_cmd_dat,/pinctrl/aud_dat_miso2_off/pins_cmd_dat	
+input-enable	21	generic-convention	n/a	/pinctrl/aud_clk_mosi_off/pins_cmd0_dat,/pinctrl/aud_clk_mosi_off/pins_cmd1_dat,/pinctrl/aud_dat_miso0_off/pins_cmd_dat,/pinctrl/aud_dat_miso1_off/pins_cmd_dat	
+drive-strength	19	generic-convention	n/a	/pinctrl/gpiodefault/pins_cmd_dat,/pinctrl/mmc0@0/pins_clk,/pinctrl/mmc0@0/pins_cmd_dat,/pinctrl/mmc0@0/pins_ds	
+#clock-cells	15	generic-convention	n/a	/clocks/clk13m,/clocks/clk26m,/clocks/clk32k,/clocks/ulposc	
+clock-frequency	15	generic-convention	n/a	/clocks/clk13m,/clocks/clk26m,/clocks/clk32k,/clocks/ulposc	
+clocks	14	generic-convention	n/a	/auxadc@11001000,/devapc@10207000,/dma-controller@10220e00,/i2c3@11cb0000	
+fh-id	14	driver-literal-screen	yes	/fhctl-new@1000ce00/map0/adsppll,/fhctl-new@1000ce00/map0/armpll_bl0,/fhctl-new@1000ce00/map0/armpll_ll,/fhctl-new@1000ce00/map0/ccipll	drivers/misc/mediatek/freqhopping/fhctl_new/clk-fhctl-debug.c,drivers/misc/mediatek/freqhopping/fhctl_new/clk-fhctl.c
+pll-id	14	driver-literal-screen	yes	/fhctl-new@1000ce00/map0/adsppll,/fhctl-new@1000ce00/map0/armpll_bl0,/fhctl-new@1000ce00/map0/armpll_ll,/fhctl-new@1000ce00/map0/ccipll	drivers/clk/clk-nomadik.c,drivers/misc/mediatek/freqhopping/fhctl_new/clk-fhctl-debug.c,drivers/misc/mediatek/freqhopping/fhctl_new/clk-fhctl.c
+status	14	generic-convention	n/a	/clkitg,/i2c3@11cb0000/rt5133@18,/i2c5@11d00000/subpmic@34,/i2c5@11d00000/subpmic_ldo@64	
+clock-names	13	generic-convention	n/a	/auxadc@11001000,/devapc@10207000,/dma-controller@10220e00,/i2c3@11cb0000	
+#address-cells	12	generic-convention	n/a	/,/cpus,/efuse@11c10000,/interrupt-controller	
+#size-cells	12	generic-convention	n/a	/,/cpus,/efuse@11c10000,/interrupt-controller	
+channel	12	driver-literal-screen	yes	/pwrap@10026000/mt6359-pmic/mt635x-auxadc/accdet,/pwrap@10026000/mt6359-pmic/mt635x-auxadc/bat_temp,/pwrap@10026000/mt6359-pmic/mt635x-auxadc/batadc,/pwrap@10026000/mt6359-pmic/mt635x-auxadc/chip_temp	sound/xen/xen_snd_front_evtchnl.h,sound/xen/xen_snd_front.h,sound/xen/xen_snd_front_alsa.c,sound/xen/xen_snd_front.c
+alignment	10	generic-convention	n/a	/reserved-memory/consys-reserve-memory,/reserved-memory/gps-reserve-memory,/reserved-memory/reserve-memory-adsp_share,/reserved-memory/reserve-memory-dram_r0_dummy_read	
+alloc-ranges	10	generic-convention	n/a	/reserved-memory/consys-reserve-memory,/reserved-memory/gps-reserve-memory,/reserved-memory/reserve-memory-adsp_share,/reserved-memory/reserve-memory-dram_r0_dummy_read	
+id	10	short-token-review	n/a	/i2c3@11cb0000,/i2c5@11d00000,/mtk_lpm/constraint-list/rc_bus26m,/mtk_lpm/constraint-list/rc_dram	
+interrupt-names	10	generic-convention	n/a	/mcupm@c540000,/pwrap@10026000/mt6359-pmic,/pwrap@10026000/mt6359-pmic/mt-pmic,/pwrap@10026000/mt6359-pmic/mt6359_rtc	
+size	10	generic-convention	n/a	/reserved-memory/consys-reserve-memory,/reserved-memory/gps-reserve-memory,/reserved-memory/reserve-memory-adsp_share,/reserved-memory/reserve-memory-dram_r0_dummy_read	
+bias-pull-up	9	generic-convention	n/a	/pinctrl/finger_eint_en1/pins_cmd_dat,/pinctrl/finger_int_as_int@0/pins_cmd_dat,/pinctrl/gpiodefault/pins_cmd_dat,/pinctrl/mmc0@1/pins_rst	
+device_type	9	generic-convention	n/a	/cpus/cpu@000,/cpus/cpu@001,/cpus/cpu@002,/cpus/cpu@003	
+capacity-dmips-mhz	8	driver-literal-screen	yes	/cpus/cpu@000,/cpus/cpu@001,/cpus/cpu@002,/cpus/cpu@003	drivers/base/arch_topology.c
+cpu	8	generic-convention	n/a	/cpus/cpu-map/cluster0/core0,/cpus/cpu-map/cluster0/core1,/cpus/cpu-map/cluster0/core2,/cpus/cpu-map/cluster0/core3	
+cpu-idle-states	8	generic-convention	n/a	/cpus/cpu@000,/cpus/cpu@001,/cpus/cpu@002,/cpus/cpu@003	
+dynamic-power-coefficient	8	driver-literal-screen	yes	/cpus/cpu@000,/cpus/cpu@001,/cpus/cpu@002,/cpus/cpu@003	drivers/opp/of.c,drivers/cpufreq/mediatek-cpufreq.c,drivers/thermal/cpu_cooling.c
+enable-method	8	generic-convention	n/a	/cpus/cpu@000,/cpus/cpu@001,/cpus/cpu@002,/cpus/cpu@003	
+oc_ptsel	8	driver-literal-screen	yes	/i2c3@11cb0000/rt5133@18/regulators/LDO1,/i2c3@11cb0000/rt5133@18/regulators/LDO2,/i2c3@11cb0000/rt5133@18/regulators/LDO3,/i2c3@11cb0000/rt5133@18/regulators/LDO4	drivers/regulator/rt5133-regulator.c
+operating-points-v2	8	generic-convention	n/a	/cpus/cpu@000,/cpus/cpu@001,/cpus/cpu@002,/cpus/cpu@003	
+pgb_ptsel	8	driver-literal-screen	yes	/i2c3@11cb0000/rt5133@18/regulators/LDO1,/i2c3@11cb0000/rt5133@18/regulators/LDO2,/i2c3@11cb0000/rt5133@18/regulators/LDO3,/i2c3@11cb0000/rt5133@18/regulators/LDO4	drivers/regulator/rt5133-regulator.c
+reg-names	8	generic-convention	n/a	/dcm@10001000,/mcupm@c540000,/pwrap@10026000,/scp@10500000	
+regulator-active-discharge	8	generic-convention	n/a	/i2c3@11cb0000/rt5133@18/regulators/LDO1,/i2c3@11cb0000/rt5133@18/regulators/LDO2,/i2c3@11cb0000/rt5133@18/regulators/LDO3,/i2c3@11cb0000/rt5133@18/regulators/LDO4	
+soft_start_time_sel	8	driver-literal-screen	yes	/i2c3@11cb0000/rt5133@18/regulators/LDO1,/i2c3@11cb0000/rt5133@18/regulators/LDO2,/i2c3@11cb0000/rt5133@18/regulators/LDO3,/i2c3@11cb0000/rt5133@18/regulators/LDO4	drivers/regulator/rt5133-regulator.c
+value	8	driver-literal-screen	yes	/mtk_lpm/constraint-list/rc_bus26m,/mtk_lpm/constraint-list/rc_dram,/mtk_lpm/constraint-list/rc_syspll,/mtk_lpm/resource-ctrl-list/bus26m	mm/mprotect.c,sound/xen/xen_snd_front_alsa.c,crypto/chacha20poly1305.c,mm/mempool.c
+interrupt-parent	7	generic-convention	n/a	/,/interrupt-controller,/pinctrl,/pwrap@10026000/mt6359-pmic	
+perms	7	driver-literal-screen	yes	/fhctl-new@1000ce00/map0/armpll_bl0,/fhctl-new@1000ce00/map0/armpll_ll,/fhctl-new@1000ce00/map0/ccipll,/fhctl-new@1000ce00/map1/mfgpll1	security/apparmor/ipc.c,security/apparmor/mount.c,security/apparmor/include/net.h,security/apparmor/include/label.h
+arm,psci-suspend-param	6	driver-literal-screen	yes	/cpus/idle-states/clusteroff_b,/cpus/idle-states/clusteroff_l,/cpus/idle-states/cpuoff_b,/cpus/idle-states/cpuoff_l	drivers/firmware/psci.c
+entry-latency-us	6	driver-literal-screen	yes	/cpus/idle-states/clusteroff_b,/cpus/idle-states/clusteroff_l,/cpus/idle-states/cpuoff_b,/cpus/idle-states/cpuoff_l	drivers/base/power/domain.c,drivers/cpuidle/dt_idle_states.c
+exit-latency-us	6	driver-literal-screen	yes	/cpus/idle-states/clusteroff_b,/cpus/idle-states/clusteroff_l,/cpus/idle-states/cpuoff_b,/cpus/idle-states/cpuoff_l	drivers/base/power/domain.c,drivers/cpuidle/dt_idle_states.c
+local-timer-stop	6	driver-literal-screen	yes	/cpus/idle-states/clusteroff_b,/cpus/idle-states/clusteroff_l,/cpus/idle-states/cpuoff_b,/cpus/idle-states/cpuoff_l	drivers/cpuidle/dt_idle_states.c
+min-residency-us	6	driver-literal-screen	yes	/cpus/idle-states/clusteroff_b,/cpus/idle-states/clusteroff_l,/cpus/idle-states/cpuoff_b,/cpus/idle-states/cpuoff_l	drivers/base/power/domain.c,drivers/cpuidle/dt_idle_states.c
+output-high	6	generic-convention	n/a	/pinctrl/finger_reset_en@1/pins_cmd_dat,/pinctrl/sel_up/pins_cmd_dat,/pinctrl/tiny_bl_3v3_high@0/pins_cmd_dat,/pinctrl/tiny_bl_pwm@0/pins_cmd_dat	
+#interrupt-cells	5	generic-convention	n/a	/interrupt-controller,/pinctrl,/pwrap@10026000/mt6359-pmic,/spmi@10027000/mt6315@3/mt6315_3_regulator	
+interrupt-controller	5	generic-convention	n/a	/interrupt-controller,/pinctrl,/pwrap@10026000/mt6359-pmic,/spmi@10027000/mt6315@3/mt6315_3_regulator	
+ranges	5	generic-convention	n/a	/mtk_lpm,/reserved-memory,/trusty,/usb-phy0@11e40000	
+avg-num	4	driver-literal-screen	yes	/pwrap@10026000/mt6359-pmic/mt635x-auxadc/batadc,/pwrap@10026000/mt6359-pmic/mt635x-auxadc/dcxo_temp,/pwrap@10026000/mt6359-pmic/mt635x-auxadc/hpofs_cal,/pwrap@10026000/mt6359-pmic/mt635x-auxadc/tsx_temp	drivers/iio/adc/mt635x-auxadc_v1.c
+io-channel-names	4	generic-convention	n/a	/pwrap@10026000/mt6359-pmic/mtk_ts_pmic,/thermal-sensor1,/thermal-sensor2,/thermal-sensor3	
+io-channels	4	generic-convention	n/a	/pwrap@10026000/mt6359-pmic/mtk_ts_pmic,/thermal-sensor1,/thermal-sensor2,/thermal-sensor3	
+mapping	4	driver-literal-screen	yes	/pinctrl/wlan7102c_wf0/pins_cmd_dat,/pinctrl/wlan7102c_wf1/pins_cmd_dat,/pinctrl/wlan7204h_wf0/pins_cmd_dat,/pinctrl/wlan7204h_wf1/pins_cmd_dat	mm/mprotect.c,block/blk-mq-pci.c,mm/cleancache.c,mm/page-writeback.c
+resistance-ratio	4	driver-literal-screen	yes	/pwrap@10026000/mt6359-pmic/mt635x-auxadc/bat_temp,/pwrap@10026000/mt6359-pmic/mt635x-auxadc/batadc,/pwrap@10026000/mt6359-pmic/mt635x-auxadc/dcxo_volt,/pwrap@10026000/mt6359-pmic/mt635x-auxadc/vbif	drivers/iio/adc/mt635x-auxadc_v1.c,drivers/misc/mediatek/pmic/common/upmu_lbat_service_v2.c
+#phy-cells	3	generic-convention	n/a	/ufs_mphy@11fa0000,/usb-phy0@11e40000/usb2-phy0@11e40000,/usb-phy0@11e40000/usb3-phy0@11e40700	
+bootmode	3	driver-literal-screen	yes	/mt6359_gauge,/pwrap@10026000/mt6359-pmic/mt6359_rtc,/type_c_port0	sound/pci/asihpi/hpi6205.c,arch/arm/mach-omap2/control.c,arch/arm/mach-omap2/control.h,drivers/phy/motorola/phy-mapphone-mdm6600.c
+enable-active-high	3	driver-literal-screen	yes	/odm/rt5133-gpio1,/odm/rt5133-gpio2,/odm/rt5133-gpio3	drivers/gpio/gpiolib-of.c,drivers/regulator/fixed.c,drivers/regulator/gpio-regulator.c
+gpio	3	generic-convention	n/a	/odm/rt5133-gpio1,/odm/rt5133-gpio2,/odm/rt5133-gpio3	
+method	3	driver-literal-screen	yes	/fhctl-new@1000ce00/map0,/fhctl-new@1000ce00/map1,/psci	sound/aoa/core/gpio-feature.c,sound/aoa/core/gpio-pmf.c,sound/aoa/aoa.h,sound/aoa/aoa-gpio.h
+nvmem-cell-names	3	generic-convention	n/a	/eem_fsm@11278000,/usb-phy0@11e40000/usb2-phy0@11e40000,/usb-phy0@11e40000/usb3-phy0@11e40700	
+nvmem-cells	3	generic-convention	n/a	/eem_fsm@11278000,/usb-phy0@11e40000/usb2-phy0@11e40000,/usb-phy0@11e40000/usb3-phy0@11e40700	
+vin-supply	3	driver-literal-screen	yes	/odm/rt5133-gpio1,/odm/rt5133-gpio2,/odm/rt5133-gpio3	drivers/regulator/fixed.c
+#gpio-cells	2	generic-convention	n/a	/i2c3@11cb0000/rt5133@18,/pinctrl	
+#io-channel-cells	2	generic-convention	n/a	/auxadc@11001000,/pwrap@10026000/mt6359-pmic/mt635x-auxadc	
+#reset-cells	2	generic-convention	n/a	/syscon@10001000/reset-controller,/toprgu@10007000	
+aed	2	short-token-review	n/a	/i2c3@11cb0000,/i2c5@11d00000	
+base	2	short-token-review	n/a	/pwrap@10026000/mt6359-pmic/mt6359_misc,/pwrap@10026000/mt6359-pmic/mt6359_rtc	
+ch_cnt	2	driver-literal-screen	yes	/dramc@10230000,/emicen@10219000	include/memory/mediatek/emi.h,include/memory/mediatek/dramc.h,arch/x86/xen/pmu.c,drivers/scsi/lpfc/lpfc_els.c
+clock-div	2	driver-literal-screen	yes	/i2c3@11cb0000,/i2c5@11d00000	drivers/net/can/mscan/mpc5xxx_can.c,drivers/clk/clk-fixed-factor.c,drivers/clk/ti/fixed-factor.c,drivers/i2c/busses/i2c-mtk.c
+ctrl_intf	2	driver-literal-screen	yes	/emiisu,/emimpu@10226000	sound/usb/power.c,sound/usb/mixer_quirks.c,sound/usb/helper.h,sound/usb/mixer_scarlett.c
+domain	2	driver-literal-screen	yes	/fhctl-new@1000ce00/map0,/fhctl-new@1000ce00/map1	crypto/salsa20_generic.c,sound/xen/xen_snd_front.c,mm/page-writeback.c,block/bfq-wf2q.c
+eh_cfg	2	driver-literal-screen	yes	/i2c3@11cb0000,/i2c5@11d00000	arch/powerpc/platforms/powernv/eeh-powernv.c,drivers/i2c/busses/i2c-mtk.h,drivers/i2c/busses/i2c-mtk.c
+gpio-controller	2	driver-literal-screen	yes	/i2c3@11cb0000/rt5133@18,/pinctrl	arch/powerpc/platforms/52xx/mpc52xx_gpt.c,drivers/input/touchscreen/ad7879.c,drivers/gpio/gpiolib.c,drivers/gpio/gpiolib-of.c
+gpio_start	2	driver-literal-screen	yes	/i2c3@11cb0000,/i2c5@11d00000	arch/arm/mach-s3c24xx/setup-camif.c,include/linux/input/adp5589.h,include/linux/mfd/adp5520.h,include/linux/platform_data/adp5588.h
+mediatek,emi-reg	2	driver-literal-screen	yes	/emicen@10219000,/emimpu@10226000	drivers/memory/mediatek/emicen_old.c,drivers/memory/mediatek/emimpu_old.c
+mem_len	2	driver-literal-screen	yes	/i2c3@11cb0000,/i2c5@11d00000	include/xen/interface/io/fbif.h,kernel/locking/lockdep.c,include/net/sctp/ulpevent.h,include/net/sctp/sctp.h
+nvmem	2	driver-literal-screen	yes	/auxadc@11001000,/eem_fsm@11278000	sound/pci/asihpi/hpi_internal.h,arch/arm/mach-davinci/common.c,arch/arm/mach-davinci/board-mityomapl138.c,include/linux/nvmem-provider.h
+nvmem-cell-masks	2	driver-literal-screen	yes	/usb-phy0@11e40000/usb2-phy0@11e40000,/usb-phy0@11e40000/usb3-phy0@11e40700	drivers/phy/mediatek/phy-mtk-tphy.c
+nvmem-names	2	driver-literal-screen	yes	/auxadc@11001000,/eem_fsm@11278000	drivers/nvmem/core.c
+opp-shared	2	generic-convention	n/a	/opp_table0,/opp_table1	
+phys	2	generic-convention	n/a	/ufshci@11270000,/usb0@11201000	
+proc1-supply	2	driver-literal-screen	no	/eem_fsm@11278000,/mt_cpufreq	
+proc2-supply	2	driver-literal-screen	no	/eem_fsm@11278000,/mt_cpufreq	
+pu_cfg	2	driver-literal-screen	yes	/i2c3@11cb0000,/i2c5@11d00000	arch/nds32/kernel/setup.c,arch/powerpc/include/asm/spu.h,arch/powerpc/include/asm/spu_csa.h,arch/powerpc/platforms/cell/spufs/hw_ops.c
+rk_cnt	2	driver-literal-screen	yes	/dramc@10230000,/emicen@10219000	include/memory/mediatek/emi.h,include/memory/mediatek/dramc.h,include/linux/mlx5/mlx5_ifc.h,drivers/scsi/bnx2i/bnx2i_hwi.c
+rk_size	2	driver-literal-screen	yes	/dramc@10230000,/emicen@10219000	sound/pci/ymfpci/ymfpci_main.c,sound/pci/ymfpci/ymfpci.h,fs/xfs/xfs_inode_item.c,include/memory/mediatek/emi.h
+rsel_cfg	2	driver-literal-screen	yes	/i2c3@11cb0000,/i2c5@11d00000	drivers/i2c/busses/i2c-mtk.h,drivers/i2c/busses/i2c-mtk.c
+scl-gpio-id	2	driver-literal-screen	yes	/i2c3@11cb0000,/i2c5@11d00000	drivers/i2c/busses/i2c-mtk.c
+sda-gpio-id	2	driver-literal-screen	yes	/i2c3@11cb0000,/i2c5@11d00000	drivers/i2c/busses/i2c-mtk.c
+#dma-cells	1	generic-convention	n/a	/dma-controller@10220e00	
+#interconnect-cells	1	driver-literal-screen	no	/auxadc@11001000	
+#redistributor-regions	1	driver-literal-screen	yes	/interrupt-controller	drivers/irqchip/irq-gic-v3.c
+1st_connection	1	driver-literal-screen	yes	/type_c_port0/displayport	drivers/misc/mediatek/typec/tcpc/pd_dpm_alt_mode_dp.c
+2d_fr-size	1	driver-literal-screen	yes	/memory-ssmr-features	drivers/misc/mediatek/trusted_mem/ssmr/memory_ssmr.c,drivers/misc/mediatek/trusted_mem/ssmr/memory_ssmr_module.c
+2nd_connection	1	driver-literal-screen	yes	/type_c_port0/displayport	drivers/misc/mediatek/typec/tcpc/pd_dpm_alt_mode_dp.c
+ACTIVE_TABLE	1	driver-literal-screen	yes	/battery	include/uapi/linux/dm-ioctl.h,drivers/md/dm-ioctl.c,drivers/net/ethernet/chelsio/cxgb4/t4_regs.h,drivers/net/ethernet/chelsio/cxgb4/cudbg_lib.c
+B-table	1	driver-literal-screen	yes	/dvfsp@0011bc00	arch/s390/kernel/perf_cpum_sf.c,drivers/misc/mediatek/base/power/cpufreq_v1/src/mach/mt6893/mtk_cpufreq_platform.c,drivers/misc/mediatek/base/power/cpufreq_v1/src/mach/mt6885/mtk_cpufreq_platform.c,drivers/misc/mediatek/base/power/cpufreq_v1/src/mach/mt6853/mtk_cpufreq_platform.c
+CAR_TUNE_VALUE	1	driver-literal-screen	yes	/battery	drivers/power/supply/mediatek/battery/mtk_battery_core.c,drivers/power/supply/mediatek/battery/mtk_battery.c,drivers/power/supply/mediatek/battery/mtk_battery_internal.h,drivers/power/supply/mediatek/battery_meter.c
+CCI-table	1	driver-literal-screen	yes	/dvfsp@0011bc00	drivers/misc/mediatek/base/power/cpufreq_v1/src/mach/mt6893/mtk_cpufreq_platform.c,drivers/misc/mediatek/base/power/cpufreq_v1/src/mach/mt6885/mtk_cpufreq_platform.c,drivers/misc/mediatek/base/power/cpufreq_v1/src/mach/mt6853/mtk_cpufreq_platform.c,drivers/misc/mediatek/base/power/cpufreq_v1/src/mach/mt6877/mtk_cpufreq_platform.c
+COM_FG_METER_RESISTANCE	1	driver-literal-screen	yes	/battery	drivers/power/supply/mediatek/battery/mtk_battery_core.c,drivers/power/supply/mediatek/battery/mtk_battery.c
+COM_R_FG_VALUE	1	driver-literal-screen	yes	/battery	drivers/power/supply/mediatek/battery/mtk_battery_core.c,drivers/power/supply/mediatek/battery/mtk_battery.c
+DIFFERENCE_FULLOCV_ITH	1	driver-literal-screen	yes	/battery	drivers/power/supply/mediatek/battery/mtk_battery_core.c,drivers/power/supply/mediatek/battery/mtk_battery.c,drivers/misc/mediatek/include/mt-plat/mt6885/include/mach/mtk_battery_property.h,drivers/misc/mediatek/include/mt-plat/mt6853/include/mach/mtk_battery_property.h
+EMBEDDED_SEL	1	driver-literal-screen	yes	/battery	drivers/power/supply/mediatek/battery/mtk_battery_core.c,drivers/power/supply/mediatek/battery/mtk_battery.c,drivers/misc/mediatek/include/mt-plat/mt6885/include/mach/mtk_battery_property.h,drivers/misc/mediatek/include/mt-plat/mt6853/include/mach/mtk_battery_property.h
+FG_METER_RESISTANCE	1	driver-literal-screen	yes	/battery	drivers/power/supply/mediatek/battery/mtk_battery_core.c,drivers/power/supply/mediatek/battery/mtk_battery.c,drivers/power/supply/mediatek/battery_meter.c,drivers/power/supply/mediatek/battery_meter_fg_20.c
+KEEP_100_PERCENT	1	driver-literal-screen	yes	/battery	drivers/power/supply/mediatek/battery/mtk_battery_core.c,drivers/power/supply/mediatek/battery/mtk_battery.c,drivers/misc/mediatek/include/mt-plat/mt6885/include/mach/mtk_battery_property.h,drivers/misc/mediatek/include/mt-plat/mt6853/include/mach/mtk_battery_property.h
+L-table	1	driver-literal-screen	yes	/dvfsp@0011bc00	drivers/misc/mediatek/base/power/cpufreq_v1/src/mach/mt6893/mtk_cpufreq_platform.c,drivers/misc/mediatek/base/power/cpufreq_v1/src/mach/mt6885/mtk_cpufreq_platform.c,drivers/misc/mediatek/base/power/cpufreq_v1/src/mach/mt6853/mtk_cpufreq_platform.c,drivers/misc/mediatek/base/power/cpufreq_v1/src/mach/mt6877/mtk_cpufreq_platform.c
+MULTI_TEMP_GAUGE0	1	driver-literal-screen	yes	/battery	drivers/power/supply/mediatek/battery/mtk_battery_core.c,drivers/power/supply/mediatek/battery/mtk_battery.c,drivers/misc/mediatek/include/mt-plat/mt6885/include/mach/mtk_battery_property.h,drivers/misc/mediatek/include/mt-plat/mt6885/include/mach/mtk_battery_table.h
+PMIC_MIN_VOL	1	driver-literal-screen	yes	/battery	drivers/power/supply/mediatek/battery/mtk_battery_core.c,drivers/power/supply/mediatek/battery/mtk_battery.c,drivers/misc/mediatek/include/mt-plat/mt6885/include/mach/mtk_battery_property.h,drivers/misc/mediatek/include/mt-plat/mt6853/include/mach/mtk_battery_property.h
+PMIC_SHUTDOWN_CURRENT	1	driver-literal-screen	yes	/battery	drivers/power/supply/mediatek/battery/mtk_battery_core.c,drivers/power/supply/mediatek/battery/mtk_battery.c,drivers/misc/mediatek/include/mt-plat/mt6885/include/mach/mtk_battery_property.h,drivers/misc/mediatek/include/mt-plat/mt6853/include/mach/mtk_battery_property.h
+POWERON_SYSTEM_IBOOT	1	driver-literal-screen	yes	/battery	drivers/power/supply/mediatek/battery/mtk_battery_core.c,drivers/power/supply/mediatek/battery/mtk_battery.c,drivers/misc/mediatek/include/mt-plat/mt6885/include/mach/mtk_battery_property.h,drivers/misc/mediatek/include/mt-plat/mt6885/include/mach/mtk_battery_table.h
+Q_MAX_SYS_VOLTAGE_BAT0	1	driver-literal-screen	no	/battery	
+Q_MAX_SYS_VOLTAGE_BAT1	1	driver-literal-screen	no	/battery	
+Q_MAX_SYS_VOLTAGE_BAT2	1	driver-literal-screen	no	/battery	
+Q_MAX_SYS_VOLTAGE_BAT3	1	driver-literal-screen	no	/battery	
+R_FG_VALUE	1	driver-literal-screen	yes	/battery	drivers/power/supply/mediatek/battery/mtk_battery_core.c,drivers/power/supply/mediatek/battery/mtk_battery.c,drivers/power/supply/mediatek/battery_meter.c,drivers/power/supply/mediatek/battery_meter_fg_20.c
+SHUTDOWN_1_TIME	1	driver-literal-screen	yes	/battery	drivers/power/supply/mediatek/battery/mtk_battery_core.c,drivers/power/supply/mediatek/battery/mtk_battery.c,drivers/misc/mediatek/include/mt-plat/mt6885/include/mach/mtk_battery_property.h,drivers/misc/mediatek/include/mt-plat/mt6853/include/mach/mtk_battery_property.h
+SHUTDOWN_GAUGE0_VOLTAGE	1	driver-literal-screen	yes	/battery	drivers/power/supply/mediatek/battery/mtk_battery_core.c,drivers/power/supply/mediatek/battery/mtk_battery.c,drivers/misc/mediatek/include/mt-plat/mt6885/include/mach/mtk_battery_property.h,drivers/misc/mediatek/include/mt-plat/mt6853/include/mach/mtk_battery_property.h
+TEMPERATURE_T0	1	driver-literal-screen	yes	/battery	drivers/power/supply/mediatek/battery/mtk_battery_core.c,drivers/power/supply/mediatek/battery_meter.c,drivers/power/supply/mediatek/battery_meter_fg_20.c,drivers/misc/mediatek/include/mt-plat/mt6885/include/mach/mtk_battery_table.h
+TEMPERATURE_T1	1	driver-literal-screen	yes	/battery	drivers/power/supply/mediatek/battery/mtk_battery_core.c,drivers/power/supply/mediatek/battery_meter.c,drivers/power/supply/mediatek/battery_meter_fg_20.c,drivers/misc/mediatek/include/mt-plat/mt6885/include/mach/mtk_battery_table.h
+TEMPERATURE_T2	1	driver-literal-screen	yes	/battery	drivers/power/supply/mediatek/battery/mtk_battery_core.c,drivers/power/supply/mediatek/battery_meter.c,drivers/power/supply/mediatek/battery_meter_fg_20.c,drivers/misc/mediatek/include/mt-plat/mt6885/include/mach/mtk_battery_table.h
+TEMPERATURE_T3	1	driver-literal-screen	yes	/battery	drivers/power/supply/mediatek/battery/mtk_battery_core.c,drivers/power/supply/mediatek/battery_meter.c,drivers/power/supply/mediatek/battery_meter_fg_20.c,drivers/misc/mediatek/include/mt-plat/mt6885/include/mach/mtk_battery_table.h
+TEMPERATURE_T4	1	driver-literal-screen	yes	/battery	drivers/power/supply/mediatek/battery/mtk_battery_core.c,drivers/misc/mediatek/include/mt-plat/mt6885/include/mach/mtk_battery_table.h,drivers/misc/mediatek/include/mt-plat/mt6853/include/mach/mtk_battery_table.h,drivers/misc/mediatek/include/mt-plat/mt6877/include/mach/mtk_battery_table.h
+addr_align	1	driver-literal-screen	yes	/emimpu@10226000	include/memory/mediatek/emi.h,include/linux/mlx5/mlx5_ifc.h,include/linux/ntb.h,arch/x86/kernel/sys_x86_64.c
+alias_name	1	driver-literal-screen	yes	/mt6359_gauge	scripts/dtc/libfdt/libfdt.h,scripts/dtc/libfdt/fdt_ro.c,drivers/hv/vmbus_drv.c,drivers/power/supply/mps/mp2762.c
+ap_apc	1	driver-literal-screen	yes	/emimpu@10226000	drivers/memory/mediatek/emimpu_old.c
+ap_region	1	driver-literal-screen	yes	/emimpu@10226000	mm/mmap.c,mm/memory.c,lib/devres.c,fs/hugetlbfs/inode.c
+ap_swinf_no	1	driver-literal-screen	yes	/spmi@10027000	include/linux/pmif.h,drivers/spmi/mtk-pmif.c
+attemp_discover_cable	1	driver-literal-screen	yes	/type_c_port0/dpm_caps	drivers/misc/mediatek/typec/tcpc/pd_core.c
+attemp_discover_id	1	driver-literal-screen	yes	/type_c_port0/dpm_caps	drivers/misc/mediatek/typec/tcpc/pd_core.c
+attemp_enter_dp_mode	1	driver-literal-screen	yes	/type_c_port0/dpm_caps	drivers/misc/mediatek/typec/tcpc/pd_core.c
+bat,design_cap	1	driver-literal-screen	yes	/type_c_port0/pd-data/bat-info0	drivers/misc/mediatek/typec/tcpc/pd_core.c
+bat,mfrs	1	driver-literal-screen	yes	/type_c_port0/pd-data/bat-info0	drivers/misc/mediatek/typec/tcpc/pd_core.c
+bat,nr	1	driver-literal-screen	yes	/type_c_port0/pd-data	drivers/misc/mediatek/typec/tcpc/pd_core.c
+bat,pid	1	driver-literal-screen	yes	/type_c_port0/pd-data/bat-info0	drivers/misc/mediatek/typec/tcpc/pd_core.c
+bat,vid	1	driver-literal-screen	yes	/type_c_port0/pd-data/bat-info0	drivers/misc/mediatek/typec/tcpc/pd_core.c
+battery0_profile_t0	1	driver-literal-screen	no	/battery	
+battery0_profile_t0_col	1	driver-literal-screen	no	/battery	
+battery0_profile_t0_num	1	driver-literal-screen	no	/battery	
+battery0_profile_t1	1	driver-literal-screen	no	/battery	
+battery0_profile_t1_col	1	driver-literal-screen	no	/battery	
+battery0_profile_t1_num	1	driver-literal-screen	no	/battery	
+battery0_profile_t2	1	driver-literal-screen	no	/battery	
+battery0_profile_t2_col	1	driver-literal-screen	no	/battery	
+battery0_profile_t2_num	1	driver-literal-screen	no	/battery	
+battery0_profile_t3	1	driver-literal-screen	no	/battery	
+battery0_profile_t3_col	1	driver-literal-screen	no	/battery	
+battery0_profile_t3_num	1	driver-literal-screen	no	/battery	
+battery0_profile_t4	1	driver-literal-screen	no	/battery	
+battery0_profile_t4_col	1	driver-literal-screen	no	/battery	
+battery0_profile_t4_num	1	driver-literal-screen	no	/battery	
+big-down-time	1	driver-literal-screen	yes	/dvfsp@0011bc00	drivers/misc/mediatek/base/power/cpufreq_v1/src/mtk_cpufreq_hybrid.c,drivers/misc/mediatek/base/power/cpufreq_v1/src/v2/mtk_cpufreq_hybrid.c
+big-rise-time	1	driver-literal-screen	yes	/dvfsp@0011bc00	drivers/misc/mediatek/base/power/cpufreq_v1/src/mtk_cpufreq_hybrid.c,drivers/misc/mediatek/base/power/cpufreq_v1/src/v2/mtk_cpufreq_hybrid.c
+bootargs	1	generic-convention	n/a	/chosen	
+buf_addr	1	driver-literal-screen	yes	/emiisu	sound/isa/gus/gus_pcm.c,sound/isa/gus/gus_dma.c,sound/pci/lx6464es/lx_core.c,sound/pci/lx6464es/lx_core.h
+buf_size	1	driver-literal-screen	yes	/emiisu	mm/kmemleak.c,sound/isa/sb/emu8000_pcm.c,lib/zlib_deflate/deflate.c,lib/zlib_deflate/defutil.h
+ccf-fmeter-support	1	driver-literal-screen	yes	/scp_dvfs	drivers/misc/mediatek/scp/rv/scp_dvfs.c
+ccorr0	1	generic-convention	yes	/aliases	drivers/clk/mediatek/clk-mt6877-mm.c,drivers/clk/mediatek/clkchk-mt6877.c,drivers/gpu/drm/mediatek/mtk_drm_ddp.c
+ccorr1	1	generic-convention	yes	/aliases	drivers/clk/mediatek/clk-mt6877-mm.c,drivers/clk/mediatek/clkchk-mt6877.c,drivers/gpu/drm/mediatek/mtk_disp_ccorr.c,drivers/gpu/drm/mediatek/mtk_disp_color.c
+change_flag	1	driver-literal-screen	yes	/dvfsp@0011bc00	include/rdma/ib_mad.h,fs/overlayfs/file.c,fs/nfsd/state.h,fs/nfsd/nfs4state.c
+check_max_freq	1	driver-literal-screen	yes	/i2c_common	drivers/i2c/busses/i2c-mtk.h,drivers/i2c/busses/i2c-mtk.c
+ckdiv4	1	driver-literal-screen	yes	/dramc@10230000	include/memory/mediatek/dramc.h,drivers/memory/mediatek/dramc_old.c
+ckdiv4_ca	1	driver-literal-screen	yes	/dramc@10230000	include/memory/mediatek/dramc.h,drivers/memory/mediatek/dramc_old.c
+cldiv2	1	driver-literal-screen	yes	/dramc@10230000	include/memory/mediatek/dramc.h,drivers/memory/mediatek/dramc_old.c
+clear	1	driver-literal-screen	yes	/emimpu@10226000	sound/xen/xen_snd_front_shbuf.c,sound/xen/xen_snd_front_evtchnl.h,block/badblocks.c,mm/mprotect.c
+clear_md	1	driver-literal-screen	yes	/emimpu@10226000	include/memory/mediatek/emi.h,net/ipv4/tcp_ipv4.c,drivers/memory/mediatek/emimpu_old.c
+cnt_constraint	1	driver-literal-screen	yes	/i2c_common	drivers/i2c/busses/i2c-mtk.h,drivers/i2c/busses/i2c-mtk.c
+con_addr	1	driver-literal-screen	yes	/emiisu	include/memory/mediatek/emi.h,drivers/net/wireless/ath/carl9170/fw.c,drivers/net/wireless/ath/carl9170/carl9170.h,drivers/net/wireless/ath/carl9170/tx.c
+console-size	1	driver-literal-screen	yes	/ramoops@4811f000	fs/pstore/ram.c
+constraints	1	driver-literal-screen	yes	/mtk_lpm	mm/page-writeback.c,mm/shmem.c,sound/isa/gus/gus_pcm.c,sound/ppc/pmac.c
+core_0	1	driver-literal-screen	yes	/scp@10500000	drivers/misc/mediatek/lpm/modules/debug/mt6885/mt6885_logger.c,drivers/misc/mediatek/lpm/modules/debug/mt6853/mt6853_logger.c,drivers/misc/mediatek/lpm/modules/debug/mt6877/mt6877_logger.c,drivers/misc/mediatek/scp/rv/scp_helper.c
+core_nums	1	driver-literal-screen	yes	/scp@10500000	drivers/misc/mediatek/scp/rv/scp_awake.c,drivers/misc/mediatek/scp/rv/scp_dvfs.c,drivers/misc/mediatek/scp/rv/scp_dvfs.h,drivers/misc/mediatek/scp/rv/scp_helper.c
+cpupm-method	1	driver-literal-screen	yes	/mtk_lpm	drivers/misc/mediatek/lpm/modules/platform/mt6853/mtk_lp_plat_apmcu.c,drivers/misc/mediatek/lpm/modules/platform/mt6877/mtk_lp_plat_apmcu.c
+crystal_freq	1	driver-literal-screen	yes	/dramc@10230000	include/memory/mediatek/dramc.h,include/media/i2c/saa7115.h,include/media/v4l2-subdev.h,drivers/net/wireless/broadcom/b43/phy_lp.c
+dev-conn	1	driver-literal-screen	yes	/extcon_usb	drivers/misc/mediatek/extcon/extcon-mtk-usb.c
+dma-bits	1	driver-literal-screen	yes	/dma-controller@10220e00	drivers/dma/mediatek/mtk-uart-apdma.c
+dma-names	1	generic-convention	n/a	/serial@11002000	
+dma-requests	1	driver-literal-screen	yes	/dma-controller@10220e00	drivers/dma/zx_dma.c,drivers/dma/pxa_dma.c,drivers/dma/sun6i-dma.c,drivers/dma/lpc18xx-dmamux.c
+dma_support	1	driver-literal-screen	yes	/i2c_common	kernel/dma/swiotlb.c,kernel/dma/direct.c,kernel/dma/noncoherent.c,include/acpi/acpi_bus.h
+dma_ver	1	driver-literal-screen	yes	/i2c_common	include/linux/sunrpc/rpc_rdma.h,include/linux/ide.h,drivers/i2c/busses/i2c-mtk.h,drivers/i2c/busses/i2c-mtk.c
+dmas	1	generic-convention	n/a	/serial@11002000	
+do-ulposc-cali	1	driver-literal-screen	yes	/scp_dvfs	drivers/misc/mediatek/scp/rv/scp_dvfs.c
+domain_cnt	1	driver-literal-screen	yes	/emimpu@10226000	include/memory/mediatek/emi.h,drivers/memory/mediatek/emimpu_old.c
+dqopen	1	driver-literal-screen	yes	/dramc@10230000	include/memory/mediatek/dramc.h,drivers/memory/mediatek/dramc_old.c
+dqsopen	1	driver-literal-screen	yes	/dramc@10230000	include/memory/mediatek/dramc.h,drivers/memory/mediatek/dramc_old.c
+dr_check	1	driver-literal-screen	yes	/type_c_port0/dpm_caps	fs/ocfs2/ocfs2_fs.h,fs/ocfs2/dir.c,fs/ocfs2/journal.c,fs/xfs/libxfs/xfs_dir2_node.c
+dr_mode	1	driver-literal-screen	yes	/usb0@11201000	include/net/mac802154.h,include/net/nl802154.h,include/net/ieee802154_netdev.h,include/uapi/linux/if_link.h
+dram_end	1	driver-literal-screen	yes	/emimpu@10226000	include/memory/mediatek/emi.h,sound/soc/intel/atom/sst/sst_acpi.c,sound/soc/intel/atom/sst/sst.c,sound/soc/intel/atom/sst/sst_pci.c
+dram_start	1	driver-literal-screen	yes	/emimpu@10226000	sound/isa/sb/emu8000_patch.c,include/memory/mediatek/emi.h,sound/soc/intel/atom/sst/sst_acpi.c,arch/x86/include/asm/platform_sst_audio.h
+dram_type	1	driver-literal-screen	yes	/dramc@10230000	include/memory/mediatek/dramc.h,arch/mips/ralink/mt7620.c,drivers/edac/amd64_edac.c,drivers/edac/i82975x_edac.c
+dsi0	1	generic-convention	n/a	/aliases	
+dump	1	short-token-review	n/a	/emimpu@10226000	
+dvfs-opp	1	driver-literal-screen	yes	/scp_dvfs	drivers/misc/mediatek/scp/cm4/scp_dvfs.c,drivers/misc/mediatek/scp/rv/scp_dvfs.c
+eem-clamp-big	1	driver-literal-screen	yes	/eem_fsm@11278000	drivers/misc/mediatek/base/power/eem_v2/mt6893/mtk_eem.c,drivers/misc/mediatek/base/power/eem_v2/mt6885/mtk_eem.c,drivers/misc/mediatek/base/power/eem_v2/mt6853/mtk_eem.c,drivers/misc/mediatek/base/power/eem_v2/mt6877/mtk_eem.c
+eem-clamp-cci	1	driver-literal-screen	yes	/eem_fsm@11278000	drivers/misc/mediatek/base/power/eem_v2/mt6893/mtk_eem.c,drivers/misc/mediatek/base/power/eem_v2/mt6885/mtk_eem.c,drivers/misc/mediatek/base/power/eem_v2/mt6853/mtk_eem.c,drivers/misc/mediatek/base/power/eem_v2/mt6877/mtk_eem.c
+eem-clamp-gpu	1	driver-literal-screen	yes	/eem_fsm@11278000	drivers/misc/mediatek/base/power/eem_v2/mt6885/mtk_eem.c
+eem-clamp-little	1	driver-literal-screen	yes	/eem_fsm@11278000	drivers/misc/mediatek/base/power/eem_v2/mt6893/mtk_eem.c,drivers/misc/mediatek/base/power/eem_v2/mt6885/mtk_eem.c,drivers/misc/mediatek/base/power/eem_v2/mt6853/mtk_eem.c,drivers/misc/mediatek/base/power/eem_v2/mt6877/mtk_eem.c
+eem-initmon-big	1	driver-literal-screen	yes	/eem_fsm@11278000	drivers/misc/mediatek/base/power/eem_v2/mt6893/mtk_eem.c,drivers/misc/mediatek/base/power/eem_v2/mt6885/mtk_eem.c,drivers/misc/mediatek/base/power/eem_v2/mt6853/mtk_eem.c,drivers/misc/mediatek/base/power/eem_v2/mt6877/mtk_eem.c
+eem-initmon-cci	1	driver-literal-screen	yes	/eem_fsm@11278000	drivers/misc/mediatek/base/power/eem_v2/mt6893/mtk_eem.c,drivers/misc/mediatek/base/power/eem_v2/mt6885/mtk_eem.c,drivers/misc/mediatek/base/power/eem_v2/mt6853/mtk_eem.c,drivers/misc/mediatek/base/power/eem_v2/mt6877/mtk_eem.c
+eem-initmon-gpu	1	driver-literal-screen	yes	/eem_fsm@11278000	drivers/misc/mediatek/base/power/eem_v2/mt6885/mtk_eem.c
+eem-initmon-little	1	driver-literal-screen	yes	/eem_fsm@11278000	drivers/misc/mediatek/base/power/eem_v2/mt6893/mtk_eem.c,drivers/misc/mediatek/base/power/eem_v2/mt6885/mtk_eem.c,drivers/misc/mediatek/base/power/eem_v2/mt6853/mtk_eem.c,drivers/misc/mediatek/base/power/eem_v2/mt6877/mtk_eem.c
+eem-offset-big	1	driver-literal-screen	yes	/eem_fsm@11278000	drivers/misc/mediatek/base/power/eem_v2/mt6893/mtk_eem.c,drivers/misc/mediatek/base/power/eem_v2/mt6885/mtk_eem.c,drivers/misc/mediatek/base/power/eem_v2/mt6853/mtk_eem.c,drivers/misc/mediatek/base/power/eem_v2/mt6877/mtk_eem.c
+eem-offset-cci	1	driver-literal-screen	yes	/eem_fsm@11278000	drivers/misc/mediatek/base/power/eem_v2/mt6893/mtk_eem.c,drivers/misc/mediatek/base/power/eem_v2/mt6885/mtk_eem.c,drivers/misc/mediatek/base/power/eem_v2/mt6853/mtk_eem.c,drivers/misc/mediatek/base/power/eem_v2/mt6877/mtk_eem.c
+eem-offset-gpu	1	driver-literal-screen	yes	/eem_fsm@11278000	drivers/misc/mediatek/base/power/eem_v2/mt6885/mtk_eem.c
+eem-offset-little	1	driver-literal-screen	yes	/eem_fsm@11278000	drivers/misc/mediatek/base/power/eem_v2/mt6893/mtk_eem.c,drivers/misc/mediatek/base/power/eem_v2/mt6885/mtk_eem.c,drivers/misc/mediatek/base/power/eem_v2/mt6853/mtk_eem.c,drivers/misc/mediatek/base/power/eem_v2/mt6877/mtk_eem.c
+eem-status	1	driver-literal-screen	yes	/eem_fsm@11278000	drivers/misc/mediatek/base/power/eem_v2/mt6893/mtk_eem.c,drivers/misc/mediatek/base/power/eem_v2/mt6885/mtk_eem.c,drivers/misc/mediatek/base/power/eem_v2/mt6853/mtk_eem.c,drivers/misc/mediatek/base/power/eem_v2/mt6877/mtk_eem.c
+enable-gpio	1	driver-literal-screen	yes	/i2c3@11cb0000/rt5133@18	sound/soc/intel/boards/bytcr_rt5651.c,sound/soc/intel/boards/bdw-rt5677.c,drivers/leds/leds-lp55xx-common.c,drivers/leds/leds-netxbig.c
+enable_tmp_intr_suspend	1	driver-literal-screen	yes	/battery	drivers/power/supply/mediatek/battery/mtk_battery_core.c,drivers/power/supply/mediatek/battery/mtk_battery.c,drivers/power/supply/mediatek/battery/mtk_battery_internal.h
+entry-method	1	driver-literal-screen	no	/cpus/idle-states	
+ext_time_config	1	driver-literal-screen	yes	/i2c_common	drivers/i2c/busses/i2c-mtk.h,drivers/i2c/busses/i2c-mtk.c
+fbksel	1	driver-literal-screen	yes	/dramc@10230000	include/memory/mediatek/dramc.h,drivers/memory/mediatek/dramc_old.c
+fifo_support	1	driver-literal-screen	yes	/i2c_common	drivers/parport/parport_ip32.c,drivers/i2c/busses/i2c-mtk.h,drivers/i2c/busses/i2c-mtk.c,drivers/media/i2c/smiapp/smiapp-limits.c
+fmeter-id-26M	1	driver-literal-screen	yes	/scp_dvfs	drivers/misc/mediatek/scp/rv/scp_dvfs.c
+fmeter-id-ulposc2	1	driver-literal-screen	yes	/scp_dvfs	drivers/misc/mediatek/scp/rv/scp_dvfs.c
+fmeter_version	1	driver-literal-screen	yes	/dramc@10230000	drivers/memory/mediatek/dramc_old.c
+freq-table-hz	1	driver-literal-screen	yes	/ufshci@11270000	drivers/scsi/ufs/ufshcd-pltfrm.c
+freq_cnt	1	driver-literal-screen	yes	/dramc@10230000	include/memory/mediatek/dramc.h,drivers/memory/mediatek/dramc_old.c
+freq_step	1	driver-literal-screen	yes	/dramc@10230000	include/memory/mediatek/dramc.h,tools/testing/selftests/timers/freq-step.c,drivers/cpufreq/cpufreq_conservative.c,drivers/memory/mediatek/dramc_old.c
+g_FG_PSEUDO100	1	driver-literal-screen	yes	/battery	drivers/power/supply/mediatek/battery/mtk_battery_core.c,drivers/power/supply/mediatek/battery/mtk_battery.c,drivers/misc/mediatek/include/mt-plat/mt6885/include/mach/mtk_battery_table.h,drivers/misc/mediatek/include/mt-plat/mt6853/include/mach/mtk_battery_table.h
+g_FG_PSEUDO100_T0	1	driver-literal-screen	yes	/battery	drivers/power/supply/mediatek/battery/mtk_battery_core.c
+g_FG_PSEUDO100_T1	1	driver-literal-screen	yes	/battery	drivers/power/supply/mediatek/battery/mtk_battery_core.c
+g_FG_PSEUDO100_T2	1	driver-literal-screen	yes	/battery	drivers/power/supply/mediatek/battery/mtk_battery_core.c
+g_FG_PSEUDO100_T3	1	driver-literal-screen	yes	/battery	drivers/power/supply/mediatek/battery/mtk_battery_core.c
+g_FG_PSEUDO100_T4	1	driver-literal-screen	yes	/battery	drivers/power/supply/mediatek/battery/mtk_battery_core.c
+g_FG_PSEUDO100_col	1	driver-literal-screen	no	/battery	
+g_FG_PSEUDO100_row	1	driver-literal-screen	no	/battery	
+g_PMIC_MIN_VOL	1	driver-literal-screen	yes	/battery	drivers/power/supply/mediatek/battery/mtk_battery_core.c,drivers/misc/mediatek/include/mt-plat/mt6885/include/mach/mtk_battery_table.h,drivers/misc/mediatek/include/mt-plat/mt6853/include/mach/mtk_battery_table.h,drivers/misc/mediatek/include/mt-plat/mt6877/include/mach/mtk_battery_table.h
+g_PMIC_MIN_VOL_col	1	driver-literal-screen	no	/battery	
+g_PMIC_MIN_VOL_row	1	driver-literal-screen	no	/battery	
+g_PON_SYS_IBOOT	1	driver-literal-screen	yes	/battery	drivers/power/supply/mediatek/battery/mtk_battery_core.c,drivers/misc/mediatek/include/mt-plat/mt6885/include/mach/mtk_battery_table.h,drivers/misc/mediatek/include/mt-plat/mt6853/include/mach/mtk_battery_table.h,drivers/misc/mediatek/include/mt-plat/mt6877/include/mach/mtk_battery_table.h
+g_PON_SYS_IBOOT_col	1	driver-literal-screen	no	/battery	
+g_PON_SYS_IBOOT_row	1	driver-literal-screen	no	/battery	
+g_QMAX_SYS_VOL	1	driver-literal-screen	yes	/battery	drivers/power/supply/mediatek/battery/mtk_battery_core.c,drivers/misc/mediatek/include/mt-plat/mt6885/include/mach/mtk_battery_table.h,drivers/misc/mediatek/include/mt-plat/mt6853/include/mach/mtk_battery_table.h,drivers/misc/mediatek/include/mt-plat/mt6877/include/mach/mtk_battery_table.h
+g_QMAX_SYS_VOL_col	1	driver-literal-screen	no	/battery	
+g_QMAX_SYS_VOL_row	1	driver-literal-screen	no	/battery	
+gauge_name	1	driver-literal-screen	yes	/mt6359_gauge	drivers/misc/mediatek/pmic/mt6358/v1/mt6358_gauge.c,drivers/misc/mediatek/pmic/mt6358/v1/mt6366_gauge.c,drivers/misc/mediatek/pmic/mt6359/v1/mt6359_gauge.c,drivers/misc/mediatek/pmic/mt6359p/v1/mt6359_gauge.c
+gpio-ranges	1	driver-literal-screen	yes	/pinctrl	drivers/gpio/gpio-zx.c,drivers/gpio/gpio-davinci.c,drivers/gpio/gpio-ingenic.c,drivers/gpio/gpio-pl061.c
+gpio-supply	1	driver-literal-screen	no	/i2c3@11cb0000/rt5133@18	
+grpid	1	driver-literal-screen	yes	/spmi@10027000	fs/xfs/xfs_super.c,fs/ext4/super.c,fs/ext2/super.c,include/media/v4l2-device.h
+i2c_dma_handshake_rst	1	driver-literal-screen	yes	/i2c_common	drivers/i2c/busses/i2c-mtk.h,drivers/i2c/busses/i2c-mtk.c
+idvfs	1	driver-literal-screen	yes	/i2c_common	drivers/i2c/busses/i2c-mtk.h,drivers/i2c/busses/i2c-mtk.c,drivers/misc/mediatek/aee/mrdump/desc/desc_def.h,drivers/misc/mediatek/aee/mrdump/mboot_params.c
+imax_state	1	driver-literal-screen	yes	/dvfsp@0011bc00	include/net/wimax.h,include/uapi/linux/wimax.h,drivers/net/wimax/i2400m/control.c,drivers/net/wimax/i2400m/op-rfkill.c
+interrupts-extended	1	generic-convention	n/a	/i2c3@11cb0000/rt5133@18	
+iris-recognition-size	1	driver-literal-screen	no	/memory-ssmr-features	
+irq_event_en	1	driver-literal-screen	yes	/spmi@10027000	include/linux/pmif.h,drivers/spmi/mtk-pmif.c
+kaslr-seed	1	driver-literal-screen	yes	/chosen	arch/arm64/Kconfig,arch/arm64/kernel/kaslr.c,arch/mips/kernel/relocate.c,drivers/firmware/efi/libstub/fdt.c
+legacy_table	1	driver-literal-screen	yes	/scp@10500000	drivers/staging/rtlwifi/phydm/phydm_rainfo.c,drivers/misc/mediatek/scp/rv/scp_helper.c
+little-down-time	1	driver-literal-screen	yes	/dvfsp@0011bc00	drivers/misc/mediatek/base/power/cpufreq_v1/src/mtk_cpufreq_hybrid.c,drivers/misc/mediatek/base/power/cpufreq_v1/src/v2/mtk_cpufreq_hybrid.c
+little-rise-time	1	driver-literal-screen	yes	/dvfsp@0011bc00	drivers/misc/mediatek/base/power/cpufreq_v1/src/mtk_cpufreq_hybrid.c,drivers/misc/mediatek/base/power/cpufreq_v1/src/v2/mtk_cpufreq_hybrid.c
+local_dr_data	1	driver-literal-screen	yes	/type_c_port0/dpm_caps	drivers/misc/mediatek/typec/tcpc/pd_core.c
+local_dr_power	1	driver-literal-screen	yes	/type_c_port0/dpm_caps	drivers/misc/mediatek/typec/tcpc/pd_core.c
+local_no_suspend	1	driver-literal-screen	yes	/type_c_port0/dpm_caps	drivers/misc/mediatek/typec/tcpc/pd_core.c
+local_usb_comm	1	driver-literal-screen	yes	/type_c_port0/dpm_caps	drivers/misc/mediatek/typec/tcpc/pd_core.c
+local_vconn_supply	1	driver-literal-screen	yes	/type_c_port0/dpm_caps	drivers/misc/mediatek/typec/tcpc/pd_core.c
+log_store	1	driver-literal-screen	yes	/chosen	fs/ocfs2/cluster/masklog.c,kernel/printk/printk.c,kernel/printk/printk_safe.c,drivers/spi/spi-mt65xx.c
+mask	1	short-token-review	n/a	/toprgu@10007000/reboot-mode	
+maximum-speed	1	driver-literal-screen	yes	/usb0@11201000	include/linux/usb/ch9.h,drivers/usb/common/common.c
+mbox_count	1	driver-literal-screen	yes	/scp@10500000	drivers/scsi/BusLogic.h,drivers/scsi/BusLogic.c,drivers/misc/mediatek/scp/rv/scp_helper.c
+mediatek,bypss-typec-sink	1	driver-literal-screen	yes	/extcon_usb	drivers/misc/mediatek/extcon/extcon-mtk-usb.c
+mediatek,cali-efuse-reg-offset	1	driver-literal-screen	yes	/auxadc@11001000	drivers/iio/adc/mt6577_auxadc.c
+mediatek,cali-en-bit	1	driver-literal-screen	yes	/auxadc@11001000	drivers/iio/adc/mt6577_auxadc.c
+mediatek,cali-ge-bit	1	driver-literal-screen	yes	/auxadc@11001000	drivers/iio/adc/mt6577_auxadc.c
+mediatek,cali-oe-bit	1	driver-literal-screen	yes	/auxadc@11001000	drivers/iio/adc/mt6577_auxadc.c
+mediatek,clk-mgr	1	driver-literal-screen	no	/usb0@11201000	
+mediatek,clkbuf-config	1	driver-literal-screen	yes	/pmic_clock_buffer_ctrl	drivers/misc/mediatek/base/power/clkbuf_v1/mt6885/mtk_clkbuf_hw.c,drivers/misc/mediatek/base/power/clkbuf_v1/mt6853/mtk_clkbuf_hw.c
+mediatek,clkbuf-controls-for-desense	1	driver-literal-screen	yes	/pmic_clock_buffer_ctrl	drivers/misc/mediatek/base/power/clkbuf_v1/mt6885/mtk_clkbuf_hw.c,drivers/misc/mediatek/base/power/clkbuf_v1/mt6853/mtk_clkbuf_hw.c
+mediatek,clkbuf-output_impedance	1	driver-literal-screen	yes	/pmic_clock_buffer_ctrl	drivers/misc/mediatek/base/power/clkbuf_v1/mt6853/mtk_clkbuf_hw.c
+mediatek,clkbuf-quantity	1	driver-literal-screen	yes	/pmic_clock_buffer_ctrl	drivers/misc/mediatek/base/power/clkbuf_v1/mt6853/mtk_clkbuf_hw.c
+mediatek,eye-disc	1	driver-literal-screen	yes	/usb-phy0@11e40000/usb2-phy0@11e40000	drivers/phy/mediatek/phy-mtk-tphy.c
+mediatek,eye-rev6	1	driver-literal-screen	yes	/usb-phy0@11e40000/usb2-phy0@11e40000	drivers/phy/mediatek/phy-mtk-tphy.c
+mediatek,eye-term	1	driver-literal-screen	yes	/usb-phy0@11e40000/usb2-phy0@11e40000	drivers/phy/mediatek/phy-mtk-tphy.c,drivers/phy/mediatek/phy-mtk-xsphy.c
+mediatek,eye-vrt	1	driver-literal-screen	yes	/usb-phy0@11e40000/usb2-phy0@11e40000	drivers/phy/mediatek/phy-mtk-tphy.c,drivers/phy/mediatek/phy-mtk-xsphy.c
+mediatek,force-vbus	1	driver-literal-screen	no	/usb0@11201000	
+mediatek,host-eye-disc	1	driver-literal-screen	no	/usb-phy0@11e40000/usb2-phy0@11e40000	
+mediatek,host-eye-rev6	1	driver-literal-screen	no	/usb-phy0@11e40000/usb2-phy0@11e40000	
+mediatek,host-eye-term	1	driver-literal-screen	no	/usb-phy0@11e40000/usb2-phy0@11e40000	
+mediatek,host-eye-vrt	1	driver-literal-screen	no	/usb-phy0@11e40000/usb2-phy0@11e40000	
+mediatek,noise-still-tr	1	driver-literal-screen	no	/usb0@11201000	
+mediatek,num-pmic-irqs	1	driver-literal-screen	yes	/pwrap@10026000/mt6359-pmic	drivers/mfd/mt6358-core.c
+mediatek,pmic-irqs	1	driver-literal-screen	yes	/pwrap@10026000/mt6359-pmic	drivers/mfd/mt6358-core.c
+mediatek,refclk_ctrl	1	driver-literal-screen	yes	/ufshci@11270000	drivers/scsi/ufs/ufs-mediatek.c
+mediatek,rev4	1	driver-literal-screen	no	/usb-phy0@11e40000/usb2-phy0@11e40000	
+mediatek,rx-sqth	1	driver-literal-screen	no	/usb-phy0@11e40000/usb2-phy0@11e40000	
+mediatek,spm-mgr	1	driver-literal-screen	no	/usb0@11201000	
+mediatek,ufs-qos	1	driver-literal-screen	yes	/ufshci@11270000	drivers/scsi/ufs/ufs-mediatek.c
+memory-region	1	generic-convention	n/a	/ssmr	
+memorydump	1	driver-literal-screen	yes	/scp@10500000	drivers/misc/mediatek/scp/rv/scp_helper.c,drivers/misc/mediatek/scp/rv/scp_excep.h,drivers/misc/mediatek/scp/rv/scp_excep.c
+mode-bootloader	1	driver-literal-screen	no	/toprgu@10007000/reboot-mode	
+mode-charger	1	driver-literal-screen	no	/toprgu@10007000/reboot-mode	
+mode-ddr-reserve	1	driver-literal-screen	no	/toprgu@10007000/reboot-mode	
+mode-dm-verity-dev-corrupt	1	driver-literal-screen	no	/toprgu@10007000/reboot-mode	
+mode-kpoc	1	driver-literal-screen	no	/toprgu@10007000/reboot-mode	
+mode-meta	1	driver-literal-screen	no	/toprgu@10007000/reboot-mode	
+mode-recovery	1	driver-literal-screen	no	/toprgu@10007000/reboot-mode	
+mode-rpmbpk	1	driver-literal-screen	no	/toprgu@10007000/reboot-mode	
+model	1	generic-convention	n/a	/	
+mr	1	short-token-review	n/a	/dramc@10230000	
+mr4_rg	1	driver-literal-screen	yes	/dramc@10230000	include/memory/mediatek/dramc.h,drivers/memory/mediatek/dramc_old.c
+mr4_version	1	driver-literal-screen	yes	/dramc@10230000	drivers/memory/mediatek/dramc_old.c
+mr_cnt	1	driver-literal-screen	yes	/dramc@10230000	include/memory/mediatek/dramc.h,include/linux/fsl/ptp_qoriq.h,arch/m68k/coldfire/timers.c,drivers/net/wireless/ath/ath10k/wmi.c
+mt-tcpc,name	1	driver-literal-screen	yes	/type_c_port0	drivers/misc/mediatek/typec/tcpc/tcpc_mt6370.c,drivers/misc/mediatek/typec/tcpc/tcpc_mt6360.c
+mt-tcpc,notifier_supply_num	1	driver-literal-screen	yes	/type_c_port0	drivers/misc/mediatek/typec/tcpc/tcpc_mt6370.c,drivers/misc/mediatek/typec/tcpc/tcpc_mt6360.c
+mt-tcpc,role_def	1	driver-literal-screen	yes	/type_c_port0	drivers/misc/mediatek/typec/tcpc/tcpc_mt6370.c,drivers/misc/mediatek/typec/tcpc/tcpc_mt6360.c
+mt-tcpc,rp_level	1	driver-literal-screen	yes	/type_c_port0	drivers/misc/mediatek/typec/tcpc/tcpc_mt6370.c,drivers/misc/mediatek/typec/tcpc/tcpc_mt6360.c
+mt-tcpc,vconn_supply	1	driver-literal-screen	yes	/type_c_port0	drivers/misc/mediatek/typec/tcpc/tcpc_mt6370.c,drivers/misc/mediatek/typec/tcpc/tcpc_mt6360.c
+mt6360pd,intr_gpio	1	driver-literal-screen	yes	/type_c_port0	drivers/misc/mediatek/typec/tcpc/tcpc_mt6360.c
+mt6360pd,intr_gpio_num	1	driver-literal-screen	yes	/type_c_port0	drivers/misc/mediatek/typec/tcpc/tcpc_mt6360.c
+mt6360pd,pcb_gpio_polarity	1	driver-literal-screen	yes	/type_c_port0	drivers/misc/mediatek/typec/tcpc/tcpc_mt6360.c
+oc_shutdown_all	1	driver-literal-screen	yes	/i2c3@11cb0000/rt5133@18/regulators/BASE	drivers/regulator/rt5133-regulator.c
+offset	1	driver-literal-screen	yes	/toprgu@10007000/reboot-mode	sound/xen/xen_snd_front_shbuf.c,mm/process_vm_access.c,block/badblocks.c,sound/aoa/core/gpio-feature.c
+ovl0	1	generic-convention	n/a	/aliases	
+ovl3	1	generic-convention	n/a	/aliases	
+ovl4	1	generic-convention	n/a	/aliases	
+page-size	1	driver-literal-screen	yes	/device_mpu_low@1021a000	mm/slob.c,mm/readahead.c,kernel/trace/trace.c,fs/direct-io.c
+pd,charging_policy	1	driver-literal-screen	yes	/type_c_port0/pd-data	drivers/misc/mediatek/typec/tcpc/pd_core.c
+pd,id-vdo-data	1	driver-literal-screen	yes	/type_c_port0/pd-data	drivers/misc/mediatek/typec/tcpc/pd_core.c
+pd,id-vdo-size	1	driver-literal-screen	yes	/type_c_port0/pd-data	drivers/misc/mediatek/typec/tcpc/pd_core.c
+pd,mfrs	1	driver-literal-screen	yes	/type_c_port0/pd-data	drivers/misc/mediatek/typec/tcpc/pd_core.c
+pd,pid	1	driver-literal-screen	yes	/type_c_port0/pd-data	drivers/misc/mediatek/typec/tcpc/pd_core.c
+pd,sink-pdo-data	1	driver-literal-screen	yes	/type_c_port0/pd-data	drivers/misc/mediatek/typec/tcpc/pd_core.c
+pd,sink-pdo-size	1	driver-literal-screen	yes	/type_c_port0/pd-data	drivers/misc/mediatek/typec/tcpc/pd_core.c
+pd,source-cap-ext	1	driver-literal-screen	yes	/type_c_port0/pd-data	drivers/misc/mediatek/typec/tcpc/pd_core.c
+pd,source-pdo-data	1	driver-literal-screen	yes	/type_c_port0/pd-data	drivers/misc/mediatek/typec/tcpc/pd_core.c
+pd,source-pdo-size	1	driver-literal-screen	yes	/type_c_port0/pd-data	drivers/misc/mediatek/typec/tcpc/pd_core.c
+pd,vid	1	driver-literal-screen	yes	/type_c_port0/pd-data	drivers/misc/mediatek/typec/tcpc/pd_core.c
+pgb_shutdown_all	1	driver-literal-screen	yes	/i2c3@11cb0000/rt5133@18/regulators/BASE	drivers/regulator/rt5133-regulator.c
+phy-cells	1	driver-literal-screen	yes	/usb0@11201000	scripts/dtc/checks.c,drivers/phy/phy-core.c,drivers/phy/rockchip/phy-rockchip-pcie.c,drivers/ata/sata_highbank.c
+pin_assignment,mode_c	1	driver-literal-screen	yes	/type_c_port0/displayport/dfp_d	drivers/misc/mediatek/typec/tcpc/pd_dpm_alt_mode_dp.c
+pin_assignment,mode_d	1	driver-literal-screen	yes	/type_c_port0/displayport/dfp_d	drivers/misc/mediatek/typec/tcpc/pd_dpm_alt_mode_dp.c
+pin_assignment,mode_e	1	driver-literal-screen	yes	/type_c_port0/displayport/dfp_d	drivers/misc/mediatek/typec/tcpc/pd_dpm_alt_mode_dp.c
+pinctrl-0	1	generic-convention	n/a	/type_c_port0	
+pinctrl-1	1	generic-convention	n/a	/type_c_port0	
+pinctrl-2	1	generic-convention	n/a	/type_c_port0	
+pinctrl-3	1	generic-convention	n/a	/type_c_port0	
+pinctrl-names	1	generic-convention	n/a	/type_c_port0	
+pins-are-numbered	1	driver-literal-screen	yes	/pinctrl	drivers/pinctrl/mediatek/pinctrl-mtk-common.c,drivers/pinctrl/stm32/pinctrl-stm32.c
+pll_id	1	driver-literal-screen	yes	/dramc@10230000	include/sound/soc.h,include/sound/soc-dai.h,sound/soc/codecs/rt5631.c,sound/soc/codecs/nau8810.c
+pll_md	1	driver-literal-screen	yes	/dramc@10230000	include/memory/mediatek/dramc.h,drivers/memory/mediatek/dramc_old.c,drivers/gpu/drm/i915/intel_dpll_mgr.h,drivers/gpu/drm/i915/intel_dpll_mgr.c
+pmic-sshub-support	1	driver-literal-screen	yes	/scp_dvfs	drivers/misc/mediatek/scp/rv/scp_dvfs.c
+posdiv	1	driver-literal-screen	yes	/dramc@10230000	include/memory/mediatek/dramc.h,drivers/phy/mediatek/phy-mtk-mipi-tx.c,drivers/video/fbdev/arkfb.c,drivers/memory/mediatek/dramc_old.c
+ppi-interrupt-parent	1	driver-literal-screen	yes	/trusty/trusty-irq	drivers/misc/mediatek/geniezone/gz-trusty/trusty-irq.c
+pr_check	1	driver-literal-screen	yes	/type_c_port0/dpm_caps	sound/soc/codecs/wm_adsp.c,include/linux/mailbox/mtk-cmdq-mailbox.h,drivers/scsi/ipr.c,drivers/soc/mediatek/mtk-cmdq-helper.c
+prediv	1	driver-literal-screen	yes	/dramc@10230000	sound/soc/codecs/cs42l56.c,sound/soc/codecs/cs42l42.c,include/memory/mediatek/dramc.h,sound/soc/codecs/cs43130.c
+prot-base	1	driver-literal-screen	yes	/device_mpu_low@1021a000	drivers/soc/mediatek/devmpu/devmpu.c
+prot-region-based-size	1	driver-literal-screen	yes	/memory-ssmr-features	drivers/misc/mediatek/trusted_mem/ssmr/memory_ssmr.c
+prot-size	1	driver-literal-screen	yes	/device_mpu_low@1021a000	drivers/soc/mediatek/devmpu/devmpu.c
+rdma0	1	generic-convention	yes	/aliases	sound/pci/ice1712/ice1724.c,drivers/clk/mediatek/clk-mt2712-mm.c,drivers/clk/mediatek/clk-mt6877-mm.c,drivers/clk/mediatek/clk-mt6797-mm.c
+recv_table	1	driver-literal-screen	yes	/scp@10500000	include/linux/soc/mediatek/mtk-mbox.h,drivers/soc/mediatek/mtk-mbox.c,drivers/soc/mediatek/mtk_tinysys_ipi.c,drivers/rpmsg/mtk_rpmsg_mbox.c
+reg_base_eint	1	driver-literal-screen	yes	/pinctrl	drivers/pinctrl/mediatek/pinctrl-mtk-common-v2.c
+reg_bases	1	driver-literal-screen	yes	/pinctrl	drivers/clk/mediatek/clkchk-mt6877.c,drivers/clk/mediatek/clkchk-mt6877.h,drivers/pinctrl/mediatek/pinctrl-paris.c
+region_cnt	1	driver-literal-screen	yes	/emimpu@10226000	include/memory/mediatek/emi.h,drivers/irqchip/qcom-pdc.c,drivers/video/fbdev/omap/omapfb_main.c,drivers/video/fbdev/omap/lcdc.c
+regulator_nb	1	driver-literal-screen	yes	/i2c3@11cb0000/rt5133@18	drivers/regulator/rt5133-regulator.c
+reset-names	1	generic-convention	n/a	/ufshci@11270000	
+resets	1	generic-convention	n/a	/ufshci@11270000	
+resource-ctrl	1	driver-literal-screen	yes	/mtk_lpm	drivers/misc/mediatek/lpm/platform/mtk_lpm_resource_ctrl.c
+reusable	1	generic-convention	n/a	/reserved-memory/ssmr-reserved-cma_memory	
+scp-clk-hw-ver	1	driver-literal-screen	yes	/scp_dvfs	drivers/misc/mediatek/scp/rv/scp_dvfs.c
+scp-cores	1	driver-literal-screen	yes	/scp_dvfs	drivers/misc/mediatek/scp/rv/scp_dvfs.c
+scp-dvfs-feature	1	driver-literal-screen	yes	/scp_dvfs	drivers/misc/mediatek/scp/rv/scp_dvfs.c
+scp_clk_ctrl	1	driver-literal-screen	yes	/scp_dvfs	drivers/misc/mediatek/scp/rv/scp_dvfs.c
+scp_feature_tbl	1	driver-literal-screen	yes	/scp@10500000	drivers/misc/mediatek/scp/cm4/v01/scp_helper.c,drivers/misc/mediatek/scp/rv/scp_helper.c
+scp_mem_key	1	driver-literal-screen	yes	/scp@10500000	drivers/misc/mediatek/scp/cm4/v01/scp_helper.c,drivers/misc/mediatek/scp/rv/scp_helper.c
+scp_mem_tbl	1	driver-literal-screen	yes	/scp@10500000	drivers/misc/mediatek/scp/cm4/v01/scp_helper.c,drivers/misc/mediatek/scp/rv/scp_helper.c
+scp_sramSize	1	driver-literal-screen	yes	/scp@10500000	drivers/misc/mediatek/scp/cm4/v01/scp_helper.c,drivers/misc/mediatek/scp/rv/scp_helper.c
+sdmpcw	1	driver-literal-screen	yes	/dramc@10230000	include/memory/mediatek/dramc.h,drivers/memory/mediatek/dramc_old.c
+secure_dump	1	driver-literal-screen	yes	/scp@10500000	drivers/misc/mediatek/scp/rv/scp_awake.c,drivers/misc/mediatek/scp/rv/scp_helper.c,drivers/misc/mediatek/scp/rv/scp_irq.c,drivers/misc/mediatek/scp/rv/scp_helper.h
+secure_dump_size	1	driver-literal-screen	yes	/scp@10500000	drivers/misc/mediatek/scp/rv/scp_helper.c
+send_table	1	driver-literal-screen	yes	/scp@10500000	include/linux/soc/mediatek/mtk-mbox.h,drivers/net/hyperv/hyperv_net.h,drivers/net/hyperv/netvsc.c,drivers/net/hyperv/netvsc_drv.c
+set_dt_div	1	driver-literal-screen	yes	/i2c_common	drivers/i2c/busses/i2c-mtk.h,drivers/i2c/busses/i2c-mtk.c
+set_ltiming	1	driver-literal-screen	yes	/i2c_common	drivers/i2c/busses/i2c-mtk.h,drivers/i2c/busses/i2c-mtk.c
+shu_lv	1	driver-literal-screen	yes	/dramc@10230000	include/memory/mediatek/dramc.h,drivers/memory/mediatek/dramc_old.c
+shu_of	1	driver-literal-screen	yes	/dramc@10230000	include/memory/mediatek/dramc.h,drivers/memory/mediatek/dramc_old.c
+signal,dp_v13	1	driver-literal-screen	yes	/type_c_port0/displayport	drivers/misc/mediatek/typec/tcpc/pd_dpm_alt_mode_dp.c
+slverr	1	driver-literal-screen	yes	/emimpu@10226000	drivers/memory/mediatek/emimpu_old.c
+sn-status	1	driver-literal-screen	yes	/eem_fsm@11278000	drivers/misc/mediatek/base/power/eem_v2/mt6853/mtk_eem.c,drivers/misc/mediatek/base/power/eem_v2/mt6877/mtk_eem.c
+sram_proc1-supply	1	driver-literal-screen	no	/mt_cpufreq	
+sram_proc2-supply	1	driver-literal-screen	no	/mt_cpufreq	
+state	1	driver-literal-screen	yes	/dvfsp@0011bc00	sound/xen/Kconfig,sound/aoa/Kconfig,sound/xen/xen_snd_front_evtchnl.h,crypto/salsa20_generic.c
+support_ch_cnt	1	driver-literal-screen	yes	/dramc@10230000	include/memory/mediatek/dramc.h,drivers/memory/mediatek/dramc_old.c
+suspend-method	1	driver-literal-screen	yes	/mtk_lpm	drivers/misc/mediatek/base/power/spm_v4/mtk_spm.c,drivers/misc/mediatek/lpm/mtk_lpm_module.c
+swinf_ch_start	1	driver-literal-screen	yes	/spmi@10027000	include/linux/pmif.h,drivers/spmi/mtk-pmif.c
+tcxo_support	1	driver-literal-screen	no	/pmic_clock_buffer_ctrl	
+tee-id	1	driver-literal-screen	yes	/trusty	drivers/misc/mediatek/geniezone/gz-trusty/trusty.c,drivers/misc/mediatek/geniezone/gz-trusty/gz-log.c,drivers/misc/mediatek/geniezone/gz-trusty/trusty-irq.c,drivers/misc/mediatek/geniezone/gz-trusty/trusty-virtio.c
+tee-name	1	driver-literal-screen	yes	/trusty	drivers/misc/mediatek/geniezone/gz-trusty/trusty-virtio.c
+ti,reset-bits	1	driver-literal-screen	yes	/syscon@10001000/reset-controller	drivers/reset/reset-ti-syscon.c
+twohart	1	driver-literal-screen	yes	/scp@10500000	drivers/misc/mediatek/scp/rv/scp_helper.c,drivers/misc/mediatek/scp/rv/scp_helper.h,drivers/misc/mediatek/scp/rv/scp_excep.c
+typec,receptacle	1	driver-literal-screen	yes	/type_c_port0/displayport	drivers/misc/mediatek/typec/tcpc/pd_dpm_alt_mode_dp.c
+ulposc-cali-config	1	driver-literal-screen	yes	/scp_dvfs	drivers/misc/mediatek/scp/rv/scp_dvfs.c
+ulposc-cali-num	1	driver-literal-screen	yes	/scp_dvfs	drivers/misc/mediatek/scp/rv/scp_dvfs.c
+ulposc-cali-target	1	driver-literal-screen	yes	/scp_dvfs	drivers/misc/mediatek/scp/rv/scp_dvfs.c
+ulposc-cali-ver	1	driver-literal-screen	yes	/scp_dvfs	drivers/misc/mediatek/scp/rv/scp_dvfs.c
+ulposc_clksys	1	driver-literal-screen	yes	/scp_dvfs	drivers/misc/mediatek/scp/rv/scp_dvfs.c
+usb-role-switch	1	driver-literal-screen	yes	/usb0@11201000	drivers/extcon/extcon-axp288.c,drivers/platform/x86/intel_cht_int33fe.c,drivers/usb/roles/Kconfig,drivers/usb/roles/class.c
+vcc-fixed-regulator	1	driver-literal-screen	no	/ufshci@11270000	
+vcc-supply	1	driver-literal-screen	yes	/ufshci@11270000	drivers/iio/dac/ds4424.c,drivers/scsi/ufs/ufshcd-pltfrm.c,drivers/usb/phy/phy-generic.c
+ver	1	short-token-review	n/a	/i2c_common	
+ver_addr	1	driver-literal-screen	yes	/emiisu	fs/nfs/pnfs_nfs.c,fs/lockd/svcsubs.c,fs/nfs/super.c,fs/nfs/nfsroot.c
+vow-lp-en-gear	1	driver-literal-screen	yes	/scp_dvfs	drivers/misc/mediatek/scp/rv/scp_dvfs.c
+wakeup-source	1	driver-literal-screen	yes	/i2c3@11cb0000/rt5133@18	sound/soc/codecs/da7219.c,drivers/rtc/rtc-opal.c,drivers/rtc/rtc-ds1307.c,drivers/rtc/rtc-m41t80.c

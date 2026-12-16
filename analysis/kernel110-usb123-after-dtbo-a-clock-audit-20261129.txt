@@ -1,0 +1,6 @@
+active nodes with clocks: 19; clock references: 46
+unresolved providers: 0; disabled providers: 2; malformed entries: 0
+disabled: /dispsys_config@14000000 -> /syscon@14000000
+disabled: /dsi@14013000 -> /syscon@14000000
+active clock-capable DT providers: 15
+out-of-range clock IDs: 0

@@ -1,0 +1,4 @@
+active nodes with clocks: 15; clock references: 41
+unresolved providers: 0; disabled providers: 0; malformed entries: 0
+active clock-capable DT providers: 15
+out-of-range clock IDs: 0
